@@ -25,7 +25,7 @@ CHANNELS = {
     "pharmbiohana": "원리버(제약/바이오)",
 }
 HOURS = int(os.environ.get("TG_HOURS", "22"))  # 전일 15:30 이후를 덮도록 넉넉히
-MAX_PAGES = int(os.environ.get("TG_MAX_PAGES", "12"))
+MAX_PAGES = int(os.environ.get("TG_MAX_PAGES", "25"))
 TEXT_LIMIT = 2500
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -122,6 +122,13 @@ def collect(channel, since):
 def main():
     now = datetime.now(KST)
     since = now - timedelta(hours=HOURS)
+    # 월요일 등 휴일 뒤에는 직전 평일 15:30부터 모은다(주말 글 포함)
+    prev = now - timedelta(days=1)
+    while prev.weekday() >= 5:
+        prev -= timedelta(days=1)
+    prev_close = prev.replace(hour=15, minute=30, second=0, microsecond=0)
+    if prev_close < since:
+        since = prev_close
     result = {
         "generated_at_kst": now.strftime("%Y-%m-%d %H:%M:%S"),
         "window_start_kst": since.strftime("%Y-%m-%d %H:%M"),
