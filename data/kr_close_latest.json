@@ -1,5 +1,5 @@
 {
- "generated_at_kst": "2026-12-02 18:15",
+ "generated_at_kst": "2026-12-02 18:38",
  "krx_session_date": "2026-12-02",
  "market_open_today": true,
  "kospi_to_k200_index_ratio": 6.4344,
@@ -86,29 +86,29 @@
    "open": 1328.4,
    "high": 1328.88,
    "low": 1323.48,
-   "close": 1327.38,
+   "close": 1328.5,
    "prev_close": 1323.98,
-   "change_pct": 0.26,
+   "change_pct": 0.34,
    "volume": 0,
-   "change_5d_pct": -1.14,
+   "change_5d_pct": -1.05,
    "ma": {
-    "ma5": 1333.87,
-    "vs_ma5_pct": -0.49,
-    "ma10": 1336.25,
-    "vs_ma10_pct": -0.66,
-    "ma20": 1338.97,
-    "vs_ma20_pct": -0.87,
-    "ma60": 1343.42,
-    "vs_ma60_pct": -1.19,
-    "ma120": 1397.91,
-    "vs_ma120_pct": -5.05
+    "ma5": 1334.09,
+    "vs_ma5_pct": -0.42,
+    "ma10": 1336.36,
+    "vs_ma10_pct": -0.59,
+    "ma20": 1339.02,
+    "vs_ma20_pct": -0.79,
+    "ma60": 1343.43,
+    "vs_ma60_pct": -1.11,
+    "ma120": 1397.92,
+    "vs_ma120_pct": -4.97
    },
    "ma_next_day_if_flat": {
-    "ma5": 1330.75,
-    "ma10": 1335.95,
-    "ma20": 1338.33,
-    "ma60": 1343.22,
-    "ma120": 1396.26
+    "ma5": 1331.2,
+    "ma10": 1336.17,
+    "ma20": 1338.44,
+    "ma60": 1343.26,
+    "ma120": 1396.28
    },
    "is_today": true,
    "name": "원/달러(야후, 실행 시각)",
@@ -124,9 +124,9 @@
    "close": 195500.0,
    "prev_close": 193200.0,
    "change_pct": 1.19,
-   "volume": 17012307,
+   "volume": 17128080,
    "change_5d_pct": 14.53,
-   "volume_vs_20d": 0.9,
+   "volume_vs_20d": 0.91,
    "ma": {
     "ma5": 186160.0,
     "vs_ma5_pct": 5.02,
@@ -160,7 +160,7 @@
    "close": 1291000.0,
    "prev_close": 1260000.0,
    "change_pct": 2.46,
-   "volume": 3817291,
+   "volume": 3833155,
    "change_5d_pct": 25.34,
    "volume_vs_20d": 0.92,
    "ma": {
@@ -196,9 +196,9 @@
    "close": 464500.0,
    "prev_close": 474500.0,
    "change_pct": -2.11,
-   "volume": 468035,
+   "volume": 471918,
    "change_5d_pct": 11.12,
-   "volume_vs_20d": 0.67,
+   "volume_vs_20d": 0.68,
    "ma": {
     "ma5": 456000.0,
     "vs_ma5_pct": 1.86,
@@ -227,14 +227,14 @@
    "date": "2026-12-02",
    "prev_date": "2026-12-01",
    "open": 176000.0,
-   "high": 186200.0,
+   "high": 185800.0,
    "low": 174700.0,
    "close": 176500.0,
    "prev_close": 173400.0,
    "change_pct": 1.79,
-   "volume": 608860,
+   "volume": 613575,
    "change_5d_pct": 19.82,
-   "volume_vs_20d": 0.87,
+   "volume_vs_20d": 0.88,
    "ma": {
     "ma5": 165340.0,
     "vs_ma5_pct": 6.75,
@@ -268,9 +268,9 @@
    "close": 995000.0,
    "prev_close": 941000.0,
    "change_pct": 5.74,
-   "volume": 1019549,
+   "volume": 1030154,
    "change_5d_pct": 31.79,
-   "volume_vs_20d": 1.06,
+   "volume_vs_20d": 1.07,
    "ma": {
     "ma5": 891200.0,
     "vs_ma5_pct": 11.65,
@@ -304,9 +304,9 @@
    "close": 311000.0,
    "prev_close": 310000.0,
    "change_pct": 0.32,
-   "volume": 195002,
+   "volume": 205362,
    "change_5d_pct": 16.7,
-   "volume_vs_20d": 1.12,
+   "volume_vs_20d": 1.18,
    "ma": {
     "ma5": 294300.0,
     "vs_ma5_pct": 5.67,
@@ -340,9 +340,9 @@
    "close": 836000.0,
    "prev_close": 805000.0,
    "change_pct": 3.85,
-   "volume": 723712,
+   "volume": 762894,
    "change_5d_pct": 31.65,
-   "volume_vs_20d": 1.1,
+   "volume_vs_20d": 1.15,
    "ma": {
     "ma5": 750000.0,
     "vs_ma5_pct": 11.47,
@@ -376,9 +376,9 @@
    "close": 2116000.0,
    "prev_close": 1985000.0,
    "change_pct": 6.6,
-   "volume": 87830,
+   "volume": 85526,
    "change_5d_pct": 31.59,
-   "volume_vs_20d": 1.65,
+   "volume_vs_20d": 1.6,
    "ma": {
     "ma5": 1866600.0,
     "vs_ma5_pct": 13.36,
@@ -412,9 +412,9 @@
    "close": 20250.0,
    "prev_close": 19400.0,
    "change_pct": 4.38,
-   "volume": 5782241,
+   "volume": 5815483,
    "change_5d_pct": 22.58,
-   "volume_vs_20d": 3.85,
+   "volume_vs_20d": 3.88,
    "ma": {
     "ma5": 18558.0,
     "vs_ma5_pct": 9.12,
@@ -448,9 +448,9 @@
    "close": 273500.0,
    "prev_close": 280000.0,
    "change_pct": -2.32,
-   "volume": 612916,
+   "volume": 614515,
    "change_5d_pct": 1.48,
-   "volume_vs_20d": 1.22,
+   "volume_vs_20d": 1.23,
    "ma": {
     "ma5": 272700.0,
     "vs_ma5_pct": 0.29,
@@ -484,9 +484,9 @@
    "close": 391000.0,
    "prev_close": 392000.0,
    "change_pct": -0.26,
-   "volume": 92201,
+   "volume": 92657,
    "change_5d_pct": 7.42,
-   "volume_vs_20d": 0.99,
+   "volume_vs_20d": 1.0,
    "ma": {
     "ma5": 379200.0,
     "vs_ma5_pct": 3.11,
@@ -520,9 +520,9 @@
    "close": 336000.0,
    "prev_close": 343000.0,
    "change_pct": -2.04,
-   "volume": 212344,
+   "volume": 226117,
    "change_5d_pct": -3.86,
-   "volume_vs_20d": 0.84,
+   "volume_vs_20d": 0.9,
    "ma": {
     "ma5": 340900.0,
     "vs_ma5_pct": -1.44,
@@ -556,9 +556,9 @@
    "close": 207500.0,
    "prev_close": 204500.0,
    "change_pct": 1.47,
-   "volume": 130379,
+   "volume": 130764,
    "change_5d_pct": 1.22,
-   "volume_vs_20d": 1.11,
+   "volume_vs_20d": 1.12,
    "ma": {
     "ma5": 204820.0,
     "vs_ma5_pct": 1.31,
@@ -592,7 +592,7 @@
    "close": 18950.0,
    "prev_close": 19280.0,
    "change_pct": -1.71,
-   "volume": 1216644,
+   "volume": 1226023,
    "change_5d_pct": 14.36,
    "volume_vs_20d": 0.85,
    "ma": {
@@ -628,9 +628,9 @@
    "close": 567000.0,
    "prev_close": 584000.0,
    "change_pct": -2.91,
-   "volume": 232479,
+   "volume": 233195,
    "change_5d_pct": 22.33,
-   "volume_vs_20d": 1.31,
+   "volume_vs_20d": 1.32,
    "ma": {
     "ma5": 544400.0,
     "vs_ma5_pct": 4.15,
@@ -664,9 +664,9 @@
    "close": 58700.0,
    "prev_close": 58500.0,
    "change_pct": 0.34,
-   "volume": 496486,
+   "volume": 505064,
    "change_5d_pct": 17.17,
-   "volume_vs_20d": 1.37,
+   "volume_vs_20d": 1.39,
    "ma": {
     "ma5": 55960.0,
     "vs_ma5_pct": 4.9,
@@ -700,9 +700,9 @@
    "close": 151700.0,
    "prev_close": 152700.0,
    "change_pct": -0.65,
-   "volume": 561839,
+   "volume": 598531,
    "change_5d_pct": 10.73,
-   "volume_vs_20d": 0.85,
+   "volume_vs_20d": 0.91,
    "ma": {
     "ma5": 147780.0,
     "vs_ma5_pct": 2.65,
@@ -732,26 +732,26 @@
   "source": "네이버 금융",
   "market_net_buy_eok": {
    "KOSPI": {
-    "개인": -8652.0,
-    "외국인": 9641.0,
-    "기관계": -9847.0
+    "개인": -8696.0,
+    "외국인": 9650.0,
+    "기관계": -9818.0
    },
    "KOSDAQ": {
-    "개인": -295.0,
-    "외국인": 1741.0,
-    "기관계": -1402.0
+    "개인": -280.0,
+    "외국인": 1726.0,
+    "기관계": -1401.0
    }
   },
   "program_eok": {
    "KOSPI": {
-    "차익_순매수": -768.0,
-    "비차익_순매수": 430.0,
-    "전체_순매수": -339.0
+    "차익_순매수": -740.0,
+    "비차익_순매수": 426.0,
+    "전체_순매수": -315.0
    },
    "KOSDAQ": {
     "차익_순매수": -20.0,
-    "비차익_순매수": 1469.0,
-    "전체_순매수": 1449.0
+    "비차익_순매수": 1453.0,
+    "전체_순매수": 1433.0
    }
   },
   "breadth": {
@@ -790,18 +790,18 @@
     {
      "code": "000660",
      "name": "SK하이닉스",
-     "close": 1282000.0,
-     "change_pct": 1.75,
-     "trading_value_raw": 4761662.0,
-     "trading_value_text": "4조 7,617억원"
+     "close": 1271000.0,
+     "change_pct": 0.87,
+     "trading_value_raw": 4788069.0,
+     "trading_value_text": "4조 7,881억원"
     },
     {
      "code": "005930",
      "name": "삼성전자",
-     "close": 194000.0,
-     "change_pct": 0.41,
-     "trading_value_raw": 3150989.0,
-     "trading_value_text": "3조 1,510억원"
+     "close": 193300.0,
+     "change_pct": 0.05,
+     "trading_value_raw": 3174487.0,
+     "trading_value_text": "3조 1,745억원"
     },
     {
      "code": "069500",
@@ -830,10 +830,10 @@
     {
      "code": "009150",
      "name": "삼성전기",
-     "close": 985000.0,
-     "change_pct": 4.68,
-     "trading_value_raw": 994966.0,
-     "trading_value_text": "9,950억원"
+     "close": 974000.0,
+     "change_pct": 3.51,
+     "trading_value_raw": 1005370.0,
+     "trading_value_text": "1조 54억원"
     },
     {
      "code": "252670",
@@ -862,10 +862,10 @@
     {
      "code": "402340",
      "name": "SK스퀘어",
-     "close": 829000.0,
-     "change_pct": 2.98,
-     "trading_value_raw": 615864.0,
-     "trading_value_text": "6,159억원"
+     "close": 821000.0,
+     "change_pct": 1.99,
+     "trading_value_raw": 618195.0,
+     "trading_value_text": "6,182억원"
     },
     {
      "code": "360750",
@@ -894,10 +894,10 @@
     {
      "code": "005935",
      "name": "삼성전자우",
-     "close": 157700.0,
-     "change_pct": -0.13,
-     "trading_value_raw": 484710.0,
-     "trading_value_text": "4,847억원"
+     "close": 157200.0,
+     "change_pct": -0.44,
+     "trading_value_raw": 490463.0,
+     "trading_value_text": "4,905억원"
     },
     {
      "code": "379810",
@@ -912,18 +912,18 @@
     {
      "code": "043260",
      "name": "성호전자",
-     "close": 22900.0,
-     "change_pct": -11.24,
-     "trading_value_raw": 238352.0,
-     "trading_value_text": "2,384억원"
+     "close": 22750.0,
+     "change_pct": -11.82,
+     "trading_value_raw": 241930.0,
+     "trading_value_text": "2,419억원"
     },
     {
      "code": "036930",
      "name": "주성엔지니어링",
-     "close": 163800.0,
-     "change_pct": 0.06,
-     "trading_value_raw": 210500.0,
-     "trading_value_text": "2,105억원"
+     "close": 163100.0,
+     "change_pct": -0.37,
+     "trading_value_raw": 212408.0,
+     "trading_value_text": "2,124억원"
     },
     {
      "code": "053800",
@@ -936,98 +936,98 @@
     {
      "code": "030530",
      "name": "원익홀딩스",
-     "close": 30650.0,
-     "change_pct": -8.1,
-     "trading_value_raw": 149800.0,
-     "trading_value_text": "1,498억원"
+     "close": 30350.0,
+     "change_pct": -9.0,
+     "trading_value_raw": 151225.0,
+     "trading_value_text": "1,512억원"
     },
     {
      "code": "403870",
      "name": "HPSP",
-     "close": 43700.0,
-     "change_pct": 4.8,
-     "trading_value_raw": 139291.0,
-     "trading_value_text": "1,393억원"
+     "close": 43250.0,
+     "change_pct": 3.72,
+     "trading_value_raw": 140284.0,
+     "trading_value_text": "1,403억원"
     },
     {
      "code": "277810",
      "name": "레인보우로보틱스",
-     "close": 563000.0,
-     "change_pct": -3.6,
-     "trading_value_raw": 133295.0,
-     "trading_value_text": "1,333억원"
+     "close": 557000.0,
+     "change_pct": -4.62,
+     "trading_value_raw": 135094.0,
+     "trading_value_text": "1,351억원"
     },
     {
      "code": "222800",
      "name": "심텍",
-     "close": 116200.0,
-     "change_pct": 2.2,
-     "trading_value_raw": 132747.0,
-     "trading_value_text": "1,327억원"
+     "close": 115300.0,
+     "change_pct": 1.41,
+     "trading_value_raw": 133989.0,
+     "trading_value_text": "1,340억원"
     },
     {
      "code": "069540",
      "name": "빛과전자",
-     "close": 3680.0,
-     "change_pct": 1.52,
-     "trading_value_raw": 110575.0,
-     "trading_value_text": "1,106억원"
+     "close": 3660.0,
+     "change_pct": 0.97,
+     "trading_value_raw": 111082.0,
+     "trading_value_text": "1,111억원"
     },
     {
      "code": "271160",
      "name": "하나에어로",
      "close": 6590.0,
      "change_pct": -5.04,
-     "trading_value_raw": 108915.0,
-     "trading_value_text": "1,089억원"
+     "trading_value_raw": 108991.0,
+     "trading_value_text": "1,090억원"
     },
     {
      "code": "126340",
      "name": "비나텍",
-     "close": 122500.0,
-     "change_pct": 3.73,
-     "trading_value_raw": 107295.0,
-     "trading_value_text": "1,073억원"
+     "close": 122900.0,
+     "change_pct": 4.06,
+     "trading_value_raw": 107558.0,
+     "trading_value_text": "1,076억원"
     },
     {
      "code": "356680",
      "name": "엑스게이트",
-     "close": 19960.0,
-     "change_pct": 2.2,
-     "trading_value_raw": 105476.0,
-     "trading_value_text": "1,055억원"
+     "close": 19920.0,
+     "change_pct": 2.0,
+     "trading_value_raw": 106054.0,
+     "trading_value_text": "1,061억원"
     },
     {
      "code": "108490",
      "name": "로보티즈",
-     "close": 291500.0,
-     "change_pct": -2.67,
-     "trading_value_raw": 100652.0,
-     "trading_value_text": "1,007억원"
+     "close": 290500.0,
+     "change_pct": -3.01,
+     "trading_value_raw": 101050.0,
+     "trading_value_text": "1,011억원"
     },
     {
      "code": "104620",
      "name": "노랑풍선",
-     "close": 4840.0,
-     "change_pct": 7.08,
-     "trading_value_raw": 97560.0,
-     "trading_value_text": "976억원"
+     "close": 4845.0,
+     "change_pct": 7.19,
+     "trading_value_raw": 97717.0,
+     "trading_value_text": "977억원"
     },
     {
      "code": "263860",
      "name": "지니언스",
-     "close": 46800.0,
-     "change_pct": -1.37,
-     "trading_value_raw": 92760.0,
-     "trading_value_text": "928억원"
+     "close": 46850.0,
+     "change_pct": -1.26,
+     "trading_value_raw": 92938.0,
+     "trading_value_text": "929억원"
     },
     {
      "code": "100790",
      "name": "미래에셋벤처투자",
-     "close": 19410.0,
-     "change_pct": 0.67,
-     "trading_value_raw": 84436.0,
-     "trading_value_text": "844억원"
+     "close": 19380.0,
+     "change_pct": 0.52,
+     "trading_value_raw": 84678.0,
+     "trading_value_text": "847억원"
     }
    ]
   },
@@ -1053,9 +1053,9 @@
    ],
    "integration_KOSPI_deal_raw": {
     "bizdate": "20261202",
-    "personalValue": "-8,652",
-    "foreignValue": "+9,641",
-    "institutionalValue": "-9,847"
+    "personalValue": "-8,696",
+    "foreignValue": "+9,650",
+    "institutionalValue": "-9,818"
    },
    "integration_KOSDAQ": 200,
    "integration_KOSDAQ_keys": [
@@ -1073,9 +1073,9 @@
    ],
    "integration_KOSDAQ_deal_raw": {
     "bizdate": "20261202",
-    "personalValue": "-295",
-    "foreignValue": "+1,741",
-    "institutionalValue": "-1,402"
+    "personalValue": "-280",
+    "foreignValue": "+1,726",
+    "institutionalValue": "-1,401"
    },
    "trend_005930": 200,
    "trend_005930_sample": {
@@ -1163,17 +1163,17 @@
      "name": "KOSPI"
     },
     "imageCharts": {
-     "candleDay": "https://financial-vn.pstatic.net/chart/mobile/candle/day/KPI200_end.png",
-     "areaYearTen": "https://financial-vn.pstatic.net/chart/mobile/area/year10/KPI200_end.png",
-     "candleMonth": "https://financial-vn.pstatic.net/chart/mobile/candle/month/KPI200_end.png",
-     "day_up_tablet": "https://financial-vn.pstatic.net/chart/mobile/mini/KPI200_end_up_tablet.png",
      "day_up": "https://financial-vn.pstatic.net/chart/mobile/mini/KPI200_end_up.png",
-     "areaYearThree": "https://financial-vn.pstatic.net/chart/mobile/area/year3/KPI200_end.png",
-     "transparent": "https://financial-vn.pstatic.net/chart/mobile/mini/KPI200_transparent.png",
-     "day": "https://financial-vn.pstatic.net/chart/mobile/day/KPI200_end.png",
      "areaYear": "https://financial-vn.pstatic.net/chart/mobile/area/year/KPI200_end.png",
-     "areaMonthThree": "https://financial-vn.pstatic.net/chart/mobile/area/month3/KPI200_end.png",
-     "candleWeek": "https://financial-vn.pstatic.net/chart/mobile/candle/week/KPI200_end.png"
+     "candleDay": "https://financial-vn.pstatic.net/chart/mobile/candle/day/KPI200_end.png",
+     "transparent": "https://financial-vn.pstatic.net/chart/mobile/mini/KPI200_transparent.png",
+     "day_up_tablet": "https://financial-vn.pstatic.net/chart/mobile/mini/KPI200_end_up_tablet.png",
+     "day": "https://financial-vn.pstatic.net/chart/mobile/day/KPI200_end.png",
+     "candleMonth": "https://financial-vn.pstatic.net/chart/mobile/candle/month/KPI200_end.png",
+     "areaYearTen": "https://financial-vn.pstatic.net/chart/mobile/area/year10/KPI200_end.png",
+     "areaYearThree": "https://financial-vn.pstatic.net/chart/mobile/area/year3/KPI200_end.png",
+     "candleWeek": "https://financial-vn.pstatic.net/chart/mobile/candle/week/KPI200_end.png",
+     "areaMonthThree": "https://financial-vn.pstatic.net/chart/mobile/area/month3/KPI200_end.png"
     }
    },
    "mbasic_FUT": 200,
@@ -1211,17 +1211,17 @@
      "name": "KOSPI"
     },
     "imageCharts": {
-     "candleWeek": "https://financial-vn.pstatic.net/chart/mobile/candle/week/FUT_end.png",
      "areaYearThree": "https://financial-vn.pstatic.net/chart/mobile/area/year3/FUT_end.png",
      "candleDay": "https://financial-vn.pstatic.net/chart/mobile/candle/day/FUT_end.png",
-     "areaMonthThree": "https://financial-vn.pstatic.net/chart/mobile/area/month3/FUT_end.png",
-     "transparent": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_transparent.png",
-     "day": "https://financial-vn.pstatic.net/chart/mobile/day/FUT_end.png",
-     "areaYear": "https://financial-vn.pstatic.net/chart/mobile/area/year/FUT_end.png",
+     "candleMonth": "https://financial-vn.pstatic.net/chart/mobile/candle/month/FUT_end.png",
      "day_up_tablet": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_end_up_tablet.png",
-     "areaYearTen": "https://financial-vn.pstatic.net/chart/mobile/area/year10/FUT_end.png",
+     "day": "https://financial-vn.pstatic.net/chart/mobile/day/FUT_end.png",
+     "areaMonthThree": "https://financial-vn.pstatic.net/chart/mobile/area/month3/FUT_end.png",
+     "candleWeek": "https://financial-vn.pstatic.net/chart/mobile/candle/week/FUT_end.png",
      "day_up": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_end_up.png",
-     "candleMonth": "https://financial-vn.pstatic.net/chart/mobile/candle/month/FUT_end.png"
+     "transparent": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_transparent.png",
+     "areaYearTen": "https://financial-vn.pstatic.net/chart/mobile/area/year10/FUT_end.png",
+     "areaYear": "https://financial-vn.pstatic.net/chart/mobile/area/year/FUT_end.png"
     }
    },
    "rank_quantTop_KOSPI": 200,
@@ -1243,7 +1243,7 @@
     "accumulatedTradingVolume": "8,626,477,661",
     "accumulatedTradingValue": "869,137",
     "accumulatedTradingValueKrwHangeul": "8,691억원",
-    "localTradedAt": "2026-12-02T18:15:17+09:00",
+    "localTradedAt": "2026-12-02T18:38:24+09:00",
     "marketValue": "6,780",
     "marketValueHangeul": "6,780억원",
     "nav": "N/A",
@@ -1267,18 +1267,18 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "endUrl": "https://m.stock.naver.com/domestic/stock/252670",
     "newPcUrl": "https://stock.naver.com/domestic/stock/252670",
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/252670_interest.png",
     "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/etf/StockKRETFKODEX.svg",
     "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/etf/StockKRETFKODEX.png",
-    "accumulatedTradingValueRaw": "869137000000",
     "marketValueRaw": "677997500000",
+    "accumulatedTradingValueRaw": "869137000000",
     "compareToPreviousClosePriceRaw": "-3",
     "closePriceRaw": "103",
     "accumulatedTradingVolumeRaw": "8626477661"
@@ -1293,20 +1293,20 @@
     "reutersCode": "069540",
     "stockName": "빛과전자",
     "sosok": "1",
-    "closePrice": "3,680",
-    "compareToPreviousClosePrice": "55",
+    "closePrice": "3,660",
+    "compareToPreviousClosePrice": "35",
     "compareToPreviousPrice": {
      "code": "2",
      "text": "상승",
      "name": "RISING"
     },
-    "fluctuationsRatio": "1.52",
-    "accumulatedTradingVolume": "28,035,504",
-    "accumulatedTradingValue": "110,575",
-    "accumulatedTradingValueKrwHangeul": "1,106억원",
-    "localTradedAt": "2026-12-02T18:15:22+09:00",
-    "marketValue": "4,147",
-    "marketValueHangeul": "4,147억원",
+    "fluctuationsRatio": "0.97",
+    "accumulatedTradingVolume": "28,173,451",
+    "accumulatedTradingValue": "111,082",
+    "accumulatedTradingValueKrwHangeul": "1,111억원",
+    "localTradedAt": "2026-12-02T18:38:21+09:00",
+    "marketValue": "4,125",
+    "marketValueHangeul": "4,125억원",
     "nav": "N/A",
     "threeMonthEarningRate": "N/A",
     "marketStatus": "OPEN",
@@ -1338,11 +1338,11 @@
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/069540_interest.png",
     "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/stock/Stock069540.svg",
     "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock069540.png",
-    "compareToPreviousClosePriceRaw": "55",
-    "closePriceRaw": "3680",
-    "accumulatedTradingVolumeRaw": "28035504",
-    "accumulatedTradingValueRaw": "110575000000",
-    "marketValueRaw": "414706180960"
+    "compareToPreviousClosePriceRaw": "35",
+    "accumulatedTradingValueRaw": "111082000000",
+    "marketValueRaw": "412452343020",
+    "closePriceRaw": "3660",
+    "accumulatedTradingVolumeRaw": "28173451"
    },
    "rank_up_KOSDAQ": 200,
    "rank_marketValue_KOSDAQ": 200
