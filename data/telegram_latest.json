@@ -1,7 +1,7 @@
 {
- "generated_at_kst": "2026-12-08 08:42:20",
- "window_start_kst": "2026-12-07 10:42",
- "trigger": "workflow_dispatch",
+ "generated_at_kst": "2026-12-08 08:43:53",
+ "window_start_kst": "2026-12-07 10:43",
+ "trigger": "schedule",
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
@@ -17,7 +17,7 @@
      "preview": "www.pinpointnews.co.kr | 에이피알, 메디큐브 약국 유통망 확대…화장품·뷰티 디바이스 판매 - 핀포인트뉴스 | 외국인 관광객의 국내 약국 소비가 빠르게 늘어나면서 약국이 의약품 구매를 넘어 K뷰티 제품의 새로운 오프라인 유통 채널로 주목받고 있다.에이피알은 메디큐브의 국내 약국 유통망을 확대해 이달 중 전국 100...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.72K",
+     "views": "3.03K",
      "url": "https://t.me/FastStockNews/129070"
     },
     {
@@ -27,7 +27,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.93K",
+     "views": "4.23K",
      "url": "https://t.me/FastStockNews/129069"
     },
     {
@@ -37,7 +37,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.23K",
+     "views": "4.24K",
      "url": "https://t.me/FastStockNews/129068"
     },
     {
@@ -57,7 +57,7 @@
      "preview": "이투데이 | 키움 \"NHN KCP, AI 서비스 원화 결제 확대 기대⋯스테이블코인 주목\" | (출처=키움증권)키움증권은 8일 NHN KCP에 대해 투자의견 ‘매수’와 목표주가 2만2000원을 유지하고 인터넷 업종 중소형주 최선호주로 신규 제시했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "5.14K",
+     "views": "5.44K",
      "url": "https://t.me/FastStockNews/129066"
     },
     {
@@ -77,7 +77,7 @@
      "preview": "이투데이 | 메리츠證, “삼성SDS, AI 보안 시대의 핵심 수혜주⋯목표가 32만원↑” | ▲삼성SDS 제휴 현황과 사업별 매출 추이. (출처=메리츠증권)메리츠증권은 삼성에스디에스에 대해 투자의견 '매수'를 유지하고 목표주가를 기존 29만원",
      "forwarded_from": "",
      "document": "",
-     "views": "8.44K",
+     "views": "8.45K",
      "url": "https://t.me/FastStockNews/129064"
     },
     {
@@ -87,7 +87,7 @@
      "preview": "아주경제 | 다올證 \"현대위아, 열관리·로봇 사업 성장 본격화…목표가↑\" | 아주경제 | 다올투자증권은 8일 현대위아에 대해 내년부터 열관리시스템(TMS)과 로보틱스 사업을 중심으로 중장기 성장성이 부각될 것으로 전망했다. 투자의견은 매수를 유지하고 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "6.64K",
+     "views": "6.95K",
      "url": "https://t.me/FastStockNews/129063"
     },
     {
@@ -117,7 +117,7 @@
      "preview": "미디어펜 | [美증시 특징주] 메타 돋보이는 급등…유럽서 AI에이전트 '뮤즈' 출시 호재 | [미디어펜=김종현 기자] 나스닥시장의 빅테크인 메타가 유럽연합(AI)에서 인공지능(AI) 에이전트인 '뮤즈'를 출시했다는 소식에 주가가 급등했다.메타플랫폼스는 7일(현지시간) 나스",
      "forwarded_from": "",
      "document": "",
-     "views": "7.24K",
+     "views": "7.54K",
      "url": "https://t.me/FastStockNews/129060"
     },
     {
@@ -127,7 +127,7 @@
      "preview": "재외동포신문 | \"네이버·쿠팡 긴장하라\"…틱톡, 1조원 들고 한국 쇼핑시장 상륙 | 중국 숏폼 플랫폼 틱톡이 1조원 규모의 투자를 앞세워 한국 이커머스 시장 공략에 나선다. 영상 콘텐츠를 통해 상품을 발견하고 앱 안에서 구매까지 마치는 ‘발견형 쇼핑’을 앞세워 네이버와 쿠팡이 주도해 온 국내 온라인 유통시장에 정면으로 도전장을 내민 것이다.7일 유통업계에 따르면 틱톡",
      "forwarded_from": "",
      "document": "",
-     "views": "7.55K",
+     "views": "7.85K",
      "url": "https://t.me/FastStockNews/129059"
     },
     {
@@ -147,7 +147,7 @@
      "preview": "Daum | 국민일보 | “암호해독 위협 단계 아니지만 양자내성 암호 전환 서둘러야” | 국내 사이버 보안 전담 기관인 한국인터넷진흥원(KISA)이 현 암호체계를 무력화할 수준의 양자컴퓨터는 아직 등장하지 않았다고 진단하면서도 공공기관과 민간기업이 양자내성암호(PQC) 전환에 서둘러야 한다고 제언했다. 7일 KISA에 따르면 김준섭 양자암호기술팀장은 최근 ‘PQC 전환, 왜 지금 준비해야 하는가’를 주제로 한 발표에서 양자컴퓨터의 암호해독",
      "forwarded_from": "",
      "document": "",
-     "views": "9.04K",
+     "views": "9.34K",
      "url": "https://t.me/FastStockNews/129057"
     },
     {
@@ -177,7 +177,7 @@
      "preview": "Daum | 서울경제 | [단독]공동인증서 PQC 전환 시동…내년 2월 ‘암호체계’ 고도화 | 내년 2월부터 인터넷뱅킹과 증권 거래, 전자세금계산서 발급 등에 쓰이는 공동인증서의 보안 강도가 높아진다. 국민과 기업의 신원 확인 및 전자서명에 쓰이는 공동인증서 암호 체계를 중장기적으로 양자내성암호(PQC)로 바꾸기 위한 사전 작업이다. 인공지능(AI)과 양자컴퓨터 기술이 빠르게 발전하면서 기존 암호 체계가 무력화될 수 있다는 우려가 커지자 국가 시스템",
      "forwarded_from": "",
      "document": "",
-     "views": "18.7K",
+     "views": "19K",
      "url": "https://t.me/FastStockNews/129054"
     },
     {
@@ -407,7 +407,7 @@
      "preview": "파이낸셜뉴스 | 올겨울 '코로나 새 변이' 덮치나... 전파력 강한 '페리조브' 북미서 10배 폭증 | '페리조브'라는 별칭이 붙은 코로나19 새 변이 바이러스가 북미에서 급격하게 확산하고 있다. 전파력은 강하지만, 아직 더 심한 증상을 일으킨다는 근거는 나오지 않았다.",
      "forwarded_from": "",
      "document": "",
-     "views": "14.9K",
+     "views": "15.2K",
      "url": "https://t.me/FastStockNews/129030"
     },
     {
@@ -654,7 +654,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.54K",
+     "views": "1.57K",
      "url": "https://t.me/YeouidoStory2/120753"
     },
     {
@@ -664,7 +664,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.44K",
+     "views": "1.47K",
      "url": "https://t.me/YeouidoStory2/120752"
     },
     {
@@ -674,7 +674,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.63K",
+     "views": "1.66K",
      "url": "https://t.me/YeouidoStory2/120751"
     },
     {
@@ -684,7 +684,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.59K",
+     "views": "1.62K",
      "url": "https://t.me/YeouidoStory2/120750"
     },
     {
@@ -744,7 +744,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.01K",
+     "views": "4.04K",
      "url": "https://t.me/YeouidoStory2/120742"
     },
     {
@@ -814,7 +814,7 @@
      "preview": "www.pinpointnews.co.kr | 지역화폐 예산 2조5600억원 확정…코나아이·쿠콘 주가에 호재 되었나 - 핀포인트뉴스 | 내년도 지역화폐 발행 지원 예산이 두 배 이상 늘어나면서 관련 결제 핀테크 기업 주가가 7일상승 흐름을 보이고 있다.정부와 국회가 2027년 지역사랑상품권 발행 지원 예산을 2조5600억원으로 확정하자 지역화폐...",
      "forwarded_from": "",
      "document": "",
-     "views": "4.4K",
+     "views": "4.43K",
      "url": "https://t.me/YeouidoStory2/120734"
     },
     {
@@ -871,7 +871,7 @@
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 31,
+   "count": 30,
    "pages_read": 2,
    "oldest_seen_kst": "2026-12-05 20:27",
    "latest_kst": "2026-12-08 08:40",
@@ -883,7 +883,7 @@
      "preview": "머니투데이 | 빅테크도 'HBM 큰손'… 삼전닉스 미소 - 머니투데이 | 구글과 아마존 등 글로벌 빅테크(대형 IT기업)가 자체 AI(인공지능) 반도체 개발과 양산에 속도를 내면서 HBM(고대역폭메모리) 시장이 커지고 있다. 시장조사업체 트렌드포스는 내년 구글과 아마존, 메타, 마이크로소프트 4개 빅테크의 자체 AI ASIC 출하량이 올해보다 85% 증가할 것으로 내다봤다.",
      "forwarded_from": "",
      "document": "",
-     "views": "134",
+     "views": "203",
      "url": "https://t.me/davidstocknew/54755"
     },
     {
@@ -893,7 +893,7 @@
      "preview": "네이버 뉴스 | [단독] \"중국산 테슬라도 허용해 달라\"…자율주행 재신청 | 국내에서 중국산 테슬라 차량이 18만 대 넘게 팔렸지만 핵심 기능인 자율주행보조 기능은 여전히 제한돼 있습니다. 서류 부실로 한 차례 제동이 걸렸던 테슬라가 국토부에 추가 자료를 내고 이 기능을 허용해 달라는 신청서",
      "forwarded_from": "",
      "document": "",
-     "views": "357",
+     "views": "391",
      "url": "https://t.me/davidstocknew/54754"
     },
     {
@@ -903,7 +903,7 @@
      "preview": "네이버 뉴스 | [속보]10월 경상수지 503.6억달러 흑자…월간 기준 역대 2위 | 한국은행은 8일 발표한 '2026년 10월 국제수지(잠정)'를 통해 지난 10월 경상수지가 전월대비 111억달러 감소한 503억6000만달러를 기록했다고 밝혔다. 전년동월 대비로는 427억9000만달러 증가했다. 경",
      "forwarded_from": "",
      "document": "",
-     "views": "660",
+     "views": "680",
      "url": "https://t.me/davidstocknew/54753"
     },
     {
@@ -913,7 +913,7 @@
      "preview": "MarketScreener | AT&T Anticipates Customer Growth in 4Q | By Natalie Weger AT&T said it now expects to add roughly 4 million customers across postpaid phone, fiber and fixed wireless for 2026. The telecommunications giant said it expects about 400,000...",
      "forwarded_from": "",
      "document": "",
-     "views": "634",
+     "views": "646",
      "url": "https://t.me/davidstocknew/54752"
     },
     {
@@ -923,7 +923,7 @@
      "preview": "연합뉴스 | 번스타인 \"메모리값 정점 임박\"…마이크론·샌디스크 급락 | 연합뉴스 | (서울=연합뉴스) 정주호 기자 = 투자은행 번스타인이 메모리 반도체 가격의 정점이 가까워졌다며 마이크론의 투자의견을 낮추자 7일(현지시간) 뉴욕...",
      "forwarded_from": "",
      "document": "",
-     "views": "924",
+     "views": "930",
      "url": "https://t.me/davidstocknew/54751"
     },
     {
@@ -933,7 +933,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "916",
+     "views": "919",
      "url": "https://t.me/davidstocknew/54750"
     },
     {
@@ -943,7 +943,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "784",
+     "views": "786",
      "url": "https://t.me/davidstocknew/54748"
     },
     {
@@ -953,7 +953,7 @@
      "preview": "네이버 뉴스 | [속보] 테슬라·스페이스X 합병 논의 최종 결렬 | 일론 머스크가 이끄는 전기차 기업 테슬라와 우주탐사 기업 스페이스X의 합병 논의가 끝내 무산됐다. 7일(현지시간) BBC 등 외신은 양사가 기업가치 평가(밸류에이션) 등 핵심 거래 조건에 대한 이견을 좁히지 못해 협",
      "forwarded_from": "",
      "document": "",
-     "views": "805",
+     "views": "808",
      "url": "https://t.me/davidstocknew/54747"
     },
     {
@@ -963,7 +963,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "883",
+     "views": "886",
      "url": "https://t.me/davidstocknew/54746"
     },
     {
@@ -973,7 +973,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "950",
+     "views": "952",
      "url": "https://t.me/davidstocknew/54745"
     },
     {
@@ -1023,7 +1023,7 @@
      "preview": "YouTube | 빅테크가 돈을 못 벌면 삼닉도 이익 추정치 하향 😭 😭 #구글 #아마존 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.56K",
+     "views": "1.57K",
      "url": "https://t.me/davidstocknew/54740"
     },
     {
@@ -1033,7 +1033,7 @@
      "preview": "서울경제 | SNT에너지, 560억 규모 발전 기자재 공급계약…복합발전 수주 랠리 | SNT에너지가 현대엔지니어링과 560억 원 규모의 신호남복합발전소 핵심 기자재 공급계약을 체결하며 국내외 복합화력 발전설비 시장에서 수주 행진을 이어가고 있다. 하동복합발전소와 고양창릉 열병합발전소에 이은 대형 프로젝트 수주로, 고효율 발전 플랜트 분야의 설계·제작 기",
      "forwarded_from": "",
      "document": "",
-     "views": "1.98K",
+     "views": "1.99K",
      "url": "https://t.me/davidstocknew/54739"
     },
     {
@@ -1113,7 +1113,7 @@
      "preview": "뉴스핌 | [모닝 리포트] 한투證 \"7초에 하나씩 팔리는 K뷰티…에이피알·아로마티카 주목\" | [서울=뉴스핌] 이정아 기자 = 글로벌 화장품 유통업체들이 한국 화장품 입점을 확대하면서 K뷰티의 성장세가 내년에도 이어질 것이라는 전망이 나왔다.미국 울타뷰티를 비롯한 글로벌 화장품 유통업체들이 K뷰티를 주요 성장동력으로 언급하는 가운데 화장품 수출 호조에 따른 국내",
      "forwarded_from": "",
      "document": "",
-     "views": "1.27K",
+     "views": "1.28K",
      "url": "https://t.me/davidstocknew/54731"
     },
     {
@@ -1175,16 +1175,6 @@
      "document": "",
      "views": "1.6K",
      "url": "https://t.me/davidstocknew/54725"
-    },
-    {
-     "id": 54724,
-     "kst": "2026-12-07 10:43",
-     "text": "[단독] “업무마비” LG전자 사이버 공격 정황…LG엔솔 전세계 공장 올스톱\nhttps://www.joongang.co.kr/article/25485199\n엔솔에 이어 전자까지..\nhttps://t.me/davidstocknew\n주식소리통",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.74K",
-     "url": "https://t.me/davidstocknew/54724"
     }
    ]
   },
@@ -1202,7 +1192,7 @@
      "preview": "네이버 뉴스 | 삼성전자, SiC·GaN 전력반도체 시장 진출 사실상 접어 | 삼성전자가 SiC(탄화규소)·GaN(질화갈륨) 등 그동안 모색해 오던 차세대 전력반도체 시장 진출을 사실상 정리한 것으로 알려졌다. 관련 사업을 이끌어 온 화합물반도체솔루션(CSS) 팀장과 주요 임원들도 모두 자리에",
      "forwarded_from": "",
      "document": "",
-     "views": "1.49K",
+     "views": "1.5K",
      "url": "https://t.me/newszzang/37868"
     },
     {
@@ -1212,7 +1202,7 @@
      "preview": "연합뉴스 | [AI프리즘] AI 빅테크發 '크립토칼립스' 파장…한국 정부·업계도 촉각 | 연합뉴스 | (서울=연합뉴스) 권하영 기자 = 미국 빅테크들이 인공지능(AI)을 활용해 기존 인터넷 암호 기술의 약점을 발견하면서 이른바 '크립토칼립스'(C...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.47K",
+     "views": "1.48K",
      "url": "https://t.me/newszzang/37867"
     },
     {
@@ -1242,7 +1232,7 @@
      "preview": "YouTube | [#이재명 LIVE] 세계의 시선이 대한민국으로, 여행의 발길이 지역으로 | 제12차 국가관광전략회의 | 제12차 국가관광전략회의 (2026. 12. 7.) #이재명 #대통령 #대한민국 #관광",
      "forwarded_from": "",
      "document": "",
-     "views": "1.47K",
+     "views": "1.48K",
      "url": "https://t.me/newszzang/37864"
     },
     {
@@ -1291,7 +1281,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.69K",
+     "views": "1.7K",
      "url": "https://t.me/triple_stock/17714"
     },
     {
@@ -1430,7 +1420,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "633",
+     "views": "645",
      "url": "https://t.me/jeilstock/47669"
     },
     {
@@ -1440,7 +1430,7 @@
      "preview": "Yahoo News | US State Department payment tool 'SHIFTS' shuts down after hack, NBC News reports | Dec 7 (Reuters) - A US State Department payment tool that sends money worldwide was breached two weeks ago, NBC News reported on Monday, citing two people familiar with the incident.",
      "forwarded_from": "",
      "document": "",
-     "views": "967",
+     "views": "977",
      "url": "https://t.me/jeilstock/47668"
     },
     {
@@ -1450,7 +1440,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.01K",
+     "views": "1.02K",
      "url": "https://t.me/jeilstock/47667"
     },
     {
@@ -1460,7 +1450,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.12K",
+     "views": "1.13K",
      "url": "https://t.me/jeilstock/47666"
     },
     {
@@ -1540,7 +1530,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.09K",
+     "views": "2.1K",
      "url": "https://t.me/jeilstock/47658"
     },
     {
@@ -1599,7 +1589,7 @@
      "preview": "PR Newswire | Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology… | /PRNewswire/ -- Halozyme Therapeutics, Inc. (Nasdaq: HALO) (\"Halozyme\" or the \"Company\") today announced that it has signed a global collaboration and license...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.21K",
+     "views": "3.23K",
      "url": "https://t.me/pharmbiohana/12210"
     },
     {
@@ -1619,7 +1609,7 @@
      "preview": "Eli Lilly and Company | Lilly Innovation Day 2026 | Eli Lilly and Company | The Investor Relations website contains information about Eli Lilly and Company's business for stockholders, potential investors, and financial analysts.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.39K",
+     "views": "2.4K",
      "url": "https://t.me/pharmbiohana/12208"
     },
     {
@@ -1649,7 +1639,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.54K",
+     "views": "3.55K",
      "url": "https://t.me/pharmbiohana/12205"
     },
     {
@@ -1659,7 +1649,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.1K",
+     "views": "3.11K",
      "url": "https://t.me/pharmbiohana/12204"
     },
     {
@@ -1669,7 +1659,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.62K",
+     "views": "2.63K",
      "url": "https://t.me/pharmbiohana/12203"
     },
     {
@@ -1689,7 +1679,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.82K",
+     "views": "3.83K",
      "url": "https://t.me/pharmbiohana/12201"
     },
     {
@@ -1719,7 +1709,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "5.69K",
+     "views": "5.7K",
      "url": "https://t.me/pharmbiohana/12198"
     },
     {
@@ -1759,7 +1749,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.13K",
+     "views": "3.14K",
      "url": "https://t.me/pharmbiohana/12193"
     },
     {
@@ -1789,7 +1779,7 @@
      "preview": "fanding.kr | 탐방노트) 지아이이노베이션 12월 4일 UPDATE | 원리버 강하나 | 바이오 투자의 A to Z를 모두 해석합니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "5.08K",
+     "views": "5.09K",
      "url": "https://t.me/pharmbiohana/12190"
     }
    ]
