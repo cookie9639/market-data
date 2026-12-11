@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-11 19:35:30",
+ "generated_at_kst": "2026-12-11 19:42:19",
  "window_start_kst": "2026-12-10 15:30",
  "trigger": "workflow_dispatch",
  "nq_futures": {
-  "price": 26095.25,
+  "price": 26043.0,
   "prev_close": 26015.0,
-  "change_pct": 0.31,
-  "time_kst": "2026-12-11 19:25"
+  "change_pct": 0.11,
+  "time_kst": "2026-12-11 19:32"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "네이버 뉴스 | JP모건·MS 수장, 사이버 공격 경고…“AI가 은행 등 핵심 인프라 교란할 수도” | 美의회에 AI 사이버공격 위협 경고 “주요 기관 대응능력 못 갖출 수도” AI, 2028년 말 인간 능력 뛰어넘을 수도“ JP모건체이스와 마이크로소프트(MS) 수장이 미국 의회 보고를 통해 인공지능(AI)을 활용한",
      "forwarded_from": "",
      "document": "",
-     "views": "5.56K",
+     "views": "5.95K",
      "url": "https://t.me/FastStockNews/129357"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "7.35K",
+     "views": "7.56K",
      "url": "https://t.me/FastStockNews/129356"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "10.3K",
+     "views": "10.4K",
      "url": "https://t.me/FastStockNews/129355"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "네이버 뉴스 | [단독] 태광산업, 케이조선 인수 포기…한국카본은 완주 도전 | 이 기사는 12월 11일 16:15 마켓인사이트에 게재된 기사입니다. 태광산업이 중형 조선사 케이조선(옛 STX조선해양) 인수전에서 발을 뺐다. 지난 6월 첫 도전이 무산된 데 이어 두 번째 시도도 접었다. 함께 컨",
      "forwarded_from": "",
      "document": "",
-     "views": "10.1K",
+     "views": "10.2K",
      "url": "https://t.me/FastStockNews/129354"
     },
     {
@@ -63,7 +63,7 @@
      "preview": "네이버 뉴스 | [속보] 최태원 회장 \"메모리 반도체 수요 무궁무진⋯성장 견조할 것\"",
      "forwarded_from": "",
      "document": "",
-     "views": "10.8K",
+     "views": "10.9K",
      "url": "https://t.me/FastStockNews/129353"
     },
     {
@@ -83,7 +83,7 @@
      "preview": "네이버 뉴스 | [단독]네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\" | 네이버(035420)가 연내 출시할 개인형 인공지능(AI) 에이전트의 이름을 '버드'로 정했다. 검색부터 쇼핑·예약·결제까지 아우르는 자체 서비스 생태계를 기반으로 이용자의 일상 속 업무를 대신 수행하는 AI 에이전",
      "forwarded_from": "",
      "document": "",
-     "views": "9.74K",
+     "views": "9.8K",
      "url": "https://t.me/FastStockNews/129351"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "네이버 뉴스 | 메타 '뮤즈' 출시 첫날 40만 명 설치…'피클' 추격 | 메타가 국내 인공지능(AI) 에이전트 시장에 진출한 지 하루 만에 40만 명의 설치자를 확보했습니다. 오늘(11일) 앱·결제 데이터 분석 업체 와이즈앱·리테일에 따르면 어제 국내에 정식 출시된 메타의 AI 에이전트",
      "forwarded_from": "",
      "document": "",
-     "views": "8.95K",
+     "views": "9.01K",
      "url": "https://t.me/FastStockNews/129350"
     },
     {
@@ -103,7 +103,7 @@
      "preview": "CBCNEWS | 한화솔루션, 美 종속회사 1568억원 규모 영업양도 결정…태양광 사업구조 재편 | [CBC뉴스] 한화솔루션은 종속회사인 한화큐셀 조지아(Hanwha Q CELLS Georgia, Inc.)가 태양광 모듈 제조 사업에 대한 영업양도를 결정했다고 11일 공시했다.양도가액은 1567억8815만5236원이다. 이는 태양광 모...",
      "forwarded_from": "",
      "document": "",
-     "views": "8.84K",
+     "views": "8.9K",
      "url": "https://t.me/FastStockNews/129349"
     },
     {
@@ -113,7 +113,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "9.16K",
+     "views": "9.22K",
      "url": "https://t.me/FastStockNews/129348"
     },
     {
@@ -153,7 +153,7 @@
      "preview": "네이버 뉴스 | 주가는 식었는데 TSMC 역대 11월 최대 매출…대만 AI 공급망의 ‘엇갈린 신호’ | 인공지능(AI) 투자 수익성을 둘러싼 우려로 대만 반도체주가 최근 한 달간 조정받았지만, 실제 공급망에서는 매출 증가와 생산 능력 선점이 이어지고 있다. 11일 금융투자업계에 따르면 대만 가권지수는 전날 38880.",
      "forwarded_from": "",
      "document": "",
-     "views": "10.1K",
+     "views": "10.2K",
      "url": "https://t.me/FastStockNews/129344"
     },
     {
@@ -163,7 +163,7 @@
      "preview": "네이버 뉴스 | 피클·뮤즈 돌풍에 배경훈 \"모두의 AI는 안전해…통제가능 여부가 중요\" | \"우리가 우리의 기술로 만든 AI 에이전트 서비스를 시작할 수 있다는 게 가장 중요합니다.\" 배경훈 부총리 겸 과학기술정보통신부 장관이 11일 서울 동대문디자인플라자에서 기자들과 만나 최근 빅테크들의 AI 에이전트",
      "forwarded_from": "",
      "document": "",
-     "views": "11K",
+     "views": "11.1K",
      "url": "https://t.me/FastStockNews/129343"
     },
     {
@@ -173,7 +173,7 @@
      "preview": "이비엔(EBN)뉴스센터 | 美 함정 분산건조 법제화 추진...K조선, 블록 공급 기회 '주목' - 이비엔(EBN)뉴스센터 | 미국의 2027회계연도 국방수권법(NDAA) 상·하원 합의안에 담긴 함정 분산건조 확대 방안이 국내 조선사의 미국 방산시장 진출에 새로운 기회가 될 수 있어 주목",
      "forwarded_from": "",
      "document": "",
-     "views": "11.4K",
+     "views": "11.5K",
      "url": "https://t.me/FastStockNews/129342"
     },
     {
@@ -203,7 +203,7 @@
      "preview": "Daum | 코메디닷컴 | 완/ 위고비 마운자로가 바꾼 식탁… 양 적어도 영양 많은 ‘스몰빌’ 식품 주목 | 위고비, 마운자로 등 비만 치료제의 확산이 먹거리 소비에도 변화를 일으키고 있다. 식욕이 줄면서 한 끼에 먹는 음식의 양은 감소하지만 건강을 유지하는 데 필요한 영양소까지 줄어드는 것은 아니다. 적은 양으로도 필요한 영양소를 효율적으로 섭취할 수 있는 식품이 주목받는 이유다. 실제로 비만 치료제가 국내보다 먼저 보급된 미국에서는 가족 중 한 명 이상이 GL",
      "forwarded_from": "",
      "document": "",
-     "views": "11.2K",
+     "views": "11.3K",
      "url": "https://t.me/FastStockNews/129339"
     },
     {
@@ -213,7 +213,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "8.69K",
+     "views": "8.72K",
      "url": "https://t.me/FastStockNews/129338"
     },
     {
@@ -253,7 +253,7 @@
      "preview": "Ajmc | Baricitinib Sustains Scalp Regrowth Through 4 Years in Severe Alopecia Areata | AJMC | About 85% of baricitinib responders with severe alopecia areata kept scalp regrowth through nearly 4 years.",
      "forwarded_from": "",
      "document": "",
-     "views": "9.85K",
+     "views": "9.88K",
      "url": "https://t.me/FastStockNews/129334"
     },
     {
@@ -303,7 +303,7 @@
      "preview": "Daum | 지디넷코리아 | SGA솔루션즈 \"AI로 빨라진 공격, ‘패치 공백’ 노려\" | (지디넷코리아=방은주 기자)올해 하반기 금융권의 연쇄 침해사고를 시작으로 업무·협업 플랫폼과 대학 등에서도 개인정보 유출 사고가 하루가 멀다하고 터졌다. 외부 소프트웨어와 위탁 서비스를 함께 쓰는 기업·기관으로 피해가 번질 수 있다는 우려까지 커지면서, 보안은 업무 생태계 전체의 과제가 됐다. 여기에 인공지능(AI)이 위협 속도와 규모를 키우고 있다. 영",
      "forwarded_from": "",
      "document": "",
-     "views": "10.6K",
+     "views": "10.7K",
      "url": "https://t.me/FastStockNews/129328"
     },
     {
@@ -513,7 +513,7 @@
      "preview": "이데일리 | \"AI가 암호 뚫는다\" 빅테크들의 경고…웃음 짓는 국내 기업은 | 오픈AI·구글 등 글로벌 빅테크 8개사가 ‘AI 발 암호 해독 위기’에 공동 대응을 선언하면서 국내 양자보안 관련주가 재조명받고 있다. 특히 미국 국립표준기술연구소(NIST) 표준 기반의 상용화 레퍼런스를 이미 확보한 우리넷(115440)이 공공·기간망 보안 전환 수...",
      "forwarded_from": "",
      "document": "",
-     "views": "11.6K",
+     "views": "11.7K",
      "url": "https://t.me/FastStockNews/129307"
     },
     {
@@ -571,7 +571,7 @@
      "kst": "2026-12-11 07:53",
      "text": ">>Nscale 이사회, 웨스트버지니아 핵심 데이터센터 매각 검토…관계자 “최후의 수단”\n•Nscale 이사회가 웨스트버지니아에 위치한 핵심 데이터센터 매각을 검토하고 있음. 다만 관계자에 따르면 Nscale은 계획 용량이 최대 8GW에 달하는 초대형 데이터센터 단지를 서둘러 매각하려는 것은 아니며, 매각은 ‘최후의 수단’으로 고려\n•회사는 현재 브릿지론 조달도 동시에 추진하고 있으며, 주요 지원자인 NVIDIA와 새로운 신용 지원 방안을 놓고 수주간 협상을 진행하고 있음\n>Nscale董事会考虑出售西弗吉尼亚旗舰数据中心，知情人士称出售是最后手段\nhttps://wallstreetcn.com/articles/3787842#from=ios",
      "preview": "Wallstreetcn | Nscale董事会考虑出售西弗吉尼亚旗舰数据中心，知情人士称出售是最后手段 - 华尔街见闻 | 报道援引其中一位知情人士强调，Nscale并非急于脱手这一规划容量高达8吉瓦的超级园区，出售仅作为“最后手段”，公司目前还在同步推进过桥融资，并与重要支持方英伟达就新的信贷支持方案进行了数周磋商。",
-     "forwarded_from": "",
+     "forwarded_from": "하나 중국/신흥국 전략 김경환",
      "document": "",
      "views": "12.4K",
      "url": "https://t.me/FastStockNews/129301"
@@ -611,7 +611,7 @@
      "kst": "2026-12-11 07:19",
      "text": "✅\n[속보] 이스라엘 아이젠코트 연정 신임투표 통과… 네타냐후 실각\nhttps://n.news.naver.com/article/005/0001890642?sid=104",
      "preview": "네이버 뉴스 | [속보] 이스라엘 아이젠코트 연정 신임투표 통과… 네타냐후 실각 | 가디 아이젠코트(66) 야샤르당 대표가 이끄는 이스라엘 새 연립정부가 10일(현지시간) 크네세트(의회) 신임 투표를 통과했다. 아이젠코트는 정권 교체에 성공해 이스라엘의 15대 총리가 됐고 베냐민 네타냐후(77)는",
-     "forwarded_from": "",
+     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
      "document": "",
      "views": "14.1K",
      "url": "https://t.me/FastStockNews/129297"
@@ -621,7 +621,7 @@
      "kst": "2026-12-10 22:35",
      "text": "미국 11월 소비자물가지수(CPI)가 예상치와 일치했습니다.\n미국의 4대 주요 CPI 지표 모두 월가 전망치와 부합했습니다.\n🔸\n헤드라인 소비자물가지수(CPI) 전년 동기 대비: +3.7% (추정치 +3.7%)\n🔸\n근원 CPI 전년 동기 대비: +2.9% (추정치 +2.9%)\n🔸\n헤드라인 CPI 전월 대비: -0.1% (추정치 -0.1%)\n🔸\n근원 CPI 전월 대비: +0.2% (추정치 +0.2%)\n11월 물가 분석:\n🔸\n에너지: -4.6%\n🔸\n휘발유: -8.6%\n🔸\n식품: +0.5%\n🔸\n주택: +0.4%\n🔸\n자가주택 임대료: +0.3%\n🔸\n신차: +0.2%\n실질 평균 주간 소득은 0.3% 증가했습니다. 10월 민간 부문 근로자 전체의 소득은 변동이 없었다.",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
      "document": "",
      "views": "15.1K",
      "url": "https://t.me/FastStockNews/129296"
@@ -811,7 +811,7 @@
      "kst": "2026-12-10 16:20",
      "text": "기업명: 코리아에프티\n제목: 주식소각결정\n- 소각결정: 2026년 12월 10일 이사회에서 보통주 1,770,160주 소각 결정하였음.\n- 소각방법: 기취득한 자기주식을 소각하는 방식으로 진행 예정임.\n- 소각예정일: 2026년 12월 17일로 예정되어 있으며, 관계 기관 협의에 따라 변경될 수 있음.\n- 자본금 영향: 발행주식총수는 감소하나 자본금의 감소는 없음.\n- 소각금액: 이사회 결의일 기준 자기주식 장부가액은 약 100억 원임.\n- 목적: 주가안정 및 주주가치 제고를 위한 조치임.\n머니터링 공시 알림\nhttps://www.moneytoring.ai/mv\n공시링크\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900638\n2026.12.10 16:14:09",
      "preview": "머니터링 | 마켓보이스 | 머니터링 | 머니터링 마켓보이스 목록",
-     "forwarded_from": "",
+     "forwarded_from": "머니터링 - 국내공시요약",
      "document": "",
      "views": "12.2K",
      "url": "https://t.me/FastStockNews/129277"
@@ -841,7 +841,7 @@
      "kst": "2026-12-10 15:49",
      "text": "👉\n산업 경쟁력 약화(전닉 빼고는 돈 못범), 소비 패턴 온라인화, 주식투자 폭망\n= 연말 모임 및 외식 최소화",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
      "document": "",
      "views": "12.1K",
      "url": "https://t.me/FastStockNews/129274"
@@ -851,7 +851,7 @@
      "kst": "2026-12-10 15:49",
      "text": "✅\n[자막뉴스] \"지금 장난 아니에요\" 밤 8시 신촌...기자가 본 충격 상황 / JTBC News\nhttps://www.youtube.com/watch?v=EB0MXLiFnfw",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
      "document": "",
      "views": "12.7K",
      "url": "https://t.me/FastStockNews/129273"
@@ -872,7 +872,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.88K",
+     "views": "1.92K",
      "url": "https://t.me/YeouidoStory2/121006"
     },
     {
@@ -882,7 +882,7 @@
      "preview": "디일렉(THE ELEC) | 후성, 불화수소 세계 1위 日스텔라케미파에 원료 5년간 공급 - 디일렉(THE ELEC) | 후성이 세계 1위 고순도 불화수소 업체인 일본 스텔라케미파에 무수불산(AHF:Anhydrous Hydrogen Fluoride)을 5년간 공급하기로 했다. 201",
      "forwarded_from": "",
      "document": "",
-     "views": "7.64K",
+     "views": "7.71K",
      "url": "https://t.me/YeouidoStory2/121005"
     },
     {
@@ -892,7 +892,7 @@
      "preview": "CBCNEWS | 한화솔루션, 美 종속회사 1568억원 규모 영업양도 결정…태양광 사업구조 재편 | [CBC뉴스] 한화솔루션은 종속회사인 한화큐셀 조지아(Hanwha Q CELLS Georgia, Inc.)가 태양광 모듈 제조 사업에 대한 영업양도를 결정했다고 11일 공시했다.양도가액은 1567억8815만5236원이다. 이는 태양광 모...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.92K",
+     "views": "2.94K",
      "url": "https://t.me/YeouidoStory2/121004"
     },
     {
@@ -902,7 +902,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261211코스피거래량.pdf",
-     "views": "2.6K",
+     "views": "2.61K",
      "url": "https://t.me/YeouidoStory2/121002"
     },
     {
@@ -912,7 +912,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.6K",
+     "views": "2.61K",
      "url": "https://t.me/YeouidoStory2/121001"
     },
     {
@@ -922,7 +922,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.76K",
+     "views": "1.77K",
      "url": "https://t.me/YeouidoStory2/121000"
     },
     {
@@ -932,7 +932,7 @@
      "preview": "조선일보 | [단독] 네이버, AI 에이전트 ‘버드’ 다음 주 출시한다 | 단독 네이버, AI 에이전트 버드 다음 주 출시한다",
      "forwarded_from": "",
      "document": "",
-     "views": "2.27K",
+     "views": "2.28K",
      "url": "https://t.me/YeouidoStory2/120999"
     },
     {
@@ -972,7 +972,7 @@
      "preview": "DigitalToday | 스페이스X, 66조원 AI 데이터센터 첫 승인…'콜로서스3' 시동 | [디지털투데이 유승아 인턴기자] 스페이스X가 미국 애리조나주 코치스카운티에 추진 중인 500억달러(약 66조5850억원) 규모 슈퍼컴퓨팅 캠퍼스의 첫 인허가를 받았다. 10일(이하 현지시간) IT매체 크립토폴리탄에...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.24K",
+     "views": "3.25K",
      "url": "https://t.me/YeouidoStory2/120995"
     },
     {
@@ -992,7 +992,7 @@
      "preview": "네이버 뉴스 | 李대통령, 체코 부총리와 신규 원전 논의…“두코바니 원전 차질 없는 이행” | 원전·로봇·미래차·배터리 협력 논의 양국 10일 원전 협력 강화 공동선언 발표 양국 기업, 1조원대 원전 산업 협약도 체결 하블리첵 “한수원·한국 정부 굳건히 믿어” 시공사 교체에도 “김정관 믿고 문제 해결” 한·체",
      "forwarded_from": "",
      "document": "",
-     "views": "3.45K",
+     "views": "3.46K",
      "url": "https://t.me/YeouidoStory2/120993"
     },
     {
@@ -1022,7 +1022,7 @@
      "preview": "네이버 뉴스 | 메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 | 메타의 인공지능(AI) 에이전트 앱 '뮤즈'가 국내 출시 첫날 설치자 수 40만 명, 일간 사용자 수 27만 명을 기록한 것으로 나타났다. 국내 AI 에이전트 앱 '피클'의 일간 사용자 수는 100만 명에 육박했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "5.7K",
+     "views": "5.73K",
      "url": "https://t.me/YeouidoStory2/120990"
     },
     {
@@ -1082,7 +1082,7 @@
      "preview": "알파경제 | MS, 윈도 서버 보안 취약점 발견…일본 내 1만2000대 이상 공격 위험 - 알파경제 | [알파경제 =(고베) 우소연 특파원] 마이크로소프트(MS)가 윈도 운영체제(OS)를 탑재한 업무용 서버에서 심각한 보안 취약점을 발견했다.별도의 로그인이나 복잡한",
      "forwarded_from": "",
      "document": "",
-     "views": "2.98K",
+     "views": "2.99K",
      "url": "https://t.me/YeouidoStory2/120984"
     },
     {
@@ -1162,7 +1162,7 @@
      "preview": "BIOTIMES | 루닛, 유방암 위험 예측 AI FDA 재신청∙∙∙경쟁 제품 2종 이미 허가 | [바이오타임즈] 유방촬영 영상으로 향후 5년 내 유방암 발생 위험을 예측하는 인공지능(AI) 솔루션의 미국 허가 경쟁에 루닛이 다시 뛰어든다. 루닛은 유방암 위험",
      "forwarded_from": "",
      "document": "",
-     "views": "2.91K",
+     "views": "2.92K",
      "url": "https://t.me/YeouidoStory2/120976"
     },
     {
@@ -1172,7 +1172,7 @@
      "preview": "파이낸셜포스트 | 픽셀플러스, LG전자 로봇 ‘클로이드’에 RGB-IR 센서 공급 - 파이낸셜포스트 | 이미지센서 전문 팹리스 기업 픽셀플러스가 개발한 풀HD(FHD, 2MP)급 CMOS 이미지센서 ‘PKA210K’가 LG전자가 개발 중인 로봇 ‘클로이드(CLOiD",
      "forwarded_from": "",
      "document": "",
-     "views": "2.75K",
+     "views": "2.76K",
      "url": "https://t.me/YeouidoStory2/120975"
     },
     {
@@ -1212,7 +1212,7 @@
      "preview": "YouTube | 외국인 선물·옵션 실시간 (매일 평일 08:30~15:45) | 사람의 판단오류를 제거 하기 위하여 현재 1분단위로 외국인 선물옵션 매매동향을 체크하여 전달해 드립니다. 매매추천이 아니며 외국인의 놀이터가 된 한국 증시에 열받아서 만들었습니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.97K",
+     "views": "2.98K",
      "url": "https://t.me/YeouidoStory2/120971"
     },
     {
@@ -1242,7 +1242,7 @@
      "preview": "딜사이트 | 시노펙스, 전기차 배터리용 FPCB 모듈 첫 양산 출하 - 딜사이트 | 시노펙스가 베트남 옌퐁 사업장에서 전기차 배터리셀 연결용 FPCB 모듈의 첫 양산 출하를 시작했다. 이번 모듈은 글로벌 고객사 1개 모델에 탑재되며, 기존 와이어 하네스 방식보다 무게와 부피를 줄여 배터리팩 공간 활용과 자동화 생산에 유리하다. 시노펙스는 내년 1분기 추가 모델 양산 출하를 계획 중이며, 약 150억원 규모의 설비 투자를 통해 데이터센터와 ESS, 방산 분야로 사업을 확대할 방침이다.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.88K",
+     "views": "2.89K",
      "url": "https://t.me/YeouidoStory2/120968"
     },
     {
@@ -1262,7 +1262,7 @@
      "preview": "프라임경제 | 영광와이케이엠씨, 반도체 IDM 증설 사이클 '수혜'…\"생산능력 확대에 실적 퀀텀 점프\" | \"외주 공정의 내재화, 고정비 레버리지 효과까지 맞물리며 가파른 성장 기대\"",
      "forwarded_from": "",
      "document": "",
-     "views": "2.7K",
+     "views": "2.71K",
      "url": "https://t.me/YeouidoStory2/120965"
     },
     {
@@ -1312,7 +1312,7 @@
      "preview": "여의도뉴스서비스 | [장전 기업뉴스] 12월 11일(금) 08:55 | ■ 핵심 요약 (AI) · 알지노믹스는 아론티어와 AI 설계 기술을 적용한 차세대 RNA 치료제 공동개발 협력에 나선다. · 한화갤러리아는 파이브가이즈 경영권을 H&Q에 350억원에 매각하기로 했다.   ■ 국내 상장사 뉴스 (57개 기업 · 80건) · [SK] SK…",
      "forwarded_from": "",
      "document": "",
-     "views": "2.69K",
+     "views": "2.7K",
      "url": "https://t.me/YeouidoStory2/120960"
     },
     {
@@ -1322,7 +1322,7 @@
      "preview": "팜뉴스 | [단독] 바이넥스, 오송공장 FDA 실사 종료...미국향 상업생산 가시권 | 바이오의약품 위탁개발생산(CDMO) 기업 바이넥스가 충북 오송공장에 대한 미국 식품의약국(FDA) 우수의약품 제조·품질관리기준(cGMP) 실사 일정을 마무리한 것",
      "forwarded_from": "",
      "document": "",
-     "views": "2.75K",
+     "views": "2.76K",
      "url": "https://t.me/YeouidoStory2/120959"
     },
     {
@@ -1362,7 +1362,7 @@
      "preview": "TESLARATI | Tesla expands driverless Cybercab Robotaxi rides to Miami | Tesla has expanded its Cybercab vehicle to Miami, Florida, marking the second state after Texas that the company has launched its driverless, steering wheel-less and pedal-less vehicle in. Rides launched at 11 a.m. in Miami on Thursday morning, just days…",
      "forwarded_from": "",
      "document": "",
-     "views": "2.39K",
+     "views": "2.4K",
      "url": "https://t.me/YeouidoStory2/120955"
     },
     {
@@ -1402,7 +1402,7 @@
      "preview": "네이버 뉴스 | 美사이버전 심장부 사이버사령부 해킹…외국 적대세력 침입 | 사이버사령부 내부업무 네트워크 2곳 침입…피해 규모 불분명 美공군 핵심 소프트웨어 배포 플랫폼서 中코드 발견…접근 제한 백나리 특파원 = 미군의 사이버 작전을 총괄하는 사이버사령부 네트워크에 최근 외국 적대세력이 침",
      "forwarded_from": "",
      "document": "",
-     "views": "2.3K",
+     "views": "2.31K",
      "url": "https://t.me/YeouidoStory2/120951"
     },
     {
@@ -1422,7 +1422,7 @@
      "preview": "이데일리 | 美 중국차 15년 봉쇄…韓 골든타임 얻었다 | 미국과 중국의 자동차 패권 경쟁이 관세를 넘어 자본·기술을 겨냥한 ‘시장 봉쇄전’으로 번지고 있다. 중국 업체들이 가격·기술 경쟁력을 앞세워 세계 시장을 넓히자 미국은 중국 차의 진입을 최소 2042년까지 법으로 막는 ‘15년 장벽’을 추진하고 있다.9일(현지시간) ...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.09K",
+     "views": "2.1K",
      "url": "https://t.me/YeouidoStory2/120949"
     },
     {
@@ -1462,7 +1462,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.27K",
+     "views": "2.28K",
      "url": "https://t.me/YeouidoStory2/120945"
     },
     {
@@ -1472,7 +1472,7 @@
      "preview": "네이버 뉴스 | 엔비디아·브로드컴 기판 확보전…韓·日·대만 증설 경쟁 | 글로벌 인공지능(AI) 반도체 기업들의 공급망 확보 경쟁이 메모리와 첨단 패키징을 넘어 반도체 기판으로 확대되고 있다. 엔비디아와 브로드컴 등 주요 반도체 기업들이 안정적인 물량 확보를 위해 기판업체의 생산시설 투자",
      "forwarded_from": "",
      "document": "",
-     "views": "1.9K",
+     "views": "1.91K",
      "url": "https://t.me/YeouidoStory2/120944"
     },
     {
@@ -1482,7 +1482,7 @@
      "preview": "여의도뉴스서비스 | [오전 브리핑] 12월 11일(금) 07:30 | ■ 핵심 요약 (AI) · 뉴욕증시가 AI 투자 불안과 추가 긴축 우려로 장중 2%대에서 3% 안팎 급락했다. · 미국의 11월 소비자물가가 전년 대비 3.7% 상승해 예상에 부합했고 신규 실업수당 청구는 19만3천건으로 저채용·저해고 기조가 지속됐다. · 국내에서는…",
      "forwarded_from": "",
      "document": "",
-     "views": "2.05K",
+     "views": "2.06K",
      "url": "https://t.me/YeouidoStory2/120943"
     },
     {
@@ -1502,7 +1502,7 @@
      "preview": "네이버 뉴스 | 美, 대통령 해외 군함 발주권 유지…K조선 ‘마스가’ 업고 수주 청신호 | 미국 연방의회가 내년도 국방 예산 등을 법률로 정하면서 대통령의 판단에 따라 일부 군함에 대해 한국을 포함한 해외 건조 가능성을 열어둔 것으로 파악됐다. 향후 한국 조선업계의 미 군함 수주로 이어질 지 관심이 쏠린다",
      "forwarded_from": "",
      "document": "",
-     "views": "1.99K",
+     "views": "2K",
      "url": "https://t.me/YeouidoStory2/120941"
     },
     {
@@ -1512,7 +1512,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.9K",
+     "views": "1.91K",
      "url": "https://t.me/YeouidoStory2/120940"
     },
     {
@@ -1522,7 +1522,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.02K",
+     "views": "2.03K",
      "url": "https://t.me/YeouidoStory2/120939"
     },
     {
@@ -1532,7 +1532,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.34K",
+     "views": "2.35K",
      "url": "https://t.me/YeouidoStory2/120938"
     },
     {
@@ -1592,7 +1592,7 @@
      "preview": "YouTube | Koreans vs 100 Drones | New shorts each and every day. Hit subscribe if you enjoy our content!",
      "forwarded_from": "",
      "document": "",
-     "views": "4.51K",
+     "views": "4.52K",
      "url": "https://t.me/YeouidoStory2/120932"
     },
     {
@@ -1741,7 +1741,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "469",
+     "views": "480",
      "url": "https://t.me/davidstocknew/54859"
     },
     {
@@ -1751,7 +1751,7 @@
      "preview": "네이버 뉴스 | [코인뉴스] 비트코인 반등 막혔는데…선물은 늘었다 | 비트코인이 4만6000달러대에서 좀처럼 벗어나지 못하고 있다. 최근 급락 이후 기관투자자들이 선물 포지션을 줄이는 반면 개인투자자 중심의 거래소에서는 미결제약정이 늘어나면서 시장의 방향성을 둘러싼 불확실성이 커지고",
      "forwarded_from": "",
      "document": "",
-     "views": "885",
+     "views": "891",
      "url": "https://t.me/davidstocknew/54858"
     },
     {
@@ -1771,7 +1771,7 @@
      "preview": "YouTube | 외국인 2조 투매에 또 터진 사이드카... 다음주가 더 위험하다? #셰르파K의마감시황 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.14K",
+     "views": "1.15K",
      "url": "https://t.me/davidstocknew/54856"
     },
     {
@@ -1791,7 +1791,7 @@
      "preview": "DigitalToday | 스페이스X, 66조원 AI 데이터센터 첫 승인…'콜로서스3' 시동 | [디지털투데이 유승아 인턴기자] 스페이스X가 미국 애리조나주 코치스카운티에 추진 중인 500억달러(약 66조5850억원) 규모 슈퍼컴퓨팅 캠퍼스의 첫 인허가를 받았다. 10일(이하 현지시간) IT매체 크립토폴리탄에...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.11K",
+     "views": "1.12K",
      "url": "https://t.me/davidstocknew/54854"
     },
     {
@@ -1811,7 +1811,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "896",
+     "views": "898",
      "url": "https://t.me/davidstocknew/54852"
     },
     {
@@ -1851,7 +1851,7 @@
      "preview": "뉴시스 | [속보]12월 1~10일 수출 377억달러 '역대 최대'…반도체 181억달러 | [속보]12월 1~10일 수출 377억달러 '역대 최대'…반도체 181억달러",
      "forwarded_from": "",
      "document": "",
-     "views": "2.92K",
+     "views": "2.93K",
      "url": "https://t.me/davidstocknew/54848"
     },
     {
@@ -2010,7 +2010,7 @@
      "preview": "네이버 뉴스 | \"약 없고 치명률 75%\"…인도 덮친 니파바이러스 | 최근 인도에서 니파바이러스감염증으로 인한 사망자가 5명으로 늘어나면서 해외 방문 시 주의가 요구된다. 니파바이러스감염증은 치명률이 40~75%에 달하는 인수공통감염병으로 아직 허가된 백신과 특이 치료제가 없어 감염",
      "forwarded_from": "",
      "document": "",
-     "views": "1.41K",
+     "views": "1.42K",
      "url": "https://t.me/newszzang/37920"
     }
    ]
@@ -2029,7 +2029,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "768",
+     "views": "847",
      "url": "https://t.me/triple_stock/17754"
     },
     {
@@ -2039,7 +2039,7 @@
      "preview": "Wallstreetcn | 全球多行业网络安全警报频传，一文梳理本季度重大故障与数据泄露事件 - 华尔街见闻 | 今年第四季度，全球金融、航空、零售及政府机构密集遭遇AI驱动的网络攻击与系统故障。随着低成本AI渗透工具普及，黑客攻击门槛大幅降低，威胁更从数据窃取蔓延至冷链、油轮推进器等物理基础设施，企业与市场运营风险显著承压。",
      "forwarded_from": "",
      "document": "",
-     "views": "1.43K",
+     "views": "1.47K",
      "url": "https://t.me/triple_stock/17753"
     },
     {
@@ -2049,7 +2049,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.61K",
+     "views": "1.63K",
      "url": "https://t.me/triple_stock/17752"
     },
     {
@@ -2059,7 +2059,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.97K",
+     "views": "2K",
      "url": "https://t.me/triple_stock/17751"
     },
     {
@@ -2069,7 +2069,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "817",
+     "views": "825",
      "url": "https://t.me/triple_stock/17750"
     },
     {
@@ -2079,7 +2079,7 @@
      "preview": "연합인포맥스 | 월가 \"오라클 자금조달 우려 완화\"…2천200억달러 설비투자 재원 다각화 | 최근 몇 달간 급락세를 겪은 오라클(NYS:ORCL) 주가가 인공지능(AI) 인프라 자금 조달 계획에 대한 월가의 안도감이 커지면서 반등 모멘텀을 마련할 수 있다는 분석이 나왔다.10일(미국 현지 시각) CNBC에 따르면...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.81K",
+     "views": "1.82K",
      "url": "https://t.me/triple_stock/17749"
     },
     {
@@ -2089,7 +2089,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.33K",
+     "views": "2.34K",
      "url": "https://t.me/triple_stock/17748"
     },
     {
@@ -2099,7 +2099,7 @@
      "preview": "KRGV | Starbase commissioners approve tax break agreement with SpaceX, signal plan to eliminate city property taxes | The Starbase City Commission approved economic development and tax abatement agreements with SpaceX on Wednesday for a $24 billion gas-fired power plant and super-computer facility near Boca Chica Boulevard, while signaling plans to eliminate city property…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.34K",
+     "views": "1.35K",
      "url": "https://t.me/triple_stock/17746"
     },
     {
@@ -2169,7 +2169,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.47K",
+     "views": "1.48K",
      "url": "https://t.me/triple_stock/17739"
     }
    ]
@@ -2188,7 +2188,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "946",
+     "views": "961",
      "url": "https://t.me/jeilstock/47738"
     },
     {
@@ -2206,9 +2206,9 @@
      "kst": "2026-12-11 07:11",
      "text": "📰\n美 사이버사령부, 외국 적대 세력에 내부 네트워크 2곳 해킹당해\n디지털데일리 · 06:07\nhttps://n.news.naver.com/mnews/article/138/0002251747",
      "preview": "네이버 뉴스 | 美 사이버사령부, 외국 적대 세력에 내부 네트워크 2곳 해킹당해 | 미군 네트워크 방어와 공격적 사이버 작전을 맡은 미국 사이버사령부가 외국 적대 세력에 해킹당했다는 보도가 나왔다. 피해 규모와 공격 주체, 유출 정보의 성격은 아직 공개되지 않았다. NBC 뉴스는 10일(현지시간)",
-     "forwarded_from": "",
+     "forwarded_from": "24H 실시간 주식 뉴스 stock news",
      "document": "",
-     "views": "2.03K",
+     "views": "2.04K",
      "url": "https://t.me/jeilstock/47736"
     },
     {
@@ -2226,7 +2226,7 @@
      "kst": "2026-12-11 07:03",
      "text": "📰\nAI 자금난·인플레에 고착화 우려에…다우·나스닥 3%대 ↓[뉴욕증시]\n아시아경제 · 06:49\nhttps://n.news.naver.com/mnews/article/277/0005854952",
      "preview": "네이버 뉴스 | [뉴욕증시]AI 자금난·인플레에 고착화 우려에…다우·나스닥 3%대 ↓ | 10일(현지시간) 뉴욕증시의 3대 지수는 일제히 3%대 안팎 급락 마감했다. 미국 연방준비제도(Fed)의 추가 금리 인상 전망 속에 인플레이션마저 높은 수준을 유지하면서 기술주를 중심으로 매도세가 증시 전반으로 확산",
-     "forwarded_from": "",
+     "forwarded_from": "24H 실시간 주식 뉴스 stock news",
      "document": "",
      "views": "1.72K",
      "url": "https://t.me/jeilstock/47734"
@@ -2238,7 +2238,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.9K",
+     "views": "1.91K",
      "url": "https://t.me/jeilstock/47733"
     },
     {
@@ -2256,9 +2256,9 @@
      "kst": "2026-12-10 17:24",
      "text": "📰\n코웨이 고객 7만8000명 정보 유출…900명은 카드 유효기간까지\n강원도민일보 · 15:32\nhttps://n.news.naver.com/mnews/article/654/0000216334",
      "preview": "네이버 뉴스 | 코웨이 고객 7만8000명 정보 유출…900명은 카드 유효기간까지 | 코웨이 고객 약 7만8000명의 개인정보가 외부 공격으로 유출됐다. 이 가운데 약 900명은 생년월일과 성별을 비롯해 카드사명, 은행명, 카드 유효기간 등 금융 관련 정보도 함께 노출됐다. 코웨이는 판매인용 모바일",
-     "forwarded_from": "",
+     "forwarded_from": "24H 실시간 주식 뉴스 stock news",
      "document": "",
-     "views": "2.5K",
+     "views": "2.51K",
      "url": "https://t.me/jeilstock/47730"
     },
     {
@@ -2266,7 +2266,7 @@
      "kst": "2026-12-10 17:24",
      "text": "📰\n롯데온 “회원 714만 명 개인정보 유출…통관고유부호·공동현관 비번 포함”\nKBS · 15:51\nhttps://n.news.naver.com/mnews/article/056/0012310756",
      "preview": "네이버 뉴스 | 롯데온 “회원 714만 명 개인정보 유출…통관고유부호·공동현관 비번 포함” | 롯데쇼핑의 전자상거래 플랫폼 ‘롯데온’이 해킹으로 고객 714만 명의 개인정보가 유출됐다고 밝혔습니다. 유출된 정보에는 이름이나 전화번호뿐 아니라 통관고유부호, 공동 현관 비밀번호 등도 포함됐습니다. 롯데온은 오늘(",
-     "forwarded_from": "",
+     "forwarded_from": "24H 실시간 주식 뉴스 stock news",
      "document": "",
      "views": "2.41K",
      "url": "https://t.me/jeilstock/47729"
@@ -2276,7 +2276,7 @@
      "kst": "2026-12-10 16:22",
      "text": "[12.10] 증시 마감시황 및 오늘의 특징주\nhttps://hibulls.com/?p=90743\nhttps://naver.me/5imGOaG6",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "하이불스(Hi,Bulls) #1",
      "document": "",
      "views": "2.39K",
      "url": "https://t.me/jeilstock/47728"
@@ -2297,7 +2297,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.72K",
+     "views": "1.74K",
      "url": "https://t.me/pharmbiohana/12288"
     },
     {
@@ -2317,7 +2317,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.92K",
+     "views": "2.93K",
      "url": "https://t.me/pharmbiohana/12285"
     },
     {
@@ -2357,7 +2357,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.51K",
+     "views": "3.52K",
      "url": "https://t.me/pharmbiohana/12281"
     },
     {
@@ -2367,7 +2367,7 @@
      "preview": "더바이오 | 올릭스, 황반변성 신약 후보 'OLX301A' 글로벌 2a상 이달 개시 예정…한국 7곳 최다 | [더바이오 이영성 기자] 올릭스의 건성 황반변성 치료제 후보물질 'OLX301A(물질명 : OLX10212)'의 글로벌 임상2a상(GAMBIT)이 오는 18일 시작될 예정이다. 한국과 미국, 호주, 뉴질랜드 등 4개국 19개 기관이 임상시험 실시기관으로 공개됐으며, 한국이 가장 많은",
      "forwarded_from": "",
      "document": "",
-     "views": "4.81K",
+     "views": "4.82K",
      "url": "https://t.me/pharmbiohana/12280"
     },
     {
