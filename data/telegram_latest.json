@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-11 21:08:50",
+ "generated_at_kst": "2026-12-11 21:16:19",
  "window_start_kst": "2026-12-10 15:30",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 26183.75,
+  "price": 26132.25,
   "prev_close": 26015.0,
-  "change_pct": 0.65,
-  "time_kst": "2026-12-11 20:58"
+  "change_pct": 0.45,
+  "time_kst": "2026-12-11 21:06"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "IT조선 | [단독] NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해 - IT조선 | NHN클라우드 해킹에 따른 개인정보 유출 피해가 확산하고 있다. NHN페이코와 SK텔레콤의 쇼핑 서비스 ‘티딜’에 이어 기아의 공식 온라인 쇼핑몰 ‘기아샵’에서도",
      "forwarded_from": "",
      "document": "",
-     "views": "5.55K",
+     "views": "5.83K",
      "url": "https://t.me/FastStockNews/129358"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "네이버 뉴스 | JP모건·MS 수장, 사이버 공격 경고…“AI가 은행 등 핵심 인프라 교란할 수도” | 美의회에 AI 사이버공격 위협 경고 “주요 기관 대응능력 못 갖출 수도” AI, 2028년 말 인간 능력 뛰어넘을 수도“ JP모건체이스와 마이크로소프트(MS) 수장이 미국 의회 보고를 통해 인공지능(AI)을 활용한",
      "forwarded_from": "",
      "document": "",
-     "views": "10.4K",
+     "views": "10.6K",
      "url": "https://t.me/FastStockNews/129357"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "9.73K",
+     "views": "9.82K",
      "url": "https://t.me/FastStockNews/129356"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "11.9K",
+     "views": "12K",
      "url": "https://t.me/FastStockNews/129355"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "네이버 뉴스 | [단독]네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\" | 네이버(035420)가 연내 출시할 개인형 인공지능(AI) 에이전트의 이름을 '버드'로 정했다. 검색부터 쇼핑·예약·결제까지 아우르는 자체 서비스 생태계를 기반으로 이용자의 일상 속 업무를 대신 수행하는 AI 에이전",
      "forwarded_from": "",
      "document": "",
-     "views": "10.4K",
+     "views": "10.5K",
      "url": "https://t.me/FastStockNews/129351"
     },
     {
@@ -103,7 +103,7 @@
      "preview": "네이버 뉴스 | 메타 '뮤즈' 출시 첫날 40만 명 설치…'피클' 추격 | 메타가 국내 인공지능(AI) 에이전트 시장에 진출한 지 하루 만에 40만 명의 설치자를 확보했습니다. 오늘(11일) 앱·결제 데이터 분석 업체 와이즈앱·리테일에 따르면 어제 국내에 정식 출시된 메타의 AI 에이전트",
      "forwarded_from": "",
      "document": "",
-     "views": "9.61K",
+     "views": "9.67K",
      "url": "https://t.me/FastStockNews/129350"
     },
     {
@@ -113,7 +113,7 @@
      "preview": "CBCNEWS | 한화솔루션, 美 종속회사 1568억원 규모 영업양도 결정…태양광 사업구조 재편 | [CBC뉴스] 한화솔루션은 종속회사인 한화큐셀 조지아(Hanwha Q CELLS Georgia, Inc.)가 태양광 모듈 제조 사업에 대한 영업양도를 결정했다고 11일 공시했다.양도가액은 1567억8815만5236원이다. 이는 태양광 모...",
      "forwarded_from": "",
      "document": "",
-     "views": "9.56K",
+     "views": "9.59K",
      "url": "https://t.me/FastStockNews/129349"
     },
     {
@@ -123,7 +123,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "9.82K",
+     "views": "9.85K",
      "url": "https://t.me/FastStockNews/129348"
     },
     {
@@ -133,7 +133,7 @@
      "preview": "이데일리 | [속보]'가습기 살균제' SK케미칼·애경 前대표, 파기환송심도 무죄 | '가습기 살균제' SK케미칼·애경 前대표, 파기환송심도 무죄 <iframe title='기사본문' src='//tm.interworksmedia.co.kr/ads.sx/42D62A52' width='300' height='250...",
      "forwarded_from": "",
      "document": "",
-     "views": "11.9K",
+     "views": "12K",
      "url": "https://t.me/FastStockNews/129347"
     },
     {
@@ -183,7 +183,7 @@
      "preview": "이비엔(EBN)뉴스센터 | 美 함정 분산건조 법제화 추진...K조선, 블록 공급 기회 '주목' - 이비엔(EBN)뉴스센터 | 미국의 2027회계연도 국방수권법(NDAA) 상·하원 합의안에 담긴 함정 분산건조 확대 방안이 국내 조선사의 미국 방산시장 진출에 새로운 기회가 될 수 있어 주목",
      "forwarded_from": "",
      "document": "",
-     "views": "11.8K",
+     "views": "11.9K",
      "url": "https://t.me/FastStockNews/129342"
     },
     {
@@ -323,7 +323,7 @@
      "preview": "네이버 뉴스 | 메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 | 메타의 인공지능(AI) 에이전트 앱 '뮤즈'가 국내 출시 첫날 설치자 수 40만 명, 일간 사용자 수 27만 명을 기록한 것으로 나타났다. 국내 AI 에이전트 앱 '피클'의 일간 사용자 수는 100만 명에 육박했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "11.8K",
+     "views": "11.9K",
      "url": "https://t.me/FastStockNews/129327"
     },
     {
@@ -463,7 +463,7 @@
      "preview": "파이낸셜포스트 | 피앤에스로보틱스, 美 병원서 재활로봇 도입 문의…내년 현지 공급 가시화·글로벌 시장 30% 공략 - 파이낸셜포스트 | 피앤에스로보틱스가 글로벌 보행재활로봇 시장의 약 30%를 차지하는 미국 시장 진출을 추진하며 해외 사업 확대에 속도를 내고 있다. 미국 현지 병원으로부터 재활로봇",
      "forwarded_from": "",
      "document": "",
-     "views": "12.2K",
+     "views": "12.3K",
      "url": "https://t.me/FastStockNews/129313"
     },
     {
@@ -483,7 +483,7 @@
      "preview": "뉴스핌 | 한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정 | [서울=뉴스핌] 이나영 기자= 한국피아이엠이 미국 휴머노이드 로봇 선도기업의 양산 공급업체로 선정됐다고 11일 밝혔다.회사에 따르면 올해 초부터 시제품을 공급해 기술력과 품질 검증을 완료했으며, 벤더 등록을 마쳤다. 이를 통해 검증이 완료된 품목부터 초도 양산 발주가",
      "forwarded_from": "",
      "document": "",
-     "views": "15.2K",
+     "views": "15.3K",
      "url": "https://t.me/FastStockNews/129311"
     },
     {
@@ -543,7 +543,7 @@
      "preview": "네이버 뉴스 | 아톤, AI 에이전트 인증·API 검증·양자내성암호 '3대 해법' 공개 | 핀테크 보안업체 아톤이 인공지능(AI) 에이전트가 금융 거래를 대신하는 시대의 보안 해법으로 위임 인증, API 요청 검증, 양자내성암호 전환을 제시했다. 아톤(대표 김종서·우길수)은 10일 서울 여의도 IFC 금융",
      "forwarded_from": "",
      "document": "",
-     "views": "11.8K",
+     "views": "11.9K",
      "url": "https://t.me/FastStockNews/129305"
     },
     {
@@ -653,7 +653,7 @@
      "preview": "네이버 뉴스 | 메타까지 가세한 AI에이전트 경쟁…韓시장 쟁탈전 본격화 | 메타의 AI 에이전트 서비스 '뮤즈(Muse)' 공식 마스코트 졸리(Jolly). (이미지=메타) 세계 최대 소셜미디어(SNS) 기업 메타가 개인용 인공지능(AI) 에이전트를 국내에 출시하며 한국 시장의 주도권 경쟁",
      "forwarded_from": "",
      "document": "",
-     "views": "17.3K",
+     "views": "17.4K",
      "url": "https://t.me/FastStockNews/129294"
     },
     {
@@ -773,7 +773,7 @@
      "preview": "네이버 뉴스 | 롯데온 “회원 714만 명 개인정보 유출…통관고유부호·공동현관 비번 포함” | 롯데쇼핑의 전자상거래 플랫폼 ‘롯데온’이 해킹으로 고객 714만 명의 개인정보가 유출됐다고 밝혔습니다. 유출된 정보에는 이름이나 전화번호뿐 아니라 통관고유부호, 공동 현관 비밀번호 등도 포함됐습니다. 롯데온은 오늘(",
      "forwarded_from": "",
      "document": "",
-     "views": "22.8K",
+     "views": "22.9K",
      "url": "https://t.me/FastStockNews/129282"
     },
     {
@@ -882,7 +882,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.29K",
+     "views": "2.32K",
      "url": "https://t.me/YeouidoStory2/121006"
     },
     {
@@ -892,7 +892,7 @@
      "preview": "디일렉(THE ELEC) | 후성, 불화수소 세계 1위 日스텔라케미파에 원료 5년간 공급 - 디일렉(THE ELEC) | 후성이 세계 1위 고순도 불화수소 업체인 일본 스텔라케미파에 무수불산(AHF:Anhydrous Hydrogen Fluoride)을 5년간 공급하기로 했다. 201",
      "forwarded_from": "",
      "document": "",
-     "views": "8.54K",
+     "views": "8.59K",
      "url": "https://t.me/YeouidoStory2/121005"
     },
     {
@@ -902,7 +902,7 @@
      "preview": "CBCNEWS | 한화솔루션, 美 종속회사 1568억원 규모 영업양도 결정…태양광 사업구조 재편 | [CBC뉴스] 한화솔루션은 종속회사인 한화큐셀 조지아(Hanwha Q CELLS Georgia, Inc.)가 태양광 모듈 제조 사업에 대한 영업양도를 결정했다고 11일 공시했다.양도가액은 1567억8815만5236원이다. 이는 태양광 모...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.17K",
+     "views": "3.19K",
      "url": "https://t.me/YeouidoStory2/121004"
     },
     {
@@ -912,7 +912,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261211코스피거래량.pdf",
-     "views": "2.8K",
+     "views": "2.82K",
      "url": "https://t.me/YeouidoStory2/121002"
     },
     {
@@ -922,7 +922,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.78K",
+     "views": "2.79K",
      "url": "https://t.me/YeouidoStory2/121001"
     },
     {
@@ -932,7 +932,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.89K",
+     "views": "1.9K",
      "url": "https://t.me/YeouidoStory2/121000"
     },
     {
@@ -952,7 +952,7 @@
      "preview": "데일리시큐 | 케이사인, 인공위성 통신 인프라 대상 양자내성암호 실증 성과 발표 | 케이사인(대표 구자동, 최현철)이 지난 9일 서울 시그니엘 서울에서 열린 ‘2026 양자내성암호 전환 성과공유회’에서 우주 분야 양자내성암호(PQC) 시범전환 사",
      "forwarded_from": "",
      "document": "",
-     "views": "2.97K",
+     "views": "2.98K",
      "url": "https://t.me/YeouidoStory2/120998"
     },
     {
@@ -972,7 +972,7 @@
      "preview": "이투데이 | 염호 이어 호주 광산까지…포스코, 글로벌 리튬 공급망 넓힌다 | 7억6500만달러 규모 광산 지분 인수 완료2033년 리튬 생산능력 17만3000t 목표 ▲서울 강남구 포스코센터에 걸려 있는 포스코 깃발. (사진제공=포스코)",
      "forwarded_from": "",
      "document": "",
-     "views": "3.25K",
+     "views": "3.26K",
      "url": "https://t.me/YeouidoStory2/120996"
     },
     {
@@ -1002,7 +1002,7 @@
      "preview": "네이버 뉴스 | 李대통령, 체코 부총리와 신규 원전 논의…“두코바니 원전 차질 없는 이행” | 원전·로봇·미래차·배터리 협력 논의 양국 10일 원전 협력 강화 공동선언 발표 양국 기업, 1조원대 원전 산업 협약도 체결 하블리첵 “한수원·한국 정부 굳건히 믿어” 시공사 교체에도 “김정관 믿고 문제 해결” 한·체",
      "forwarded_from": "",
      "document": "",
-     "views": "3.52K",
+     "views": "3.53K",
      "url": "https://t.me/YeouidoStory2/120993"
     },
     {
@@ -1012,7 +1012,7 @@
      "preview": "www.popcornnews.net | 대성하이텍, K-DEX서 군용 드론 국산화 논의…국내 방산기업과 수십 건 상담 - 팝콘뉴스 | (팝콘뉴스=백청운 기자) 대성하이텍이 이스라엘 무인기 업체 블루버드 에어로 시스템즈와 군용 드론 4종을 선보이고 국내 방산기업들과 부품 국산화 방안을 논의했다. 회사는 전시 기간 국내 기업과 진행한 기술...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.4K",
+     "views": "3.41K",
      "url": "https://t.me/YeouidoStory2/120992"
     },
     {
@@ -1032,7 +1032,7 @@
      "preview": "네이버 뉴스 | 메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 | 메타의 인공지능(AI) 에이전트 앱 '뮤즈'가 국내 출시 첫날 설치자 수 40만 명, 일간 사용자 수 27만 명을 기록한 것으로 나타났다. 국내 AI 에이전트 앱 '피클'의 일간 사용자 수는 100만 명에 육박했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "5.89K",
+     "views": "5.9K",
      "url": "https://t.me/YeouidoStory2/120990"
     },
     {
@@ -1072,7 +1072,7 @@
      "preview": "Ferrotimes | 정부, 태양광 경쟁입찰 물량 상한 폐지…신규 설비 146.915원/kWh - 페로타임즈(FerroTimes) | 정부가 현행 재생에너지 공급의무화(RPS) 제도하에서 마지막 태양광 고정가격계약 경쟁입찰을 실시한다. 이번 입찰에서는 공고물량에 상한을 두지 않고 발전사업자의 장기계약 기회를 확대한다. 신규 설비의 입찰...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.03K",
+     "views": "3.04K",
      "url": "https://t.me/YeouidoStory2/120986"
     },
     {
@@ -1092,7 +1092,7 @@
      "preview": "알파경제 | MS, 윈도 서버 보안 취약점 발견…일본 내 1만2000대 이상 공격 위험 - 알파경제 | [알파경제 =(고베) 우소연 특파원] 마이크로소프트(MS)가 윈도 운영체제(OS)를 탑재한 업무용 서버에서 심각한 보안 취약점을 발견했다.별도의 로그인이나 복잡한",
      "forwarded_from": "",
      "document": "",
-     "views": "3.02K",
+     "views": "3.03K",
      "url": "https://t.me/YeouidoStory2/120984"
     },
     {
@@ -1162,7 +1162,7 @@
      "preview": "아우토크립트, 기존 칩셋 그대로 소프트웨어로 PQC 적용…“양자내성암호 전환 속도 낸다” | 인공지능(AI)과 양자컴퓨터의 발전이 기존 암호체계의 안전성을 위협하면서 양자내성암호(PQC)로의 전환이 글로벌 보안업계의 시급한 과제로 떠올랐다. AI가 암호 기술의 수학적 취약점을 찾아낸 데 이어 공개키 암호체계를 해독할 수 있는 양자컴퓨터가 등장하면 현재 암호체계의 보안...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.78K",
+     "views": "2.79K",
      "url": "https://t.me/YeouidoStory2/120977"
     },
     {
@@ -1332,7 +1332,7 @@
      "preview": "팜뉴스 | [단독] 바이넥스, 오송공장 FDA 실사 종료...미국향 상업생산 가시권 | 바이오의약품 위탁개발생산(CDMO) 기업 바이넥스가 충북 오송공장에 대한 미국 식품의약국(FDA) 우수의약품 제조·품질관리기준(cGMP) 실사 일정을 마무리한 것",
      "forwarded_from": "",
      "document": "",
-     "views": "2.77K",
+     "views": "2.78K",
      "url": "https://t.me/YeouidoStory2/120959"
     },
     {
@@ -1442,7 +1442,7 @@
      "preview": "네이버 뉴스 | 택시가 요즘 이상해요...웨이모 돌발 행동에 불안 확산[김창영의 실리콘밸리 룩] | 10일(현지 시간) 미국 캘리포니아주 샌타클라라의 한 주택가. 출근과 등교 시간이 한창인 오전 7시 41분께 구글 웨이모의 자율주행차가 이차선 도로 위에 갑자기 멈춰 섰다. 중국 지리그룹 계열 지커가 생산한 차량으로",
      "forwarded_from": "",
      "document": "",
-     "views": "2.27K",
+     "views": "2.28K",
      "url": "https://t.me/YeouidoStory2/120948"
     },
     {
@@ -1452,7 +1452,7 @@
      "preview": "네이버 뉴스 | AI 거품론 아랑곳…中딥시크 몸값 330조원에 IPO 추진 | 중국 인공지능(AI) 스타트업 딥시크가 2500억달러(약 330조원) 의 기업가치를 목표로 기업공개(IPO)를 추진한다. 글로벌 AI 거품론과 미국의 대중국 반도체 수출 규제에도 불과 두 달만에 기업가치를 세 배 가",
      "forwarded_from": "",
      "document": "",
-     "views": "1.99K",
+     "views": "2K",
      "url": "https://t.me/YeouidoStory2/120947"
     },
     {
@@ -1751,7 +1751,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "611",
+     "views": "622",
      "url": "https://t.me/davidstocknew/54859"
     },
     {
@@ -1761,7 +1761,7 @@
      "preview": "네이버 뉴스 | [코인뉴스] 비트코인 반등 막혔는데…선물은 늘었다 | 비트코인이 4만6000달러대에서 좀처럼 벗어나지 못하고 있다. 최근 급락 이후 기관투자자들이 선물 포지션을 줄이는 반면 개인투자자 중심의 거래소에서는 미결제약정이 늘어나면서 시장의 방향성을 둘러싼 불확실성이 커지고",
      "forwarded_from": "",
      "document": "",
-     "views": "980",
+     "views": "988",
      "url": "https://t.me/davidstocknew/54858"
     },
     {
@@ -1791,7 +1791,7 @@
      "preview": "YouTube | [하이라이트]삼성전자·SK하이닉스만 올라선 부족하다, 한국 증시가 살아나는 진짜 신호 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.15K",
+     "views": "1.16K",
      "url": "https://t.me/davidstocknew/54855"
     },
     {
@@ -1801,7 +1801,7 @@
      "preview": "DigitalToday | 스페이스X, 66조원 AI 데이터센터 첫 승인…'콜로서스3' 시동 | [디지털투데이 유승아 인턴기자] 스페이스X가 미국 애리조나주 코치스카운티에 추진 중인 500억달러(약 66조5850억원) 규모 슈퍼컴퓨팅 캠퍼스의 첫 인허가를 받았다. 10일(이하 현지시간) IT매체 크립토폴리탄에...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.14K",
+     "views": "1.15K",
      "url": "https://t.me/davidstocknew/54854"
     },
     {
@@ -1821,7 +1821,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "911",
+     "views": "912",
      "url": "https://t.me/davidstocknew/54852"
     },
     {
@@ -1831,7 +1831,7 @@
      "preview": "네이버 뉴스 | 코스피 '매도 사이드카' 울렸는데…되레 장중 8% 급등한 달바 [종목+] | 코스피지수가 미 인공지능(AI) 투자 우려에 11일 장중 급락하며 매도 사이드카(프로그램 매고 호가 일시 효력정지)가 발동됐다. 이런 와중에도 호실적 전망이 나온 달바글로벌은 부진한 투자심리를 뚫고 되레 주가가 8%",
      "forwarded_from": "",
      "document": "",
-     "views": "1.44K",
+     "views": "1.45K",
      "url": "https://t.me/davidstocknew/54851"
     },
     {
@@ -2039,7 +2039,7 @@
      "preview": "네이버 뉴스 | 메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 | 메타의 인공지능(AI) 에이전트 앱 '뮤즈'가 국내 출시 첫날 설치자 수 40만 명, 일간 사용자 수 27만 명을 기록한 것으로 나타났다. 국내 AI 에이전트 앱 '피클'의 일간 사용자 수는 100만 명에 육박했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "228",
+     "views": "237",
      "url": "https://t.me/triple_stock/17756"
     },
     {
@@ -2049,7 +2049,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "398",
+     "views": "411",
      "url": "https://t.me/triple_stock/17755"
     },
     {
@@ -2059,7 +2059,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.25K",
+     "views": "1.26K",
      "url": "https://t.me/triple_stock/17754"
     },
     {
@@ -2089,7 +2089,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.08K",
+     "views": "2.09K",
      "url": "https://t.me/triple_stock/17751"
     },
     {
@@ -2099,7 +2099,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "850",
+     "views": "851",
      "url": "https://t.me/triple_stock/17750"
     },
     {
@@ -2169,7 +2169,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.88K",
+     "views": "1.89K",
      "url": "https://t.me/triple_stock/17742"
     },
     {
@@ -2218,7 +2218,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.09K",
+     "views": "1.1K",
      "url": "https://t.me/jeilstock/47738"
     },
     {
@@ -2258,7 +2258,7 @@
      "preview": "네이버 뉴스 | [뉴욕증시]AI 자금난·인플레에 고착화 우려에…다우·나스닥 3%대 ↓ | 10일(현지시간) 뉴욕증시의 3대 지수는 일제히 3%대 안팎 급락 마감했다. 미국 연방준비제도(Fed)의 추가 금리 인상 전망 속에 인플레이션마저 높은 수준을 유지하면서 기술주를 중심으로 매도세가 증시 전반으로 확산",
      "forwarded_from": "",
      "document": "",
-     "views": "1.74K",
+     "views": "1.75K",
      "url": "https://t.me/jeilstock/47734"
     },
     {
@@ -2327,7 +2327,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.9K",
+     "views": "1.91K",
      "url": "https://t.me/pharmbiohana/12288"
     },
     {
@@ -2337,7 +2337,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.9K",
+     "views": "2.91K",
      "url": "https://t.me/pharmbiohana/12287"
     },
     {
@@ -2347,7 +2347,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.99K",
+     "views": "3K",
      "url": "https://t.me/pharmbiohana/12285"
     },
     {
@@ -2357,7 +2357,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.37K",
+     "views": "3.38K",
      "url": "https://t.me/pharmbiohana/12284"
     },
     {
@@ -2407,7 +2407,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.66K",
+     "views": "4.67K",
      "url": "https://t.me/pharmbiohana/12279"
     },
     {
