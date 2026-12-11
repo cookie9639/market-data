@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-12 03:38:07",
- "window_start_kst": "2026-12-11 05:38",
+ "generated_at_kst": "2026-12-12 03:42:35",
+ "window_start_kst": "2026-12-11 05:42",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 26452.75,
+  "price": 26446.25,
   "prev_close": 26015.0,
-  "change_pct": 1.68,
-  "time_kst": "2026-12-12 03:28"
+  "change_pct": 1.66,
+  "time_kst": "2026-12-12 03:32"
  },
  "channels": {
   "FastStockNews": {
@@ -642,7 +642,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.94K",
+     "views": "2.95K",
      "url": "https://t.me/YeouidoStory2/121006"
     },
     {
@@ -692,7 +692,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.12K",
+     "views": "2.13K",
      "url": "https://t.me/YeouidoStory2/121000"
     },
     {
@@ -802,7 +802,7 @@
      "preview": "머니투데이 | 올해 독감 입원환자 2020년 1월 이후 '최다'…사망신고 2배 급증 - 머니투데이 | 11일 질병관리청에 따르면 올해 49주(11월29일~12월5일) 기준 병원급 표본감시 의료기관 223곳의 입원환자 수는 1738명으로, 지난 절기 정점(48주차 708명)의 두 배를 넘어섰다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.6K",
+     "views": "3.61K",
      "url": "https://t.me/YeouidoStory2/120989"
     },
     {
@@ -1062,7 +1062,7 @@
      "preview": "데일리안 | 아톤, AI 에이전트 인증·API 검증·양자내성암호 '3대 해법' 공개 | 핀테크 보안업체 아톤이 인공지능(AI) 에이전트가 금융 거래를 대신하는 시대의 보안 해법으로 위임 인증, API 요청 검증, 양자내성암호 전환을 제시했다. 아톤(대표 김종서·우길수)은 10일 서울 여의도 IFC 금융대학원에서 열린 보안 세미나 'THE NEXT SECURITY FRONTIER'에서 이 같은 전략을 발표했다고 11일 밝혔다.아톤은 AI 에이전",
      "forwarded_from": "",
      "document": "",
-     "views": "2.5K",
+     "views": "2.51K",
      "url": "https://t.me/YeouidoStory2/120962"
     },
     {
@@ -1252,7 +1252,7 @@
      "preview": "여의도뉴스서비스 | [오전 브리핑] 12월 11일(금) 07:30 | ■ 핵심 요약 (AI) · 뉴욕증시가 AI 투자 불안과 추가 긴축 우려로 장중 2%대에서 3% 안팎 급락했다. · 미국의 11월 소비자물가가 전년 대비 3.7% 상승해 예상에 부합했고 신규 실업수당 청구는 19만3천건으로 저채용·저해고 기조가 지속됐다. · 국내에서는…",
      "forwarded_from": "",
      "document": "",
-     "views": "2.1K",
+     "views": "2.11K",
      "url": "https://t.me/YeouidoStory2/120943"
     },
     {
@@ -1272,7 +1272,7 @@
      "preview": "네이버 뉴스 | 美, 대통령 해외 군함 발주권 유지…K조선 ‘마스가’ 업고 수주 청신호 | 미국 연방의회가 내년도 국방 예산 등을 법률로 정하면서 대통령의 판단에 따라 일부 군함에 대해 한국을 포함한 해외 건조 가능성을 열어둔 것으로 파악됐다. 향후 한국 조선업계의 미 군함 수주로 이어질 지 관심이 쏠린다",
      "forwarded_from": "",
      "document": "",
-     "views": "2.04K",
+     "views": "2.05K",
      "url": "https://t.me/YeouidoStory2/120941"
     },
     {
@@ -1332,7 +1332,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.97K",
+     "views": "2.98K",
      "url": "https://t.me/YeouidoStory2/120935"
     }
    ]
@@ -1351,7 +1351,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "45",
+     "views": "46",
      "url": "https://t.me/davidstocknew/54860"
     },
     {
@@ -1361,7 +1361,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "840",
+     "views": "841",
      "url": "https://t.me/davidstocknew/54859"
     },
     {
@@ -1551,7 +1551,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.21K",
+     "views": "1.22K",
      "url": "https://t.me/davidstocknew/54839"
     }
    ]
@@ -1698,7 +1698,7 @@
      "preview": "IT조선 | [단독] 삼성도 뚫렸나…  협력사 통해 클라우드 해킹 정황 포착 - IT조선 | LG전자·LG CNS·LG에너지솔루션에 이어 삼성전자에서도 해킹으로 클라우드 업무 시스템의 내부 문서 수천 건이 유출된 정황이 포착됐다. 해커는 삼성전자의 외주",
      "forwarded_from": "",
      "document": "",
-     "views": "955",
+     "views": "959",
      "url": "https://t.me/jeilstock/47740"
     },
     {
@@ -1708,7 +1708,7 @@
      "preview": "네이버 뉴스 | 기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다 | NHN클라우드 해킹 사고의 여파에 기아의 온라인 쇼핑몰 '기아샵' 고객 약 90만명의 개인정보가 외부로 유출된 것으로 확인됐다. 고객 이름과 아이디 등 회원 정보뿐 아니라 차대번호와 차량번호, 차량 계약번호 등 차량",
      "forwarded_from": "",
      "document": "",
-     "views": "945",
+     "views": "949",
      "url": "https://t.me/jeilstock/47739"
     },
     {
@@ -1718,7 +1718,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.67K",
+     "views": "1.68K",
      "url": "https://t.me/jeilstock/47738"
     },
     {
@@ -1748,7 +1748,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.08K",
+     "views": "2.09K",
      "url": "https://t.me/jeilstock/47735"
     },
     {
