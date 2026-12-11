@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-12 02:59:55",
- "window_start_kst": "2026-12-11 04:59",
+ "generated_at_kst": "2026-12-12 03:24:45",
+ "window_start_kst": "2026-12-11 05:24",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 26426.0,
+  "price": 26479.5,
   "prev_close": 26015.0,
-  "change_pct": 1.58,
-  "time_kst": "2026-12-12 02:49"
+  "change_pct": 1.79,
+  "time_kst": "2026-12-12 03:14"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "IT조선 | [단독] NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해 - IT조선 | NHN클라우드 해킹에 따른 개인정보 유출 피해가 확산하고 있다. NHN페이코와 SK텔레콤의 쇼핑 서비스 ‘티딜’에 이어 기아의 공식 온라인 쇼핑몰 ‘기아샵’에서도",
      "forwarded_from": "",
      "document": "",
-     "views": "10K",
+     "views": "10.1K",
      "url": "https://t.me/FastStockNews/129358"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "네이버 뉴스 | JP모건·MS 수장, 사이버 공격 경고…“AI가 은행 등 핵심 인프라 교란할 수도” | 美의회에 AI 사이버공격 위협 경고 “주요 기관 대응능력 못 갖출 수도” AI, 2028년 말 인간 능력 뛰어넘을 수도“ JP모건체이스와 마이크로소프트(MS) 수장이 미국 의회 보고를 통해 인공지능(AI)을 활용한",
      "forwarded_from": "",
      "document": "",
-     "views": "14.5K",
+     "views": "14.6K",
      "url": "https://t.me/FastStockNews/129357"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "13.8K",
+     "views": "13.9K",
      "url": "https://t.me/FastStockNews/129355"
     },
     {
@@ -73,7 +73,7 @@
      "preview": "네이버 뉴스 | [속보] 최태원 회장 \"메모리 반도체 수요 무궁무진⋯성장 견조할 것\"",
      "forwarded_from": "",
      "document": "",
-     "views": "13.2K",
+     "views": "13.3K",
      "url": "https://t.me/FastStockNews/129353"
     },
     {
@@ -221,7 +221,7 @@
      "kst": "2026-12-11 13:45",
      "text": "[12/11, 국장이 또 정신 못차리는 이유, 키움 한지영]\n1.\n아침부터 시작하자마자 스피드카가 걸려버리더니,\n점심이 지난 지금도 코스피(-4%대), 코스닥(-3%대) 모두 정신을 계속 못차리고 있네요.\n슈퍼위크를 나름 잘 소화했다고 생각했지만, 지금 분위기는 그렇지 않은거 같습니다.\n————\n우선 하락의 배경을 추려보면,\n1) 12월 FOMC,11월 CPI에 대한 시장의 해석 변화\n- 이미 시장에서 예상했던 수준의 매파회의로 끝난줄 알았지만, 연준의 피봇 기대감이 약화됐다는 쪽으로 악재의 무게가 실림\n- 워시 의장이 지난 기자회견에서 주식시장의 혼란에 대해 크게 개의치 않은 입장을 표명했기 때문\n- 연준 긴축이 조기에 끝나지 않을 것이라는 불안감으로 확산되면서 위험선호심리 약화\n2) 엔스케일 데이터센터 공사 중단 소식에 따른 AI 산업불안 재확대\n- IPO 지연, 엔비디아와 신용보증 현상 지체 등으로 자금 조달 난항에 직면\n- 내년 1분기 공사 재개를 목표로 하고 있으나, 해당 데이터센터의 매각 가능성까지 거론되고 있는 실정\n3) 계속되는 조정에 따른 피로감과 스트레스 누적\n- 대형 이벤트를 잇따라 치르고, 그 과정에서 조정이 빈번하게 나오는 과정에서 시장의 피로감과 스트레스 증가\n- 악재에 반응하는 시장의 심리적 역치가 낮아지는 증상이 발생했을 가능성\n—————\n이정도로 찾아볼 수 있겠네요.\n2.\n생각해보면, 연준은 데이터 후행적으로 움직이고, 이들 또한 AI 산업의 순환금융 및 산업 전반의 성장, 그리고 주식시장 급락을 계속 좌시하지 않을 것으로 보입니다.\n또 엔스케일 사태는 일련의 돌발 변수일 수 있겠지만, 엔비디아가 지난 10월 말에 이들과 협상에서 채무불이행 발생 시 엔비디아가 해당 시설을 일시 인수한 뒤 매각 및 재임대를 주선하는 방안을 논의했었습니다.\n앤트로픽 역시 공급망 다변화를 추진 중에 있는 만큼, 엔스케일의 데이터센터 차질을  최종 수요 위축으로 확대 해석할 필요는 없다고 생각합니다.\n결국 오늘의 주가 급락은 3)에 해당되는 심리적인 요인, 즉 역치가 낮아지면서 노이즈성 재료에도 더 민감하게 반응하고 있는 영향이 가장 큰 듯합니다.\n얼어붙은 심리를 단번에 돌리는 것이 결코 쉬운 일이 아니고, 연말까지도 눈치보기 성격의 경계 장세가 지속될 수는 있겠지만,\n이미 바닥은 지난 11월 말에 확인했을 가능성이 높으며, 5,000부근에서는 저가 및 기계적 매수세(+증안펀드 집행 가능성)가 유입될 가능성도 열려 있기에,\n지금은 관망과 버티기가 현실적인 대응 방안이라고 생각합니다.\n참 어려운 장세이지만, 조금만 더 힘내셨으면 좋겠습니다.\n키움 한지영",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "키움증권 전략/시황 한지영",
      "document": "",
      "views": "9.21K",
      "url": "https://t.me/FastStockNews/129338"
@@ -323,7 +323,7 @@
      "preview": "네이버 뉴스 | 메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 | 메타의 인공지능(AI) 에이전트 앱 '뮤즈'가 국내 출시 첫날 설치자 수 40만 명, 일간 사용자 수 27만 명을 기록한 것으로 나타났다. 국내 AI 에이전트 앱 '피클'의 일간 사용자 수는 100만 명에 육박했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "12.2K",
+     "views": "12.3K",
      "url": "https://t.me/FastStockNews/129327"
     },
     {
@@ -343,7 +343,7 @@
      "preview": "네이버 뉴스 | 제테마, UAE서 보툴리눔 톡신 품목허가 획득 | 메디컬 에스테틱 전문기업 제테마가 아랍에미리트(UAE)에서 보툴리눔 톡신 제제 ‘제테마더톡신주 100단위(JETEMA THE TOXIN 100U)’의 품목허가를 받았다. 제테마는 UAE 보건당국으로부터 제테마더톡신주",
      "forwarded_from": "",
      "document": "",
-     "views": "13.2K",
+     "views": "13.3K",
      "url": "https://t.me/FastStockNews/129325"
     },
     {
@@ -391,7 +391,7 @@
      "kst": "2026-12-11 11:02",
      "text": "디아이티(110990)\n단일판매ㆍ공급계약체결\n📌\n규모\n기간대비 : 38.03 %\n매출대비 : 44.37 %\n계약총액 : 479 억원\n📌\n내용\n계약상대 : 에스케이하이닉스 (경기도 용인시)\n주요사업 : 반도체 소자 제조 및 판매 등\n계약내용 : 반도체 제조 장비\n계약조건 :\n장비인도 후 90%(30일 이내)\n검사 후 10%(30일 이내)\n📌\n일정 (약 1년 2개월)\n시작일 : 2026-12-10\n종료일 : 2028-01-26\n※ 시총 : 2,408 억원\n※ 현재가 : 12,740 원\n※ 2026-12-11 11:01:40\n공시 원문 보기",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "DAJU - 기업 공시",
      "document": "",
      "views": "10.7K",
      "url": "https://t.me/FastStockNews/129320"
@@ -613,7 +613,7 @@
      "preview": "네이버 뉴스 | [속보] 뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락 마감 | 美증시 하락 마감…다우 -3.13%, S&P500 -2.91%, 나스닥 -3.03%",
      "forwarded_from": "",
      "document": "",
-     "views": "15.2K",
+     "views": "15.3K",
      "url": "https://t.me/FastStockNews/129298"
     },
     {
@@ -642,7 +642,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.93K",
+     "views": "2.94K",
      "url": "https://t.me/YeouidoStory2/121006"
     },
     {
@@ -662,7 +662,7 @@
      "preview": "CBCNEWS | 한화솔루션, 美 종속회사 1568억원 규모 영업양도 결정…태양광 사업구조 재편 | [CBC뉴스] 한화솔루션은 종속회사인 한화큐셀 조지아(Hanwha Q CELLS Georgia, Inc.)가 태양광 모듈 제조 사업에 대한 영업양도를 결정했다고 11일 공시했다.양도가액은 1567억8815만5236원이다. 이는 태양광 모...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.64K",
+     "views": "3.65K",
      "url": "https://t.me/YeouidoStory2/121004"
     },
     {
@@ -672,7 +672,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261211코스피거래량.pdf",
-     "views": "3.19K",
+     "views": "3.2K",
      "url": "https://t.me/YeouidoStory2/121002"
     },
     {
@@ -682,7 +682,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.11K",
+     "views": "3.12K",
      "url": "https://t.me/YeouidoStory2/121001"
     },
     {
@@ -852,7 +852,7 @@
      "preview": "알파경제 | MS, 윈도 서버 보안 취약점 발견…일본 내 1만2000대 이상 공격 위험 - 알파경제 | [알파경제 =(고베) 우소연 특파원] 마이크로소프트(MS)가 윈도 운영체제(OS)를 탑재한 업무용 서버에서 심각한 보안 취약점을 발견했다.별도의 로그인이나 복잡한",
      "forwarded_from": "",
      "document": "",
-     "views": "3.1K",
+     "views": "3.11K",
      "url": "https://t.me/YeouidoStory2/120984"
     },
     {
@@ -932,7 +932,7 @@
      "preview": "BIOTIMES | 루닛, 유방암 위험 예측 AI FDA 재신청∙∙∙경쟁 제품 2종 이미 허가 | [바이오타임즈] 유방촬영 영상으로 향후 5년 내 유방암 발생 위험을 예측하는 인공지능(AI) 솔루션의 미국 허가 경쟁에 루닛이 다시 뛰어든다. 루닛은 유방암 위험",
      "forwarded_from": "",
      "document": "",
-     "views": "3.17K",
+     "views": "3.18K",
      "url": "https://t.me/YeouidoStory2/120976"
     },
     {
@@ -1339,11 +1339,21 @@
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 20,
+   "count": 21,
    "pages_read": 2,
    "oldest_seen_kst": "2026-12-10 10:33",
-   "latest_kst": "2026-12-11 18:00",
+   "latest_kst": "2026-12-12 03:10",
    "posts": [
+    {
+     "id": 54860,
+     "kst": "2026-12-12 03:10",
+     "text": "📊\n경제지표 속보\n12.12 03:00\n⭐\n⭐\n🇺🇸\n베이커휴즈 원유 시추기 수 (U.S. Baker Hughes Oil Rig Count)\n실제\n472\n(이전 470)\n⭐\n⭐\n🇺🇸\n베이커휴즈 전체 시추기 수 (U.S. Baker Hughes Total Rig Count)\n실제\n608\n(이전 607)\n📌\nBilanx Research\n📎\n주식소리통 NEO",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "29",
+     "url": "https://t.me/davidstocknew/54860"
+    },
     {
      "id": 54859,
      "kst": "2026-12-11 18:00",
@@ -1351,7 +1361,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "816",
+     "views": "832",
      "url": "https://t.me/davidstocknew/54859"
     },
     {
@@ -1361,7 +1371,7 @@
      "preview": "네이버 뉴스 | [코인뉴스] 비트코인 반등 막혔는데…선물은 늘었다 | 비트코인이 4만6000달러대에서 좀처럼 벗어나지 못하고 있다. 최근 급락 이후 기관투자자들이 선물 포지션을 줄이는 반면 개인투자자 중심의 거래소에서는 미결제약정이 늘어나면서 시장의 방향성을 둘러싼 불확실성이 커지고",
      "forwarded_from": "",
      "document": "",
-     "views": "1.14K",
+     "views": "1.15K",
      "url": "https://t.me/davidstocknew/54858"
     },
     {
@@ -1371,7 +1381,7 @@
      "preview": "네이버 뉴스 | 주가는 식었는데 TSMC 역대 11월 최대 매출…대만 AI 공급망의 ‘엇갈린 신호’ | 인공지능(AI) 투자 수익성을 둘러싼 우려로 대만 반도체주가 최근 한 달간 조정받았지만, 실제 공급망에서는 매출 증가와 생산 능력 선점이 이어지고 있다. 11일 금융투자업계에 따르면 대만 가권지수는 전날 38880.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.35K",
+     "views": "1.36K",
      "url": "https://t.me/davidstocknew/54857"
     },
     {
@@ -1421,7 +1431,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "943",
+     "views": "944",
      "url": "https://t.me/davidstocknew/54852"
     },
     {
@@ -1461,7 +1471,7 @@
      "preview": "뉴시스 | [속보]12월 1~10일 수출 377억달러 '역대 최대'…반도체 181억달러 | [속보]12월 1~10일 수출 377억달러 '역대 최대'…반도체 181억달러",
      "forwarded_from": "",
      "document": "",
-     "views": "3.03K",
+     "views": "3.04K",
      "url": "https://t.me/davidstocknew/54848"
     },
     {
@@ -1560,7 +1570,7 @@
      "preview": "Demokratis.co.id | Perijove COVID Variant Gains Ground Across the United States | The highly mutated Perijove COVID variant is spreading across the US, prompting health experts to recommend vaccination, masking, and testing.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.48K",
+     "views": "1.49K",
      "url": "https://t.me/newszzang/37921"
     },
     {
@@ -1589,7 +1599,7 @@
      "preview": "네이버 뉴스 | 메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 | 메타의 인공지능(AI) 에이전트 앱 '뮤즈'가 국내 출시 첫날 설치자 수 40만 명, 일간 사용자 수 27만 명을 기록한 것으로 나타났다. 국내 AI 에이전트 앱 '피클'의 일간 사용자 수는 100만 명에 육박했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "447",
+     "views": "451",
      "url": "https://t.me/triple_stock/17756"
     },
     {
@@ -1599,7 +1609,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "705",
+     "views": "708",
      "url": "https://t.me/triple_stock/17755"
     },
     {
@@ -1619,7 +1629,7 @@
      "preview": "Wallstreetcn | 全球多行业网络安全警报频传，一文梳理本季度重大故障与数据泄露事件 - 华尔街见闻 | 今年第四季度，全球金融、航空、零售及政府机构密集遭遇AI驱动的网络攻击与系统故障。随着低成本AI渗透工具普及，黑客攻击门槛大幅降低，威胁更从数据窃取蔓延至冷链、油轮推进器等物理基础设施，企业与市场运营风险显著承压。",
      "forwarded_from": "",
      "document": "",
-     "views": "1.68K",
+     "views": "1.69K",
      "url": "https://t.me/triple_stock/17753"
     },
     {
@@ -1649,7 +1659,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "873",
+     "views": "874",
      "url": "https://t.me/triple_stock/17750"
     },
     {
@@ -1688,7 +1698,7 @@
      "preview": "IT조선 | [단독] 삼성도 뚫렸나…  협력사 통해 클라우드 해킹 정황 포착 - IT조선 | LG전자·LG CNS·LG에너지솔루션에 이어 삼성전자에서도 해킹으로 클라우드 업무 시스템의 내부 문서 수천 건이 유출된 정황이 포착됐다. 해커는 삼성전자의 외주",
      "forwarded_from": "",
      "document": "",
-     "views": "933",
+     "views": "947",
      "url": "https://t.me/jeilstock/47740"
     },
     {
@@ -1698,7 +1708,7 @@
      "preview": "네이버 뉴스 | 기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다 | NHN클라우드 해킹 사고의 여파에 기아의 온라인 쇼핑몰 '기아샵' 고객 약 90만명의 개인정보가 외부로 유출된 것으로 확인됐다. 고객 이름과 아이디 등 회원 정보뿐 아니라 차대번호와 차량번호, 차량 계약번호 등 차량",
      "forwarded_from": "",
      "document": "",
-     "views": "924",
+     "views": "938",
      "url": "https://t.me/jeilstock/47739"
     },
     {
@@ -1708,7 +1718,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.66K",
+     "views": "1.67K",
      "url": "https://t.me/jeilstock/47738"
     },
     {
@@ -1797,7 +1807,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.1K",
+     "views": "3.11K",
      "url": "https://t.me/pharmbiohana/12287"
     },
     {
@@ -1847,7 +1857,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.67K",
+     "views": "3.68K",
      "url": "https://t.me/pharmbiohana/12281"
     },
     {
