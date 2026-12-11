@@ -16,7 +16,6 @@ from bs4 import BeautifulSoup
 KST = timezone(timedelta(hours=9))
 CHANNELS = {
     "FastStockNews": "주식 급등일보",
-    "sunstudy111": "선진짱 주식공부방",
     "YeouidoStory2": "여의도스토리",
     "davidstocknew": "주식소리통 NEO",
     "newszzang": "세모뉴",
@@ -44,6 +43,29 @@ def fetch(url):
             pass
         time.sleep(2 + attempt * 2)
     return None
+
+
+NQ_URL = "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?range=1d&interval=5m"
+
+
+def nq_futures():
+    """미니 나스닥 선물(NQ=F) 현재가와 전일 대비 등락률. 실패해도 텔레그램 수집은 계속한다."""
+    try:
+        body = fetch(NQ_URL)
+        if not body:
+            return {"error": "읽기 실패"}
+        meta = json.loads(body)["chart"]["result"][0]["meta"]
+        price = meta["regularMarketPrice"]
+        prev = meta["chartPreviousClose"]
+        at = datetime.fromtimestamp(meta["regularMarketTime"], KST)
+        return {
+            "price": price,
+            "prev_close": prev,
+            "change_pct": round((price / prev - 1) * 100, 2),
+            "time_kst": at.strftime("%Y-%m-%d %H:%M"),
+        }
+    except Exception as e:
+        return {"error": f"{type(e).__name__} {e}"}
 
 
 def parse(html, channel):
@@ -133,6 +155,7 @@ def main():
         "generated_at_kst": now.strftime("%Y-%m-%d %H:%M:%S"),
         "window_start_kst": since.strftime("%Y-%m-%d %H:%M"),
         "trigger": os.environ.get("GITHUB_EVENT_NAME", "local"),
+        "nq_futures": nq_futures(),
         "channels": {},
         "errors": [],
     }
@@ -156,6 +179,7 @@ def main():
         json.dump(result, f, ensure_ascii=False, indent=1)
     print(
         result["generated_at_kst"],
+        result["nq_futures"],
         {k: v["count"] for k, v in result["channels"].items()},
         result["errors"],
     )
