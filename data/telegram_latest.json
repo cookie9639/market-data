@@ -1,6 +1,6 @@
 {
- "generated_at_kst": "2026-12-12 12:21:55",
- "window_start_kst": "2026-12-11 14:21",
+ "generated_at_kst": "2026-12-12 12:29:15",
+ "window_start_kst": "2026-12-11 14:29",
  "trigger": "schedule",
  "nq_futures": {
   "price": 26348.5,
@@ -11,7 +11,7 @@
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 19,
+   "count": 17,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-11 14:16",
    "latest_kst": "2026-12-12 10:22",
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "5.2K",
+     "views": "5.33K",
      "url": "https://t.me/FastStockNews/129360"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "뉴스톱 | 뉴욕증시, 유가 6%급락 속 혼조 마감...나스닥 1.1%↑ | 국제유가가 넉 달 만에 최저 수준으로 급락한 가운데 저가 매수세가 기술주로 몰리며 주요 지수는 혼조세로 장 마감했다.  12일 연합뉴스 보도에 따르면 미국 뉴욕증시는 전날 급락에 따른 반발 매수세가 유입되면서 기술주를 중심으로 반등하며 혼조 마감했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "5.29K",
+     "views": "5.42K",
      "url": "https://t.me/FastStockNews/129359"
     },
     {
@@ -103,7 +103,7 @@
      "preview": "디일렉(THE ELEC) | 후성, 불화수소 세계 1위 日스텔라케미파에 원료 5년간 공급 - 디일렉(THE ELEC) | 후성이 세계 1위 고순도 불화수소 업체인 일본 스텔라케미파에 무수불산(AHF:Anhydrous Hydrogen Fluoride)을 5년간 공급하기로 했다. 201",
      "forwarded_from": "",
      "document": "",
-     "views": "13K",
+     "views": "13.1K",
      "url": "https://t.me/FastStockNews/129352"
     },
     {
@@ -185,26 +185,6 @@
      "document": "",
      "views": "11.6K",
      "url": "https://t.me/FastStockNews/129344"
-    },
-    {
-     "id": 129343,
-     "kst": "2026-12-11 14:26",
-     "text": "✅\n피클·뮤즈 돌풍에 배경훈 \"모두의 AI는 안전해…통제가능 여부가 중요\"\nhttps://n.news.naver.com/mnews/article/008/0005454148?sid=105",
-     "preview": "네이버 뉴스 | 피클·뮤즈 돌풍에 배경훈 \"모두의 AI는 안전해…통제가능 여부가 중요\" | \"우리가 우리의 기술로 만든 AI 에이전트 서비스를 시작할 수 있다는 게 가장 중요합니다.\" 배경훈 부총리 겸 과학기술정보통신부 장관이 11일 서울 동대문디자인플라자에서 기자들과 만나 최근 빅테크들의 AI 에이전트",
-     "forwarded_from": "",
-     "document": "",
-     "views": "12.4K",
-     "url": "https://t.me/FastStockNews/129343"
-    },
-    {
-     "id": 129342,
-     "kst": "2026-12-11 14:22",
-     "text": "✅\n美 함정 분산건조 법제화 추진...K조선, 블록 공급 기회 '주목'\nhttps://www.ebn.co.kr/news/articleView.html?idxno=1734417",
-     "preview": "이비엔(EBN)뉴스센터 | 美 함정 분산건조 법제화 추진...K조선, 블록 공급 기회 '주목' - 이비엔(EBN)뉴스센터 | 미국의 2027회계연도 국방수권법(NDAA) 상·하원 합의안에 담긴 함정 분산건조 확대 방안이 국내 조선사의 미국 방산시장 진출에 새로운 기회가 될 수 있어 주목",
-     "forwarded_from": "",
-     "document": "",
-     "views": "13.1K",
-     "url": "https://t.me/FastStockNews/129342"
     }
    ]
   },
@@ -222,7 +202,7 @@
      "preview": "newsmailer.einfomax.co.kr | \"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나 | 연합인포맥스 뉴스",
      "forwarded_from": "",
      "document": "",
-     "views": "863",
+     "views": "911",
      "url": "https://t.me/YeouidoStory2/121008"
     },
     {
@@ -232,7 +212,7 @@
      "preview": "이투데이 | [주간증시전망] 美·中 정상회담·PPI 주목…\"다음주 코스피 5000~5900선 전망\" | (이미지=구글 노트북 LM)이번주 국내 증시는 미국 연방준비제도(Fed·연준)의 금리 인상과 엔비디아의 분기보고서 제출 지연 등 불확실성이 겹치며 하",
      "forwarded_from": "",
      "document": "",
-     "views": "900",
+     "views": "946",
      "url": "https://t.me/YeouidoStory2/121007"
     },
     {
@@ -242,7 +222,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.77K",
+     "views": "3.79K",
      "url": "https://t.me/YeouidoStory2/121006"
     },
     {
@@ -272,7 +252,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261211코스피거래량.pdf",
-     "views": "3.62K",
+     "views": "3.63K",
      "url": "https://t.me/YeouidoStory2/121002"
     },
     {
@@ -329,7 +309,7 @@
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 8,
+   "count": 7,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-11 08:05",
    "latest_kst": "2026-12-12 07:00",
@@ -341,7 +321,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "680",
+     "views": "682",
      "url": "https://t.me/davidstocknew/54864"
     },
     {
@@ -351,7 +331,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "633",
+     "views": "635",
      "url": "https://t.me/davidstocknew/54862"
     },
     {
@@ -361,7 +341,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "665",
+     "views": "667",
      "url": "https://t.me/davidstocknew/54861"
     },
     {
@@ -371,7 +351,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "726",
+     "views": "728",
      "url": "https://t.me/davidstocknew/54860"
     },
     {
@@ -403,16 +383,6 @@
      "document": "",
      "views": "1.46K",
      "url": "https://t.me/davidstocknew/54857"
-    },
-    {
-     "id": 54856,
-     "kst": "2026-12-11 14:22",
-     "text": "🌇\n셰르파 K의 마감시황\n,\n오후 3시\n방송\n오후 3시, 셰르파 K\n와 함께하는\n국내 증시 마감시황 라이브\n🎙\n오늘의 방송\n외국인 2조 투매에 또 터진 사이드카...\n다음주가 더 위험하다?\nhttps://youtube.com/live/iUM0-Ug2ikU?feature=share\n이번 한 주도 수고 많으셨습니다.\n잠시 후에 뵙겠습니다\n🙏\n유튜브 '주식제값찾기'\n구독\n❤️\n좋아요\n👍\n알림 설정\n🔔",
-     "preview": "YouTube | 외국인 2조 투매에 또 터진 사이드카... 다음주가 더 위험하다? #셰르파K의마감시황 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.32K",
-     "url": "https://t.me/davidstocknew/54856"
     }
    ]
   },
@@ -438,7 +408,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "470",
+     "views": "503",
      "url": "https://t.me/triple_stock/17761"
     },
     {
@@ -448,7 +418,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "680",
+     "views": "728",
      "url": "https://t.me/triple_stock/17760"
     },
     {
@@ -458,7 +428,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "661",
+     "views": "699",
      "url": "https://t.me/triple_stock/17758"
     },
     {
@@ -468,7 +438,7 @@
      "preview": "Crypto Briefing | CoreWeave removed from NASDAQ 100 in annual reconstitution | CoreWeave removed from the Nasdaq 100 index. Bankruptcy by December 31, 2027, priced at 15% YES.",
      "forwarded_from": "",
      "document": "",
-     "views": "619",
+     "views": "652",
      "url": "https://t.me/triple_stock/17757"
     },
     {
@@ -478,7 +448,7 @@
      "preview": "네이버 뉴스 | 메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 | 메타의 인공지능(AI) 에이전트 앱 '뮤즈'가 국내 출시 첫날 설치자 수 40만 명, 일간 사용자 수 27만 명을 기록한 것으로 나타났다. 국내 AI 에이전트 앱 '피클'의 일간 사용자 수는 100만 명에 육박했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "692",
+     "views": "699",
      "url": "https://t.me/triple_stock/17756"
     },
     {
@@ -517,7 +487,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.06K",
+     "views": "1.11K",
      "url": "https://t.me/jeilstock/47750"
     },
     {
@@ -527,7 +497,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.09K",
+     "views": "3.25K",
      "url": "https://t.me/jeilstock/47748"
     },
     {
@@ -537,7 +507,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "930",
+     "views": "963",
      "url": "https://t.me/jeilstock/47747"
     },
     {
@@ -547,7 +517,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.03K",
+     "views": "1.08K",
      "url": "https://t.me/jeilstock/47746"
     },
     {
@@ -557,7 +527,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.06K",
+     "views": "1.1K",
      "url": "https://t.me/jeilstock/47745"
     },
     {
@@ -567,7 +537,7 @@
      "preview": "네이버 뉴스 | 美 AI해킹 비상…트럼프, 연방·주정부에 사이버보안 점검 지시 | 도널드 트럼프 미국 대통령은 11일(현지시간) 연방정부와 주정부에 사이버보안 실태를 점검하고 취약점을 보완하라고 지시했습니다. 인공지능(AI) 기술을 동원한 것으로 추정되는 외국 적대세력의 해킹에 연방기관과 주정부가",
      "forwarded_from": "",
      "document": "",
-     "views": "1.04K",
+     "views": "1.08K",
      "url": "https://t.me/jeilstock/47744"
     },
     {
@@ -577,7 +547,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "836",
+     "views": "860",
      "url": "https://t.me/jeilstock/47743"
     },
     {
@@ -587,7 +557,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "857",
+     "views": "885",
      "url": "https://t.me/jeilstock/47742"
     },
     {
@@ -597,7 +567,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합) | 엔비디아 1.5%↑…필리 반도체 지수도 4.2% 올라 네타냐후 퇴진에 국제유가 6%↓…인플레 완화 기대 김연숙 특파원 = 11일(현지시간) 미국 뉴욕증시는 전날 급락에 따른 반발 매수세가 유입되면서 기술주를 중심으로",
      "forwarded_from": "",
      "document": "",
-     "views": "708",
+     "views": "727",
      "url": "https://t.me/jeilstock/47741"
     },
     {
@@ -617,7 +587,7 @@
      "preview": "네이버 뉴스 | 기아샵 고객 90만명 개인정보 유출…차대·차량번호까지 털렸다 | NHN클라우드 해킹 사고의 여파에 기아의 온라인 쇼핑몰 '기아샵' 고객 약 90만명의 개인정보가 외부로 유출된 것으로 확인됐다. 고객 이름과 아이디 등 회원 정보뿐 아니라 차대번호와 차량번호, 차량 계약번호 등 차량",
      "forwarded_from": "",
      "document": "",
-     "views": "1.63K",
+     "views": "1.64K",
      "url": "https://t.me/jeilstock/47739"
     },
     {
@@ -646,7 +616,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.34K",
+     "views": "1.36K",
      "url": "https://t.me/pharmbiohana/12289"
     },
     {
