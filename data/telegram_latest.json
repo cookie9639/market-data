@@ -1,6 +1,6 @@
 {
- "generated_at_kst": "2026-12-12 12:13:03",
- "window_start_kst": "2026-12-11 14:13",
+ "generated_at_kst": "2026-12-12 12:21:55",
+ "window_start_kst": "2026-12-11 14:21",
  "trigger": "schedule",
  "nq_futures": {
   "price": 26348.5,
@@ -11,9 +11,9 @@
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 20,
-   "pages_read": 2,
-   "oldest_seen_kst": "2026-12-11 11:08",
+   "count": 19,
+   "pages_read": 1,
+   "oldest_seen_kst": "2026-12-11 14:16",
    "latest_kst": "2026-12-12 10:22",
    "posts": [
     {
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "5.01K",
+     "views": "5.2K",
      "url": "https://t.me/FastStockNews/129360"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "뉴스톱 | 뉴욕증시, 유가 6%급락 속 혼조 마감...나스닥 1.1%↑ | 국제유가가 넉 달 만에 최저 수준으로 급락한 가운데 저가 매수세가 기술주로 몰리며 주요 지수는 혼조세로 장 마감했다.  12일 연합뉴스 보도에 따르면 미국 뉴욕증시는 전날 급락에 따른 반발 매수세가 유입되면서 기술주를 중심으로 반등하며 혼조 마감했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "5.1K",
+     "views": "5.29K",
      "url": "https://t.me/FastStockNews/129359"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "IT조선 | [단독] NHN클라우드 해킹 일파만파…NHN커머스 거쳐 기아까지 피해 - IT조선 | NHN클라우드 해킹에 따른 개인정보 유출 피해가 확산하고 있다. NHN페이코와 SK텔레콤의 쇼핑 서비스 ‘티딜’에 이어 기아의 공식 온라인 쇼핑몰 ‘기아샵’에서도",
      "forwarded_from": "",
      "document": "",
-     "views": "13.7K",
+     "views": "13.8K",
      "url": "https://t.me/FastStockNews/129358"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "네이버 뉴스 | JP모건·MS 수장, 사이버 공격 경고…“AI가 은행 등 핵심 인프라 교란할 수도” | 美의회에 AI 사이버공격 위협 경고 “주요 기관 대응능력 못 갖출 수도” AI, 2028년 말 인간 능력 뛰어넘을 수도“ JP모건체이스와 마이크로소프트(MS) 수장이 미국 의회 보고를 통해 인공지능(AI)을 활용한",
      "forwarded_from": "",
      "document": "",
-     "views": "17.7K",
+     "views": "17.8K",
      "url": "https://t.me/FastStockNews/129357"
     },
     {
@@ -113,7 +113,7 @@
      "preview": "네이버 뉴스 | [단독]네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\" | 네이버(035420)가 연내 출시할 개인형 인공지능(AI) 에이전트의 이름을 '버드'로 정했다. 검색부터 쇼핑·예약·결제까지 아우르는 자체 서비스 생태계를 기반으로 이용자의 일상 속 업무를 대신 수행하는 AI 에이전",
      "forwarded_from": "",
      "document": "",
-     "views": "12.3K",
+     "views": "12.4K",
      "url": "https://t.me/FastStockNews/129351"
     },
     {
@@ -173,7 +173,7 @@
      "preview": "데일리시큐 | 케이사인, 인공위성 통신 인프라 대상 양자내성암호 실증 성과 발표 | 케이사인(대표 구자동, 최현철)이 지난 9일 서울 시그니엘 서울에서 열린 ‘2026 양자내성암호 전환 성과공유회’에서 우주 분야 양자내성암호(PQC) 시범전환 사",
      "forwarded_from": "",
      "document": "",
-     "views": "13.3K",
+     "views": "13.4K",
      "url": "https://t.me/FastStockNews/129345"
     },
     {
@@ -183,7 +183,7 @@
      "preview": "네이버 뉴스 | 주가는 식었는데 TSMC 역대 11월 최대 매출…대만 AI 공급망의 ‘엇갈린 신호’ | 인공지능(AI) 투자 수익성을 둘러싼 우려로 대만 반도체주가 최근 한 달간 조정받았지만, 실제 공급망에서는 매출 증가와 생산 능력 선점이 이어지고 있다. 11일 금융투자업계에 따르면 대만 가권지수는 전날 38880.",
      "forwarded_from": "",
      "document": "",
-     "views": "11.5K",
+     "views": "11.6K",
      "url": "https://t.me/FastStockNews/129344"
     },
     {
@@ -205,22 +205,12 @@
      "document": "",
      "views": "13.1K",
      "url": "https://t.me/FastStockNews/129342"
-    },
-    {
-     "id": 129341,
-     "kst": "2026-12-11 14:16",
-     "text": "✅\n삼성전자, 기지국 서버 2대를 1대로…美 6G 시장 선점 나서\nhttps://sateconomy.co.kr/news/view/1065587387690820",
-     "preview": "sateconomy.co.kr | 삼성전자, 기지국 서버 2대를 1대로…美 6G 시장 선점 나서 | 버라이즌 차세대 가상화 기지국 상용화셀 처리용량 2.5배·전력당 성능 1.75배 향상통신망 구축·운영비 절감…AI 기반 네트워크 경쟁력 강화",
-     "forwarded_from": "",
-     "document": "",
-     "views": "13.7K",
-     "url": "https://t.me/FastStockNews/129341"
     }
    ]
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 12,
+   "count": 11,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-11 11:45",
    "latest_kst": "2026-12-12 11:29",
@@ -232,7 +222,7 @@
      "preview": "newsmailer.einfomax.co.kr | \"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나 | 연합인포맥스 뉴스",
      "forwarded_from": "",
      "document": "",
-     "views": "771",
+     "views": "863",
      "url": "https://t.me/YeouidoStory2/121008"
     },
     {
@@ -242,7 +232,7 @@
      "preview": "이투데이 | [주간증시전망] 美·中 정상회담·PPI 주목…\"다음주 코스피 5000~5900선 전망\" | (이미지=구글 노트북 LM)이번주 국내 증시는 미국 연방준비제도(Fed·연준)의 금리 인상과 엔비디아의 분기보고서 제출 지연 등 불확실성이 겹치며 하",
      "forwarded_from": "",
      "document": "",
-     "views": "810",
+     "views": "900",
      "url": "https://t.me/YeouidoStory2/121007"
     },
     {
@@ -252,7 +242,7 @@
      "preview": "팍스경제TV | 태성, 심텍에 ‘동도금 장비’ 공급… 반도체 기판 도금 사업 본격화 | PCB 제조장비 전문기업 태성이 오늘(11일) 심텍으로부터 약 46억원 규모의 AI 서버용 반도체 기판 ‘비아 필(Via Fill) 동도금 장비’를 수주했다고 밝혔습니다.기존 표면처리 전·...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.74K",
+     "views": "3.77K",
      "url": "https://t.me/YeouidoStory2/121006"
     },
     {
@@ -262,7 +252,7 @@
      "preview": "디일렉(THE ELEC) | 후성, 불화수소 세계 1위 日스텔라케미파에 원료 5년간 공급 - 디일렉(THE ELEC) | 후성이 세계 1위 고순도 불화수소 업체인 일본 스텔라케미파에 무수불산(AHF:Anhydrous Hydrogen Fluoride)을 5년간 공급하기로 했다. 201",
      "forwarded_from": "",
      "document": "",
-     "views": "12.4K",
+     "views": "12.5K",
      "url": "https://t.me/YeouidoStory2/121005"
     },
     {
@@ -272,7 +262,7 @@
      "preview": "CBCNEWS | 한화솔루션, 美 종속회사 1568억원 규모 영업양도 결정…태양광 사업구조 재편 | [CBC뉴스] 한화솔루션은 종속회사인 한화큐셀 조지아(Hanwha Q CELLS Georgia, Inc.)가 태양광 모듈 제조 사업에 대한 영업양도를 결정했다고 11일 공시했다.양도가액은 1567억8815만5236원이다. 이는 태양광 모...",
      "forwarded_from": "",
      "document": "",
-     "views": "4.15K",
+     "views": "4.16K",
      "url": "https://t.me/YeouidoStory2/121004"
     },
     {
@@ -322,7 +312,7 @@
      "preview": "데일리시큐 | 케이사인, 인공위성 통신 인프라 대상 양자내성암호 실증 성과 발표 | 케이사인(대표 구자동, 최현철)이 지난 9일 서울 시그니엘 서울에서 열린 ‘2026 양자내성암호 전환 성과공유회’에서 우주 분야 양자내성암호(PQC) 시범전환 사",
      "forwarded_from": "",
      "document": "",
-     "views": "3.28K",
+     "views": "3.29K",
      "url": "https://t.me/YeouidoStory2/120998"
     },
     {
@@ -332,24 +322,14 @@
      "preview": "서울경제 | 독감 입원환자 7년 만에 최다…양성 사망 신고도 급증 | 인플루엔자(독감) 유행이 7주 연속 확산하면서 주간 입원환자 수가 약 7년 만에 최대치를 기록했다. 입원환자 수가 이미 지난 절기 정점의 2.5배에 달한 가운데 인플루엔자 양성 사망 신고도 일주일 새 80% 넘게 증가했다. 11일 질병관리청에 따르면 12월 첫째 주(1",
      "forwarded_from": "",
      "document": "",
-     "views": "3.48K",
+     "views": "3.49K",
      "url": "https://t.me/YeouidoStory2/120997"
-    },
-    {
-     "id": 120996,
-     "kst": "2026-12-11 14:17",
-     "text": "염호 이어 호주 광산까지…포스코, 글로벌 리튬 공급망 넓힌다\nhttps://www.etoday.co.kr/news/view/2659906?trc=ir_news",
-     "preview": "이투데이 | 염호 이어 호주 광산까지…포스코, 글로벌 리튬 공급망 넓힌다 | 7억6500만달러 규모 광산 지분 인수 완료2033년 리튬 생산능력 17만3000t 목표 ▲서울 강남구 포스코센터에 걸려 있는 포스코 깃발. (사진제공=포스코)",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.53K",
-     "url": "https://t.me/YeouidoStory2/120996"
     }
    ]
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 9,
+   "count": 8,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-11 08:05",
    "latest_kst": "2026-12-12 07:00",
@@ -361,7 +341,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "675",
+     "views": "680",
      "url": "https://t.me/davidstocknew/54864"
     },
     {
@@ -371,7 +351,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "626",
+     "views": "633",
      "url": "https://t.me/davidstocknew/54862"
     },
     {
@@ -381,7 +361,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "659",
+     "views": "665",
      "url": "https://t.me/davidstocknew/54861"
     },
     {
@@ -391,7 +371,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "721",
+     "views": "726",
      "url": "https://t.me/davidstocknew/54860"
     },
     {
@@ -433,16 +413,6 @@
      "document": "",
      "views": "1.32K",
      "url": "https://t.me/davidstocknew/54856"
-    },
-    {
-     "id": 54855,
-     "kst": "2026-12-11 14:14",
-     "text": "[하이라이트]삼성전자·SK하이닉스만 올라선 부족하다, 한국 증시가 살아나는 진짜 신호\nhttps://youtu.be/8tgbev39iz4?si=nnyVhfFXUohV2Yk9",
-     "preview": "YouTube | [하이라이트]삼성전자·SK하이닉스만 올라선 부족하다, 한국 증시가 살아나는 진짜 신호 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.29K",
-     "url": "https://t.me/davidstocknew/54855"
     }
    ]
   },
@@ -468,7 +438,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "428",
+     "views": "470",
      "url": "https://t.me/triple_stock/17761"
     },
     {
@@ -478,7 +448,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "627",
+     "views": "680",
      "url": "https://t.me/triple_stock/17760"
     },
     {
@@ -488,7 +458,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "616",
+     "views": "661",
      "url": "https://t.me/triple_stock/17758"
     },
     {
@@ -498,7 +468,7 @@
      "preview": "Crypto Briefing | CoreWeave removed from NASDAQ 100 in annual reconstitution | CoreWeave removed from the Nasdaq 100 index. Bankruptcy by December 31, 2027, priced at 15% YES.",
      "forwarded_from": "",
      "document": "",
-     "views": "585",
+     "views": "619",
      "url": "https://t.me/triple_stock/17757"
     },
     {
@@ -508,7 +478,7 @@
      "preview": "네이버 뉴스 | 메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 | 메타의 인공지능(AI) 에이전트 앱 '뮤즈'가 국내 출시 첫날 설치자 수 40만 명, 일간 사용자 수 27만 명을 기록한 것으로 나타났다. 국내 AI 에이전트 앱 '피클'의 일간 사용자 수는 100만 명에 육박했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "683",
+     "views": "692",
      "url": "https://t.me/triple_stock/17756"
     },
     {
@@ -518,7 +488,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "996",
+     "views": "1.01K",
      "url": "https://t.me/triple_stock/17755"
     },
     {
@@ -528,7 +498,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.89K",
+     "views": "1.9K",
      "url": "https://t.me/triple_stock/17754"
     }
    ]
@@ -547,7 +517,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.02K",
+     "views": "1.06K",
      "url": "https://t.me/jeilstock/47750"
     },
     {
@@ -557,7 +527,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.91K",
+     "views": "3.09K",
      "url": "https://t.me/jeilstock/47748"
     },
     {
@@ -567,7 +537,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "894",
+     "views": "930",
      "url": "https://t.me/jeilstock/47747"
     },
     {
@@ -577,7 +547,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "995",
+     "views": "1.03K",
      "url": "https://t.me/jeilstock/47746"
     },
     {
@@ -587,7 +557,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.01K",
+     "views": "1.06K",
      "url": "https://t.me/jeilstock/47745"
     },
     {
@@ -597,7 +567,7 @@
      "preview": "네이버 뉴스 | 美 AI해킹 비상…트럼프, 연방·주정부에 사이버보안 점검 지시 | 도널드 트럼프 미국 대통령은 11일(현지시간) 연방정부와 주정부에 사이버보안 실태를 점검하고 취약점을 보완하라고 지시했습니다. 인공지능(AI) 기술을 동원한 것으로 추정되는 외국 적대세력의 해킹에 연방기관과 주정부가",
      "forwarded_from": "",
      "document": "",
-     "views": "1.02K",
+     "views": "1.04K",
      "url": "https://t.me/jeilstock/47744"
     },
     {
@@ -607,7 +577,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "819",
+     "views": "836",
      "url": "https://t.me/jeilstock/47743"
     },
     {
@@ -617,7 +587,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "834",
+     "views": "857",
      "url": "https://t.me/jeilstock/47742"
     },
     {
@@ -627,7 +597,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합) | 엔비디아 1.5%↑…필리 반도체 지수도 4.2% 올라 네타냐후 퇴진에 국제유가 6%↓…인플레 완화 기대 김연숙 특파원 = 11일(현지시간) 미국 뉴욕증시는 전날 급락에 따른 반발 매수세가 유입되면서 기술주를 중심으로",
      "forwarded_from": "",
      "document": "",
-     "views": "689",
+     "views": "708",
      "url": "https://t.me/jeilstock/47741"
     },
     {
@@ -637,7 +607,7 @@
      "preview": "IT조선 | [단독] 삼성도 뚫렸나…  협력사 통해 클라우드 해킹 정황 포착 - IT조선 | LG전자·LG CNS·LG에너지솔루션에 이어 삼성전자에서도 해킹으로 클라우드 업무 시스템의 내부 문서 수천 건이 유출된 정황이 포착됐다. 해커는 삼성전자의 외주",
      "forwarded_from": "",
      "document": "",
-     "views": "1.67K",
+     "views": "1.68K",
      "url": "https://t.me/jeilstock/47740"
     },
     {
@@ -676,7 +646,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.32K",
+     "views": "1.34K",
      "url": "https://t.me/pharmbiohana/12289"
     },
     {
@@ -686,7 +656,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.75K",
+     "views": "2.76K",
      "url": "https://t.me/pharmbiohana/12288"
     }
    ]
