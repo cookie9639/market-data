@@ -1,21 +1,31 @@
 {
- "generated_at_kst": "2026-12-15 08:17:00",
- "window_start_kst": "2026-12-14 10:17",
- "trigger": "schedule",
+ "generated_at_kst": "2026-12-15 08:20:40",
+ "window_start_kst": "2026-12-14 10:20",
+ "trigger": "workflow_dispatch",
  "nq_futures": {
-  "price": 26372.75,
+  "price": 26347.5,
   "prev_close": 26260.75,
-  "change_pct": 0.43,
-  "time_kst": "2026-12-15 08:06"
+  "change_pct": 0.33,
+  "time_kst": "2026-12-15 08:10"
  },
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 53,
+   "count": 54,
    "pages_read": 3,
-   "oldest_seen_kst": "2026-12-14 09:38",
-   "latest_kst": "2026-12-15 08:14",
+   "oldest_seen_kst": "2026-12-14 09:44",
+   "latest_kst": "2026-12-15 08:16",
    "posts": [
+    {
+     "id": 129447,
+     "kst": "2026-12-15 08:16",
+     "text": "✅\n삼성SDS, 앤스로픽 '클로드' 공식 리셀러 됐다…전 과정 원스톱 지원\nhttps://www.newspim.com/news/view/20261215000035?sicode=01",
+     "preview": "뉴스핌 | 삼성SDS, 앤스로픽 '클로드' 공식 리셀러 됐다…전 과정 원스톱 지원 | [서울=뉴스핌] 이승우 기자 = 삼성SDS가 앤스로픽의 생성형 인공지능(AI) '클로드(Claude)'를 국내 기업에 직접 판매한다. 그동안 클로드 기반 서비스의 구축·운영만 맡아왔는데, 이제는 판매까지 사업 범위를 넓혀 도입 컨설팅부터 기술지원까지 전 과",
+     "forwarded_from": "",
+     "document": "",
+     "views": "2.41K",
+     "url": "https://t.me/FastStockNews/129447"
+    },
     {
      "id": 129446,
      "kst": "2026-12-15 08:14",
@@ -23,7 +33,7 @@
      "preview": "글로벌이코노믹 | 테슬라 로보택시 등록 2295대…사이버캡 공급 확대 | 테슬라의 미국 텍사스주 자율주행 택시(로보택시) 등록 대수가 2295대로 늘어났다. 텍사스주 오스틴과 플로리다주 마이애미에서 승객들의 대기시간이 길어지자 테슬라가 차량 공급 확대에 속도를 내고 있다는 얘기다.테슬라 전문매체 테슬라노스는 텍사스주 자동차관리국의 등록 자료를 집계하는 FSD",
      "forwarded_from": "",
      "document": "",
-     "views": "1.21K",
+     "views": "3.01K",
      "url": "https://t.me/FastStockNews/129446"
     },
     {
@@ -33,17 +43,17 @@
      "preview": "qcentre.co.kr | [공지] 퀀텀에너지연구소 ‘나노기술보유기업’ 확인서 취득 건 : (주)퀀텀에너지연구소 | 안녕하세요. 퀀텀에너지연구소입니다.당사는 2026년 12월 7일 한국나노융합산업협회로부터 나노기술보유기업 확인서를 취득하였습니다.본 확인서는 한국나노융합산업협회가 나노기술 기반의 상용화 가능성, 사업화에 필요한 정량적 평가지표 확보 여부, 기존 제품 성능 개선 및 새로운 기술적 가치 창출 역량 등을 종합적으로 검토해 발급합니다.앞으로도 당사는 첨단 나노테크놀로지 연구개발에 최선을 다하겠습니다.감사합니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.05K",
+     "views": "4.26K",
      "url": "https://t.me/FastStockNews/129445"
     },
     {
      "id": 129444,
      "kst": "2026-12-15 08:07",
      "text": "✅\nNH투자증권 \"노타, ‘모두의 AI’ 출시로 수주 기대감 확대…목표가↑\"\nSK텔레콤·업스테이지와 협력…국산 AI 에이전트 확산 수혜 전망\n삼성전자·Arm 대상 플랫폼 적용 확대…내년 로봇 시장도 주목\n2028년 영업익 흑자전환 전망…2030년 영업익 추정치 56% 상향\nhttps://www.popcornnews.net/news/articleView.html?idxno=144099",
-     "preview": "",
+     "preview": "www.popcornnews.net | NH투자증권 \"노타, ‘모두의 AI’ 출시로 수주 기대감 확대…목표가↑\" - 팝콘뉴스 | (팝콘뉴스=이현주 기자) NH투자증권은 15일 노타에 대해 \"국내 인공지능(AI) 모델을 기반으로 한 기업들의 AI 전환(AX)과 AI 에이전트 개발 확대로 수주 증가가 기대된다\"며 목표주가를 기존 1만7000원...",
      "forwarded_from": "",
      "document": "",
-     "views": "4K",
+     "views": "4.9K",
      "url": "https://t.me/FastStockNews/129444"
     },
     {
@@ -53,7 +63,7 @@
      "preview": "네이버 뉴스 | 유럽의회 상임위, 韓 자동차 부품 '유럽산'으로 인정 | 유럽연합(EU)에서 자동차 생산 보조금을 지급할 때 한국 부품을 유럽산으로 간주하는 법안이 의회 상임위원회를 통과했다. 한국의 부품 기업들은 해당 법안이 본회의까지 통과하면, 기존 유럽행 공급망을 지킬 수 있게 된다",
      "forwarded_from": "",
      "document": "",
-     "views": "4.47K",
+     "views": "5.07K",
      "url": "https://t.me/FastStockNews/129443"
     },
     {
@@ -63,7 +73,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "6.44K",
+     "views": "6.74K",
      "url": "https://t.me/FastStockNews/129442"
     },
     {
@@ -73,7 +83,7 @@
      "preview": "네이버 뉴스 | [속보] \"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"<닛케이> | SK하이닉스가 일본 미야기현에 반도체 후공정 공장을 신설하기 위해 한국과 일본 정부와 조율하고 있다고 니혼게이자이신문(닛케이)이 15일 보도했다. 닛케이를 인용한 연합뉴스 보도에 따르면 SK하이닉스는 웨이퍼에서 칩을",
      "forwarded_from": "",
      "document": "",
-     "views": "7.56K",
+     "views": "7.86K",
      "url": "https://t.me/FastStockNews/129441"
     },
     {
@@ -83,7 +93,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "7.77K",
+     "views": "8.07K",
      "url": "https://t.me/FastStockNews/129440"
     },
     {
@@ -93,7 +103,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, 하락 마감… 76년 만에 첫 ‘연말 4개월 연속 하락’ 위기 | 3대 지수 1% 안팎 약세 기술·금융주 동반 급락에 ‘와르르’ 오라클 실적·물가 지표 앞두고 ‘위험 회피’ 확산 52주 고점 대비 10% 이상 조정 뉴욕증시가 기술주와 금융주 동반 부진에 맥없이 주저앉았다. 장 초반",
      "forwarded_from": "",
      "document": "",
-     "views": "7.79K",
+     "views": "8.09K",
      "url": "https://t.me/FastStockNews/129439"
     },
     {
@@ -441,7 +451,7 @@
      "kst": "2026-12-14 11:41",
      "text": "SK하이닉스는 14개 고객사와 5년 장기 메모리 공급 계약을 체결했습니다.\n노무라의 집계에 따르면 삼성은 10개, 마이크론은 26개 고객사와 계약을 맺었으며, 일부 계약은 2031년까지 연장되었습니다.",
      "preview": "",
-     "forwarded_from": "CTRINE",
+     "forwarded_from": "",
      "document": "",
      "views": "12.9K",
      "url": "https://t.me/FastStockNews/129403"
@@ -550,11 +560,21 @@
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 51,
+   "count": 52,
    "pages_read": 3,
-   "oldest_seen_kst": "2026-12-14 09:14",
-   "latest_kst": "2026-12-15 08:16",
+   "oldest_seen_kst": "2026-12-14 09:16",
+   "latest_kst": "2026-12-15 08:18",
    "posts": [
+    {
+     "id": 121094,
+     "kst": "2026-12-15 08:18",
+     "text": "https://www.hankyung.com/article/2026121598166",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "302",
+     "url": "https://t.me/YeouidoStory2/121094"
+    },
     {
      "id": 121093,
      "kst": "2026-12-15 08:16",
@@ -562,7 +582,7 @@
      "preview": "글로벌이코노믹 | 테슬라 로보택시 등록 2295대…사이버캡 공급 확대 | 테슬라의 미국 텍사스주 자율주행 택시(로보택시) 등록 대수가 2295대로 늘어났다. 텍사스주 오스틴과 플로리다주 마이애미에서 승객들의 대기시간이 길어지자 테슬라가 차량 공급 확대에 속도를 내고 있다는 얘기다.테슬라 전문매체 테슬라노스는 텍사스주 자동차관리국의 등록 자료를 집계하는 FSD",
      "forwarded_from": "",
      "document": "",
-     "views": "182",
+     "views": "634",
      "url": "https://t.me/YeouidoStory2/121093"
     },
     {
@@ -572,7 +592,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "212",
+     "views": "604",
      "url": "https://t.me/YeouidoStory2/121092"
     },
     {
@@ -582,7 +602,7 @@
      "preview": "네이버 뉴스 | 삼성전자, 평택 P4·P5 양대 ‘메가팹’ 가동 속도… 2028년 D램 공급 과잉 변수 | 내년 D램 설비투자 ‘535억달러’, 올해보다 57% 증가 평택 P5 가동 시점, 가격 하락기와 겹치는 2028년 ‘변수’ 삼성전자가 내년 D램 설비투자를 올해보다 50% 이상 늘리며 평택에 여러 공장을 한데 모은",
      "forwarded_from": "",
      "document": "",
-     "views": "272",
+     "views": "513",
      "url": "https://t.me/YeouidoStory2/121091"
     },
     {
@@ -592,7 +612,7 @@
      "preview": "Newsweek | What is Project Primrose? OpenAI plans major new Texas data center | OpenAI could spend over $8 billion building a new AI data center complex in Eastland County, Texas.",
      "forwarded_from": "",
      "document": "",
-     "views": "333",
+     "views": "544",
      "url": "https://t.me/YeouidoStory2/121090"
     },
     {
@@ -602,7 +622,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "815",
+     "views": "906",
      "url": "https://t.me/YeouidoStory2/121089"
     },
     {
@@ -612,7 +632,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "757",
+     "views": "848",
      "url": "https://t.me/YeouidoStory2/121088"
     },
     {
@@ -622,7 +642,7 @@
      "preview": "네이버 뉴스 | [투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스·에스엘 주목 | 삼성·LG도 현대차 로봇 공급망 노크 대량생산·내구성 강점 로봇 매출 기여는 아직 제한적 로봇 산업이 개화하면서 자동차 부품사들이 새로운 공급망으로 주목받고 있다. 휴머노이드 로봇 시장이 커질수록 정밀한 구동 부품과",
      "forwarded_from": "",
      "document": "",
-     "views": "605",
+     "views": "666",
      "url": "https://t.me/YeouidoStory2/121087"
     },
     {
@@ -632,7 +652,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "667",
+     "views": "728",
      "url": "https://t.me/YeouidoStory2/121086"
     },
     {
@@ -642,7 +662,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "731",
+     "views": "792",
      "url": "https://t.me/YeouidoStory2/121085"
     },
     {
@@ -652,7 +672,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "701",
+     "views": "792",
      "url": "https://t.me/YeouidoStory2/121084"
     },
     {
@@ -662,7 +682,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "942",
+     "views": "1K",
      "url": "https://t.me/YeouidoStory2/121083"
     },
     {
@@ -672,7 +692,7 @@
      "preview": "이투데이 | 국제 금값, 강달러에 하락…금 선물 1.45%↓ | ▲영국 런던 해튼가든에 있는 베어드앤드코에 저장된 금괴가 보인다. (런던/로이터연합뉴스)국제 금값은 14일(현지시간) 하락했다.CNBC에 따르면 뉴욕",
      "forwarded_from": "",
      "document": "",
-     "views": "999",
+     "views": "1.09K",
      "url": "https://t.me/YeouidoStory2/121082"
     },
     {
@@ -682,7 +702,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.12K",
+     "views": "1.18K",
      "url": "https://t.me/YeouidoStory2/121081"
     },
     {
@@ -692,7 +712,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.03K",
+     "views": "1.12K",
      "url": "https://t.me/YeouidoStory2/121080"
     },
     {
@@ -702,7 +722,7 @@
      "preview": "헤럴드경제 | 뉴욕증시, 3대지수 일제히 하락…‘AI 우려’ 언제까지 지속될까 [투자360] | 14일(현지시간) 뉴욕증권거래소(NYSE)에서 다우존스30 산업평균지수는 전 거래일보다 494.33포인트(1.01%) 내린 4만8499.55에 거래를 마쳤고, 스탠더드앤드푸어스(S&P) 500",
      "forwarded_from": "",
      "document": "",
-     "views": "1.18K",
+     "views": "1.24K",
      "url": "https://t.me/YeouidoStory2/121079"
     },
     {
@@ -712,7 +732,7 @@
      "preview": "여의도뉴스서비스 | [오전 브리핑] 12월 15일(화) 07:30 | ■ 미국 증시 (42건) · [속보]뉴욕증시, 은행주·기술주 약세에 하락 마감...나스닥 1.2%↓ (관련 기사 5건) — 뉴시스 · 뉴욕증시, AI 투자·고금리 우려 지속...3대지수 1%대 하락(종합) (관련 기사 2건) — 연합뉴스 · 앤트로픽, 락업 해제 앞두…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.36K",
+     "views": "1.45K",
      "url": "https://t.me/YeouidoStory2/121078"
     },
     {
@@ -722,7 +742,7 @@
      "preview": "연합뉴스 | 李대통령 \"3대메가 과감히 투자…규제혁신으로 도전문턱 낮춰야\" | 연합뉴스 | (마이애미=연합뉴스) 임형섭 설승은 기자 = 주요 20개국(G20) 정상회의 참석을 위해 미국 마이애미를 방문한 이재명 대통령은 14일(현지시간...",
      "forwarded_from": "",
      "document": "",
-     "views": "2K",
+     "views": "2.06K",
      "url": "https://t.me/YeouidoStory2/121077"
     },
     {
@@ -732,7 +752,7 @@
      "preview": "여의도뉴스서비스 | 아우토크립트 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.6K",
+     "views": "3.63K",
      "url": "https://t.me/YeouidoStory2/121076"
     },
     {
@@ -742,7 +762,7 @@
      "preview": "여의도뉴스서비스 | 위닉스 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.63K",
+     "views": "3.66K",
      "url": "https://t.me/YeouidoStory2/121075"
     },
     {
@@ -752,7 +772,7 @@
      "preview": "네이버 뉴스 | [단독] '시총미달 퇴출' 원풍물산·수성웹툰, 거래소 상대 \"상폐 무효\" 소송 | 시가총액 200억원 미달로 코스닥시장에서 퇴출된 기업들이 상장폐지 결정의 효력을 다투는 소송에 잇따라 나섰다. 수성웹툰과 원풍물산이 한국거래소를 상대로 상장폐지 결정 무효 확인 소송을 제기했다. 14일 금융투자업계와",
      "forwarded_from": "",
      "document": "",
-     "views": "4.69K",
+     "views": "4.72K",
      "url": "https://t.me/YeouidoStory2/121074"
     },
     {
@@ -762,7 +782,7 @@
      "preview": "이투데이 | ‘가상자산 폭락에 휘청’ 트럼프미디어, 핵융합에 베팅 | 지난해 사채 발행 등으로 25억달러 조달해 비트코인 매입가상자산 폭락으로 주가 76% 급락핵융합 회사 인수 승부수 띄웠지만 불확실성 여전 ▲도널드 트",
      "forwarded_from": "",
      "document": "",
-     "views": "4.43K",
+     "views": "4.46K",
      "url": "https://t.me/YeouidoStory2/121073"
     },
     {
@@ -772,7 +792,7 @@
      "preview": "네이버 뉴스 | [단독] 삼성전자, 내년 3월 HBM4E 세계 최초 양산 | 삼성전자(005930)가 내년 3월 메모리반도체 기업 최초로 7세대 고대역폭메모리(HBM)인 HBM4E를 양산한다. 엔비디아의 초고성능 차세대 인공지능(AI) 가속기 ‘베라 루빈 울트라’의 출시에 맞춰 내년 상반기로",
      "forwarded_from": "",
      "document": "",
-     "views": "4.13K",
+     "views": "4.16K",
      "url": "https://t.me/YeouidoStory2/121072"
     },
     {
@@ -782,7 +802,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.81K",
+     "views": "3.84K",
      "url": "https://t.me/YeouidoStory2/121069"
     },
     {
@@ -812,7 +832,7 @@
      "preview": "네이버 뉴스 | HBM·AI 반도체 호황에 웃는 뷰웍스…산업용 카메라 매출 90% 급증 | 의료·산업 영상 솔루션 전문기업 뷰웍스가 고대역폭메모리(HBM)와 인공지능(AI) 반도체 시장 확대에 힘입어 산업용 카메라 사업에서 가파른 성장세를 보이고 있다. 반도체 제조공정이 미세화·고집적화하면서 미세 결함을",
      "forwarded_from": "",
      "document": "",
-     "views": "3.85K",
+     "views": "3.88K",
      "url": "https://t.me/YeouidoStory2/121066"
     },
     {
@@ -842,7 +862,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.53K",
+     "views": "3.56K",
      "url": "https://t.me/YeouidoStory2/121063"
     },
     {
@@ -852,7 +872,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261214코스닥거래량급증종목.pdf",
-     "views": "3.25K",
+     "views": "3.28K",
      "url": "https://t.me/YeouidoStory2/121061"
     },
     {
@@ -1081,7 +1101,7 @@
      "preview": "네이버 뉴스 | [속보]“SK하이닉스, 日 미야기현에 반도체 후공정 공장 설립 추진”-닛케이 | SK하이닉스가 일본 미야기현에 반도체 후공정 공장 설립을 추진하고 있으며, 이를 위해 한국과 일본 정부와 협의를 진행 중이라고 니혼게이자이신문(닛케이)이 15일 보도했다. 계획이 실현되면 한국 반도체 기업이 일본에",
      "forwarded_from": "",
      "document": "",
-     "views": "246",
+     "views": "312",
      "url": "https://t.me/davidstocknew/54894"
     },
     {
@@ -1091,7 +1111,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "394",
+     "views": "436",
      "url": "https://t.me/davidstocknew/54893"
     },
     {
@@ -1101,7 +1121,7 @@
      "preview": "Oracle | Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion | Q2 Total Revenues up 38% in USD and constant currency to $22.1 billion Q2 Total Cloud Revenues up 80% in USD and constant currency to $14.3 billion Q2 Cloud Infra (IaaS) Revenue up 146% in USD and constant currency to $10.0 billion Q2 Cloud Apps (SaaS) Revenue…",
      "forwarded_from": "",
      "document": "",
-     "views": "643",
+     "views": "671",
      "url": "https://t.me/davidstocknew/54892"
     },
     {
@@ -1111,7 +1131,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "594",
+     "views": "610",
      "url": "https://t.me/davidstocknew/54891"
     },
     {
@@ -1121,7 +1141,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "571",
+     "views": "592",
      "url": "https://t.me/davidstocknew/54889"
     },
     {
@@ -1131,7 +1151,7 @@
      "preview": "YouTube | 코나아이 미친듯이 급등했는데 조정은 매수타이밍인가요? #코나아이 | 📬 큐리어스IR - 기업 IR/컨콜/탐방 1분 정리 https://contents.premium.naver.com/bilanxlyc/curiousir",
      "forwarded_from": "",
      "document": "",
-     "views": "1.36K",
+     "views": "1.37K",
      "url": "https://t.me/davidstocknew/54888"
     },
     {
@@ -1141,7 +1161,7 @@
      "preview": "서울경제 | [단독] DB하이텍, 메타 AI글라스 공급망 뚫었다…5조 전력반도체 시장 공략 | DB하이텍(000990)이 세계 인공지능(AI) 글라스 시장 1위인 미국 메타의 반도체 공급망에 진입했다. AI 글라스의 짧은 배터리 사용 시간을 개선할 수 있는 전력반도체를 앞세워 빅테크 공략에 나선 것이다. 고대역폭메모리(HBM) 등 첨단 반도체에 집중됐던 AI 특",
      "forwarded_from": "",
      "document": "",
-     "views": "4.53K",
+     "views": "4.57K",
      "url": "https://t.me/davidstocknew/54887"
     },
     {
@@ -1151,7 +1171,7 @@
      "preview": "Naver | LIG아큐버 | 5G 단독망 투자 회복과 스페이스X 공급 확대, 2027년 실적 도약 기대 | • 미래에셋증권: 35,000원 → 42,000원 상향 • 하나증권: 80,000원 유지 • IBK투자증권: 44,000원 신규 제시 ① 5G SA 전환 본격화, 통신장비 투자 회복의 초기 수혜 • LG유플러스의 5G 단독망 구축 과정에서 대용량 데이터 모니터링 솔루션",
      "forwarded_from": "",
      "document": "",
-     "views": "1.15K",
+     "views": "1.16K",
      "url": "https://t.me/davidstocknew/54886"
     },
     {
@@ -1161,7 +1181,7 @@
      "preview": "뉴스핌 | 美 양자내성암호 의무화…D램 새 수요처 열린다 | [서울=뉴스핌] 서영욱 기자 = 미국이 내년부터 국가안보시스템에 새로 도입하는 장비에 양자내성암호(PQC) 적용을 원칙적으로 의무화한다. 양자컴퓨터의 기존 암호체계 해독 위협에 대응하기 위해서다.오는 2031년까지 암호체계 전환을 추진하면서 글로벌 네트워크 장비의 교체",
      "forwarded_from": "",
      "document": "",
-     "views": "1.32K",
+     "views": "1.33K",
      "url": "https://t.me/davidstocknew/54885"
     },
     {
@@ -1171,7 +1191,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.36K",
+     "views": "1.37K",
      "url": "https://t.me/davidstocknew/54884"
     },
     {
@@ -1201,7 +1221,7 @@
      "preview": "데이터투자뉴스 | 화신·화신정공 \"보스턴다이내믹스 관련 대외비\"··현대모비스 9400억규모 부품 양산 공급 진행중 | 6월 기술진 방문 이후 보안 강화…수주·개발 현황 비공개화신, 현대모비스 배터리팩 케이스 계약의 GV90 적용 확인…9월 공급 개시화신정공, GV90용 서스펜션 암 등 4개 품목 양산…4분기 매출 반영 기대자동차 부품 전문기업 화신정공(126640)과 화신(010690)이 보스턴다이내믹",
      "forwarded_from": "",
      "document": "",
-     "views": "1.44K",
+     "views": "1.45K",
      "url": "https://t.me/davidstocknew/54881"
     },
     {
@@ -1260,7 +1280,7 @@
      "preview": "네이버 뉴스 | 유럽의회 상임위, 韓 자동차 부품 '유럽산'으로 인정 | 유럽연합(EU)에서 자동차 생산 보조금을 지급할 때 한국 부품을 유럽산으로 간주하는 법안이 의회 상임위원회를 통과했다. 한국의 부품 기업들은 해당 법안이 본회의까지 통과하면, 기존 유럽행 공급망을 지킬 수 있게 된다",
      "forwarded_from": "",
      "document": "",
-     "views": "421",
+     "views": "467",
      "url": "https://t.me/newszzang/37942"
     },
     {
@@ -1320,7 +1340,7 @@
      "preview": "파이낸셜포스트 | 양자·6G 판도 바꿀 ‘테라헤르츠’…초전도 칩 개발 이어 350Gbps 통신 실증 성공 - 파이낸셜포스트 | 차세대 양자기술과 6세대 이동통신(6G)의 핵심으로 꼽히는 테라헤르츠(THz) 기술 개발이 속도를 내고 있다. 글로벌 공동 연구진이 테라헤르츠 전자기파를 직접 생",
      "forwarded_from": "",
      "document": "",
-     "views": "1.36K",
+     "views": "1.37K",
      "url": "https://t.me/newszzang/37936"
     },
     {
@@ -1387,19 +1407,29 @@
   },
   "triple_stock": {
    "name": "테크밸리 Insight",
-   "count": 11,
+   "count": 12,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-11 19:47",
-   "latest_kst": "2026-12-15 08:08",
+   "oldest_seen_kst": "2026-12-12 11:10",
+   "latest_kst": "2026-12-15 08:17",
    "posts": [
+    {
+     "id": 17778,
+     "kst": "2026-12-15 08:17",
+     "text": "● 오라클 FY27 2Q 컨퍼런스콜 핵심 정리\n[1. RPO 감소 원인 및 OpenAI 리스크]\n• RPO가 6,640억 달러에서 6,380억 달러로 감소한 주요 원인은 미국의 대중국 AI 반도체 원격접근 규제에 따른 일부 계약 제외.\n• 경영진은 제외된 계약 가치를 12월 초까지 신규 계약으로 모두 대체했다고 설명.\n• OpenAI와의 기존 계약에 자신감을 유지하고 있으며, 필요시 컴퓨팅 인프라를 다른 고객에게 재배치할 수 있다고 강조.\n[2. AI 인프라 수요 및 데이터센터 구축]\n• 현재 AI 컴퓨팅 수요는 오라클 역사상 가장 강한 수준.\n• GPU 가동률 98% 유지.\n• 2분기 전 세계 7개국에서 77개 프로젝트 인도. 대부분의 GPU 인도 일정이 기존 계획보다 최소 6주 앞당겨짐.\n• 애빌린 데이터센터 조기 완공(GB200 45.5만 개, 832MW).\n2027년 1월부터 Vera Rubin 인도 개시 예정.\n• 구글의 대규모 TPU 클러스터 구축 및 메타에 10만 개 이상의 GPU 공급.\n[3. GPU 잔존가치 우려 완화]\n• 마이크로소프트가 3년간 사용했던 GPU 클러스터를 기존 계약보다 12% 높은 가격에 다른 고객에게 재임대.\n• GPU 반납 이후 재배치에 소요된 시간은 6.5시간에 불과.\n• 기존 GPU의 경제적 수명과 잔존가치 하락 우려를 일부 완화할 수 있는 사례. 엔비디아와 브로드컴의 고객사 금융지원 리스크 측면에서도 주목할 내용.\n[4. 자금조달 불확실성 완화]\nFCF 흑자전환까지 필요한 총투자액 2,200억 달러에 대한 자금 확보 계획 공개.\n• 고객 직접 하드웨어 구매: 450억 달러\n• 고객 선급금: 400억 달러\n• 공급업체 금융: 250억 달러\n• 자체 현금흐름: 900억 달러\n• 외부 자금조달: 200억 달러(완료)\n특히 157억 달러 규모의 공급업체 금융을 5.5% 고정금리, 5년 상환 조건으로 확보.\n기존 부채 차환을 제외하고 FY2030까지 투자에 필요한 자금조달을 완료했다는 것이 경영진의 설명.\n[5. CapEx 및 중장기 전망]\n• FY27 CapEx 900~950억 달러 유지.\n• 하반기 CapEx 감소는 수요 둔화가 아닌 투자 조기 집행에 기인.\n• FY27~28 CapEx 정점 전망.\n• FY28 하반기 FCF 흑자전환 전망 유지.\n• FY29 FCF 300억 달러 이상.\n• FY30 매출 2,250억 달러 이상, 조정 EPS $21 이상 유지.\n[6. AI 서비스 수익화]\n• Fusion 내 AI 토큰 사용량 1조 개 돌파(QoQ +41%).\n• NetSuite AI 사용 고객 3.1만 개 이상.\n• 추가 토큰 판매, 고급 AI 에이전트 판매, 사용량 및 성과 기반 과금 확대.\n[최종 투자 함의]\n실적 발표문만 확인했을 때보다 컨퍼런스콜까지 반영한 평가가 더 긍정적입니다.\n특히 ① RPO 감소 원인 규명, ② 데이터센터 구축 가속화, ③ GPU 잔존가치 우려 완화, ④ 자금조달 불확실성 완화에 주목할 필요가 있습니다.\n최근 AI 산업을 압박했던 수요 둔화, 투자 지연, 자금경색, GPU 잔존가치 하락 우려를 일부 반박할 수 있는 구체적인 데이터가 제시됐습니다.\n오라클 개별 기업의 재무 리스크는 여전히 남아 있지만, AI 반도체 및 인프라 공급망에 대한 투자 함의는 상당히 긍정적입니다.\n향후 오라클 CDS 하락, 고객 선급금의 실제 유입, OpenAI의 자금조달 진전 여부가 시장 반전의 추가적인 체크포인트가 될 것입니다.\n※ 컨퍼런스콜 경영진 발언 기준. 금융계약의 실제 이행 및 세부 조건은 추가 확인 필요.",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "183",
+     "url": "https://t.me/triple_stock/17778"
+    },
     {
      "id": 17777,
      "kst": "2026-12-15 08:08",
      "text": "✅\nNH투자증권 \"노타, ‘모두의 AI’ 출시로 수주 기대감 확대…목표가↑\"\nSK텔레콤·업스테이지와 협력…국산 AI 에이전트 확산 수혜 전망\n삼성전자·Arm 대상 플랫폼 적용 확대…내년 로봇 시장도 주목\n2028년 영업익 흑자전환 전망…2030년 영업익 추정치 56% 상향\nhttps://www.popcornnews.net/news/articleView.html?idxno=144099",
-     "preview": "",
+     "preview": "www.popcornnews.net | NH투자증권 \"노타, ‘모두의 AI’ 출시로 수주 기대감 확대…목표가↑\" - 팝콘뉴스 | (팝콘뉴스=이현주 기자) NH투자증권은 15일 노타에 대해 \"국내 인공지능(AI) 모델을 기반으로 한 기업들의 AI 전환(AX)과 AI 에이전트 개발 확대로 수주 증가가 기대된다\"며 목표주가를 기존 1만7000원...",
      "forwarded_from": "",
      "document": "",
-     "views": "231",
+     "views": "322",
      "url": "https://t.me/triple_stock/17777"
     },
     {
@@ -1409,7 +1439,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.85K",
+     "views": "1.91K",
      "url": "https://t.me/triple_stock/17776"
     },
     {
@@ -1419,7 +1449,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "13.8K",
+     "views": "13.9K",
      "url": "https://t.me/triple_stock/17775"
     },
     {
@@ -1439,7 +1469,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.67K",
+     "views": "1.7K",
      "url": "https://t.me/triple_stock/17773"
     },
     {
@@ -1518,7 +1548,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "393",
+     "views": "467",
      "url": "https://t.me/jeilstock/47768"
     },
     {
@@ -1528,7 +1558,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "347",
+     "views": "416",
      "url": "https://t.me/jeilstock/47767"
     },
     {
@@ -1538,7 +1568,7 @@
      "preview": "네이버 뉴스 | 美 \"바이오시밀러, 오리지널처럼 쓴다\"…국내 기업 수혜 기대감도 | 미국이 바이오시밀러(바이오의약품 복제약)를 오리지널 의약품과 자유롭게 대체해 사용할 수 있도록 규제 완화에 나섰다. 의료비 부담을 낮추기 위해 바이오시밀러 사용을 활성화하려는 것인데, 이 같은 정책 기조가 현지에 진",
      "forwarded_from": "",
      "document": "",
-     "views": "971",
+     "views": "994",
      "url": "https://t.me/jeilstock/47766"
     },
     {
@@ -1548,7 +1578,7 @@
      "preview": "네이버 뉴스 | MS 사장 “AI 사이버 공격으로 60일 내 식량·물·전기 마비 가능성” | 마이크로소프트(MS) 사장이 향후 60일 이내에 인공지능(AI)을 활용한 사이버 공격 등으로 국가 핵심 인프라가 마비될 수 있다고 경고했습니다. 브래드 스미스 MS 사장 겸 이사회 부의장은 현지 시각 14일 미국 폭",
      "forwarded_from": "",
      "document": "",
-     "views": "924",
+     "views": "946",
      "url": "https://t.me/jeilstock/47765"
     },
     {
@@ -1558,7 +1588,7 @@
      "preview": "네이버 뉴스 | AI 정점론 일축한 오라클...클라우드 매출 80% 성장 전망[마켓무버] | 대규모 데이터센터 운영 기업인 오라클의 클라우드 매출이 1년 만에 80% 급증한 것으로 나타났다. 엔비디아가 흔들리면서 인공지능(AI) 데이터센터 시장이 축소될 수 있다는 우려가 커졌지만 오라클은 다음 분기에도 강력",
      "forwarded_from": "",
      "document": "",
-     "views": "847",
+     "views": "871",
      "url": "https://t.me/jeilstock/47764"
     },
     {
@@ -1568,7 +1598,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "849",
+     "views": "880",
      "url": "https://t.me/jeilstock/47763"
     },
     {
@@ -1578,7 +1608,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, AI 투자·고금리 우려 지속…3대지수 1%대 하락(종합) | 기술주·은행주 동반 약세…필라델피아 반도체지수 3%↓ 오라클 등 AI 관련 기업 실적 앞둔 경계감도 임수정 특파원 = 인공지능(AI) 투자와 고금리 장기화를 둘러싼 우려가 지속되면서 뉴욕증시 3대 지수가 14일(현지",
      "forwarded_from": "",
      "document": "",
-     "views": "829",
+     "views": "862",
      "url": "https://t.me/jeilstock/47762"
     }
    ]
@@ -1597,7 +1627,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.56K",
+     "views": "3.57K",
      "url": "https://t.me/pharmbiohana/12304"
     },
     {
@@ -1627,7 +1657,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.74K",
+     "views": "4.75K",
      "url": "https://t.me/pharmbiohana/12301"
     },
     {
@@ -1657,7 +1687,7 @@
      "preview": "조선비즈 | 보로노이, 폐암 신약 국내 1b·2상 승인…“1차 치료제로 개발” | 보로노이, 폐암 신약 국내 1b·2상 승인1차 치료제로 개발",
      "forwarded_from": "",
      "document": "",
-     "views": "9.82K",
+     "views": "9.86K",
      "url": "https://t.me/pharmbiohana/12298"
     }
    ]
