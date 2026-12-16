@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-16 22:43:33",
+ "generated_at_kst": "2026-12-16 22:45:09",
  "window_start_kst": "2026-12-15 15:30",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 26361.25,
+  "price": 26354.0,
   "prev_close": 26016.25,
-  "change_pct": 1.33,
-  "time_kst": "2026-12-16 22:33"
+  "change_pct": 1.3,
+  "time_kst": "2026-12-16 22:35"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "네이버 뉴스 | EU 자율주행 뚫은 테슬라… ‘C레벨 인재요람’으로 | 글로벌 완성차 업계의 미래차 패권 경쟁이 '테슬라 출신 인재 쟁탈전' 양상으로 가고 있다. 기존 완성차 업체들은 소프트웨어중심차량(SDV)과 자율주행 상용화 경쟁에 따라가기 위해 가장 앞선 테슬라 핵심 엔지니어를 적",
      "forwarded_from": "",
      "document": "",
-     "views": "9.28K",
+     "views": "9.31K",
      "url": "https://t.me/FastStockNews/129589"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "딜사이트 | [테일러메이드 M&A] F&F의 반전, 우선매수권 포기…1조 이상 현금 거둔다 - 딜사이트 | F&F가 테일러메이드 우선매수권을 포기하고 지분을 매각하여 약 1조2000억원 수준의 현금을 회수한다. 대규모 차입에 따른 재무 부담과 본업 실적 둔화, 주주들의 반발 등이 주요 원인으로 풀이된다. F&F는 확보한 유동성을 본업 경쟁력 강화와 신규 브랜드 및 라이프스타일 투자 재원으로 활용할 전망이다.",
      "forwarded_from": "",
      "document": "",
-     "views": "9.76K",
+     "views": "9.79K",
      "url": "https://t.me/FastStockNews/129588"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "네이버 뉴스 | [단독] 삼성SDI, 미국서 전기차 LFP 배터리 만든다 | 중국 기업에 전기차 배터리 물량을 내준 삼성SDI가 미국에서 반격을 준비하고 있습니다. 미 현지 공장에서 전기차 리튬인산철 LFP 배터리까지 생산을 검토하고 있는 것으로 확인됐습니다. 에너지저장장치(ESS)로 실적을",
      "forwarded_from": "",
      "document": "",
-     "views": "11K",
+     "views": "11.1K",
      "url": "https://t.me/FastStockNews/129587"
     },
     {
@@ -113,7 +113,7 @@
      "preview": "Issuenbiz | 세미파이브, AI 반도체 개발 문턱 낮춘다…삼성·두산·대덕과 협력 - 이슈앤비즈 | [이슈앤비즈=최영운 기자] AI 맞춤형 반도체 전문기업 세미파이브가 국내 반도체 기업들의 기술을 하나로 연결해 AI 반도체 개발 비용과 기간을 줄이고 글로벌 시장 공략에 속도를 내고 있다.세미파이브는 16일 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "12.4K",
+     "views": "12.5K",
      "url": "https://t.me/FastStockNews/129580"
     },
     {
@@ -203,7 +203,7 @@
      "preview": "톱데일리 | SV인베스트, 엔키화이트햇 잭팟…4호 펀드 성과보수 청신호 | 유통가능 물량 전량 매도해 635억 현금화…잔여분 합산 시 펀드 약정액 1752억 대비 70% 육박 AI 패러다임 선제적 대응해 투자처 발굴…리벨리온·엑시나 등 후속 포트폴리오도 잭팟 예고",
      "forwarded_from": "",
      "document": "",
-     "views": "14.8K",
+     "views": "14.9K",
      "url": "https://t.me/FastStockNews/129571"
     },
     {
@@ -231,7 +231,7 @@
      "kst": "2026-12-16 13:49",
      "text": "한국, 트럼프-김정은 대화 가능성, 이재명-트럼프 정상회담 논의에 포함될 수 있다고 밝혀\n...",
      "preview": "X (formerly Twitter) | First Squawk (@FirstSquawk) on X | South Korea Says Possible Trump-Kim Dialogue Could Feature in Lee-Trump Summit Discussions",
-     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
+     "forwarded_from": "",
      "document": "",
      "views": "12.1K",
      "url": "https://t.me/FastStockNews/129568"
@@ -421,7 +421,7 @@
      "kst": "2026-12-16 10:01",
      "text": "자이에스앤디(317400)\n단일판매ㆍ공급계약체결\n📌\n규모\n매출대비 : 6.87 %\n계약총액 : 953 억원\n📌\n내용\n계약상대 : 구로동 451번지 일대 가로주택정비사업조합\n계약내용 : 구로동 451번지 일대 가로주택정비사업\n계약조건 : 분양불\n※ 시총 : 2,614 억원\n※ 현재가 : 6,740 원\n※ 2026-12-16 09:57:49\n공시 원문 보기",
      "preview": "",
-     "forwarded_from": "DAJU - 기업 공시",
+     "forwarded_from": "",
      "document": "",
      "views": "11.4K",
      "url": "https://t.me/FastStockNews/129549"
@@ -561,7 +561,7 @@
      "kst": "2026-12-16 08:50",
      "text": "[엔비디아(NVDA) 젠슨 황 CEO, 2027년 1월 CES 참석 예정…오픈웨이트 모델 및 피지컬 AI 강조]\n* 젠슨 황 CEO의 CES 참석 계획\n- The Information에 따르면 젠슨 황 엔비디아 CEO는 2027년 1월 초 미국 라스베이거스에서 개최되는 CES에 특별 초청 연사로 참석할 예정\n- 행사 참석자 및 애널리스트를 대상으로 엔비디아의 사업 전략과 기술 발전 방향을 설명할 계획\n- 지난 11월 CEO 복귀 이후 제한적인 공개 활동을 이어온 가운데 본업과 기술 개발에 집중하고 있다는 메시지를 전달할 전망\n* 오픈웨이트 AI 모델 및 피지컬 AI 강조\n- 엔비디아의 오픈웨이트(Open-weight) AI 모델 지원 전략을 주요 주제로 다룰 전망\n- 로봇과 자율주행차 등 현실 세계에 AI를 적용하는 피지컬 AI(Physical AI) 사업 전략도 강조할 예정\n* AI 서버 임대 사업 모델 전환\n- 중소형 클라우드 서비스 제공업체에 AI 서버를 직접 임대하는 사업 모델에 대해서도 설명할 가능성\n- 엔비디아가 AI 서버의 소유권을 유지하면서 미국의 수출규제 대상인 중국 기업 및 기관으로의 반도체 유출을 방지하려는 목적\n- 기존 하드웨어 판매 중심의 사업 방식에 서버 임대 방식을 추가하는 변화\n* 젠슨 황 CEO 및 엔비디아 관련 조사 지속\n- 젠슨 황은 지난 11월 CEO 복귀 이후 12월 초 상원 은행위원회 증언을 제외하면 공개 활동을 최소화\n- 최근 워싱턴에서 개최된 엔비디아 행사에서도 제한적인 역할 수행\n- G20 만찬과 TSMC의 애리조나 공장 착공식에도 불참\n- 엔비디아의 수출규제 대상 AI 반도체가 중국으로 유입된 경위와 젠슨 황의 행위에 대한 정부 및 이사회 조사 지속\n- 관련 사건에 관여하지 않은 변호사들은 젠슨 황이 2027년 워싱턴에서 추가 증언에 나설 가능성이 있다고 전망\n링크:\nhttps://www.theinformation.com/briefings/jensen-huang-set-appear-ces-january",
      "preview": "The Information | Jensen Huang Set to Appear at CES in January | Nvidia CEO Jensen Huang is planning to be a “featured guest” at the Consumer Electronics Show in Las Vegas in early January, where he is slated to speak to attendees and analysts and signal that he is focused on Nvidia’s business and technology, according…",
-     "forwarded_from": "하나증권 미국주식 강재구",
+     "forwarded_from": "",
      "document": "",
      "views": "9.97K",
      "url": "https://t.me/FastStockNews/129535"
@@ -711,7 +711,7 @@
      "kst": "2026-12-15 19:34",
      "text": "테슬라(TSLA.O) 주가는 개장 전 거래에서 2% 이상 상승했습니다.",
      "preview": "",
-     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
+     "forwarded_from": "",
      "document": "",
      "views": "15.3K",
      "url": "https://t.me/FastStockNews/129520"
@@ -721,7 +721,7 @@
      "kst": "2026-12-15 19:34",
      "text": "테슬라, 소프트웨어 준비 완료 및 유럽연합 집행위원회(EC)의 승인 발표 직후 출시 시작 예정이라고 밝힘",
      "preview": "",
-     "forwarded_from": "김치터미널",
+     "forwarded_from": "",
      "document": "",
      "views": "16.8K",
      "url": "https://t.me/FastStockNews/129519"
@@ -791,7 +791,7 @@
      "kst": "2026-12-15 17:06",
      "text": "KG이니시스(035600)\n현금ㆍ현물배당 결정\n📌\n보통주\n시가배당율 : 7.7 %\n주당배당금 : 770 원\n※ 현재가 기준 배당율\n📌\n총액·구분\n배당총액 : 205 억원\n배당구분 : 결산배당\n📌\n일정\n배당기준일 : 2026-12-31 (D-16)\n배당예정일 : ※ 관련공시\n※ 시총 : 2,755 억원\n※ 현재가 : 10,000 원\n※ 2026-12-15 17:06:01\n공시 원문 보기",
      "preview": "",
-     "forwarded_from": "DAJU - 기업 공시",
+     "forwarded_from": "",
      "document": "",
      "views": "12.2K",
      "url": "https://t.me/FastStockNews/129512"
@@ -871,7 +871,7 @@
      "kst": "2026-12-15 16:23",
      "text": "파트론(091700)\n현금ㆍ현물배당 결정\n📌\n보통주\n시가배당율 : 8.2 %\n주당배당금 : 310 원\n※ 현재가 기준 배당율\n📌\n총액·구분\n배당총액 : 153 억원\n배당구분 : 결산배당\n📌\n일정\n배당기준일 : 2026-12-31 (D-16)\n배당예정일 : ※ 관련공시\n※ 관련공시\n2026-12-15 현금ㆍ현물배당을 위한 주주명부폐쇄(기준일) 결정\n※ 시총 : 1,892 억원\n※ 현재가 : 3,785 원\n※ 2026-12-15 16:14:47\n공시 원문 보기",
      "preview": "",
-     "forwarded_from": "DAJU - 기업 공시",
+     "forwarded_from": "",
      "document": "",
      "views": "13K",
      "url": "https://t.me/FastStockNews/129504"
@@ -901,7 +901,7 @@
      "kst": "2026-12-15 16:00",
      "text": "KG파이낸셜(046440)\n현금ㆍ현물배당 결정\n📌\n보통주\n시가배당율 : 8.6 %\n주당배당금 : 360 원\n※ 현재가 기준 배당율\n📌\n총액·구분\n배당총액 : 130 억원\n배당구분 : 결산배당\n📌\n일정\n배당기준일 : 2026-12-31 (D-16)\n※ 시총 : 1,519 억원\n※ 현재가 : 4,190 원\n※ 2026-12-15 15:43:13\n공시 원문 보기",
      "preview": "",
-     "forwarded_from": "DAJU - 기업 공시",
+     "forwarded_from": "",
      "document": "",
      "views": "12.2K",
      "url": "https://t.me/FastStockNews/129501"
@@ -942,7 +942,7 @@
      "preview": "네이버 뉴스 | “주식으로 이득 보면 15.4% 양도세… 손실은 평생 이월공제” | 주식 투자로 돈을 벌면 시세 차익의 15.4%를 세금으로 내도록 해야 한다는 국회 씽크탱크의 제언이 나왔다. 대신 투자에서 손실을 봤다면 무제한 공제를 허용해 균형점을 맞추자는 구상이다. 16일 국회미래연구원이 발간",
      "forwarded_from": "",
      "document": "",
-     "views": "4.36K",
+     "views": "4.37K",
      "url": "https://t.me/YeouidoStory2/121218"
     },
     {
@@ -972,7 +972,7 @@
      "preview": "Issuenbiz | 세미파이브, AI 반도체 개발 문턱 낮춘다…삼성·두산·대덕과 협력 - 이슈앤비즈 | [이슈앤비즈=최영운 기자] AI 맞춤형 반도체 전문기업 세미파이브가 국내 반도체 기업들의 기술을 하나로 연결해 AI 반도체 개발 비용과 기간을 줄이고 글로벌 시장 공략에 속도를 내고 있다.세미파이브는 16일 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "4.39K",
+     "views": "4.4K",
      "url": "https://t.me/YeouidoStory2/121215"
     },
     {
@@ -982,7 +982,7 @@
      "preview": "여의도뉴스서비스 | [장마감 브리핑] 12월 16일(수) 16:00 | ■ 핵심 요약 (AI) · 코스피는 29.65포인트(0.59%) 오른 5039.69에 마감하며 5,000선을 사수했다. · 코스피는 미국 긴축 우려에도 상승 마감했고, AI반도체 저가매수 유입이 언급됐다. · 코스닥은 1%대 하락했다. · 은행주는 장중 급락세를 딛고…",
      "forwarded_from": "",
      "document": "",
-     "views": "4.29K",
+     "views": "4.3K",
      "url": "https://t.me/YeouidoStory2/121214"
     },
     {
@@ -1012,7 +1012,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261216코스닥거래량급증종목.pdf",
-     "views": "3.03K",
+     "views": "3.04K",
      "url": "https://t.me/YeouidoStory2/121210"
     },
     {
@@ -1022,7 +1022,7 @@
      "preview": "네이버 뉴스 | 삼성이 투자한 美 다중암 혈액검사 FDA 승인… 정밀의료 사업 속도 내나 | 삼성물산과 삼성전자가 1,650억 원을 투자한 미국 바이오기업 그레일이 한 번의 혈액검사로 여러 종류의 암을 선별하는 제품으로 미국 식품의약국(FDA)의 승인을 받았다. 삼성의 정밀의료 사업에 속도가 붙을지 주목된다",
      "forwarded_from": "",
      "document": "",
-     "views": "3.54K",
+     "views": "3.55K",
      "url": "https://t.me/YeouidoStory2/121209"
     },
     {
@@ -1052,7 +1052,7 @@
      "preview": "조선비즈 | 에이피알, 내년 영업익 1조원 전망... 걸림돌은 | 에이피알, 내년 영업익 1조원 전망... 걸림돌은 내년 영업익 1조289억원 전망 전통 화장품 양강 합산 추월 미국 이어 유럽 해외 매출 확대가 실적 견인 영업익 117% 늘 때 현금흐름은 70% 감소 재고 관리 과제 브랜드501′ 인수에 1500억원 차입도 인수 대금의 38.5% 규모",
      "forwarded_from": "",
      "document": "",
-     "views": "3.73K",
+     "views": "3.74K",
      "url": "https://t.me/YeouidoStory2/121206"
     },
     {
@@ -1062,7 +1062,7 @@
      "preview": "머니투데이 | 2040년 석탄발전 60기 모두 폐지…재생에너지·SMR로 전환 - 머니투데이 | 정부가 탄소 감축을 위해 2040년까지 현재 가동 중인 석탄화력발전 60기를 모두 폐지한다. 폐지 지역에는 지역별 맞춤형 대체산업을 육성하고 석탄발전 노동자의 고용안정을 위한 일자리 대책도 추진한다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.64K",
+     "views": "3.65K",
      "url": "https://t.me/YeouidoStory2/121205"
     },
     {
@@ -1182,7 +1182,7 @@
      "preview": "뉴스톱 | F&F, 테일러메이드 인수 포기 가닥…1조원대 차익 챙긴다 | 패션기업 F&F가 글로벌 골프용품 업체 테일러메이드에 대한 우선매수권(ROFR)을 행사하지 않고 대규모 투자 차익을 회수하는 쪽으로 가닥을 잡고 있다.  2021년 국내 사모펀드(PEF) 운용사 센트로이드인베스트먼트파트너스의 인수 펀드에 출자한 지 5년 만이다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.19K",
+     "views": "3.2K",
      "url": "https://t.me/YeouidoStory2/121193"
     },
     {
@@ -1701,7 +1701,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "176",
+     "views": "190",
      "url": "https://t.me/davidstocknew/54946"
     },
     {
@@ -1711,7 +1711,7 @@
      "preview": "YouTube | 연준이 경제에 브레이크를 걸었다...그렇다면 우리의 행동강령은!?! #연준 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.02K",
+     "views": "1.03K",
      "url": "https://t.me/davidstocknew/54945"
     },
     {
@@ -1731,7 +1731,7 @@
      "preview": "Daum | 헤럴드경제 | [속보] “미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의” | [속보] “미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의”",
      "forwarded_from": "",
      "document": "",
-     "views": "5.67K",
+     "views": "5.68K",
      "url": "https://t.me/davidstocknew/54943"
     },
     {
@@ -1741,7 +1741,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.39K",
+     "views": "1.4K",
      "url": "https://t.me/davidstocknew/54942"
     },
     {
@@ -1751,7 +1751,7 @@
      "preview": "YouTube | AI 에이전트 전쟁, 한국도 참전한다 #험프데이라이브 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.38K",
+     "views": "1.39K",
      "url": "https://t.me/davidstocknew/54941"
     },
     {
@@ -1791,7 +1791,7 @@
      "preview": "이데일리 | [TODAY엔비디아]아마존에 ‘1년 외상’ 파격 조건…AI 칩 수요 방어 총력전 | 엔비디아(NVDA)가 인공지능(AI) 칩 수요를 유지하고 빅테크 고객사들의 대규모 데이터센터 투자 부담을 덜어주기 위해 주요 고객사에 대금 결제 기한을 대폭 연장해 준 것으로 나타났다.  15일(현지시간) 파이낸셜타임스(FT)는 복수의 소식통을 인용해 엔비디아가 올해...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.04K",
+     "views": "1.05K",
      "url": "https://t.me/davidstocknew/54937"
     },
     {
@@ -1811,7 +1811,7 @@
      "preview": "네이버 뉴스 | EU, '테슬라 자율주행' 27개국 전역 허용…머스크 \"지지 감사\"(종합) | 자동차기술위 표결서 가결…집행위 측 \"반대표 안 나와\" 내년 1월 최종 승인 이뤄질 듯…\"절차에 투명성 부족\" 비판도 정주호 기자 현윤경 특파원 = 테슬라의 감독형 자율주행 시스템이 유럽연합(EU) 전역에서 허용되는",
      "forwarded_from": "",
      "document": "",
-     "views": "1.03K",
+     "views": "1.04K",
      "url": "https://t.me/davidstocknew/54935"
     },
     {
@@ -1951,7 +1951,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "934",
+     "views": "935",
      "url": "https://t.me/davidstocknew/54920"
     },
     {
@@ -1961,7 +1961,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "890",
+     "views": "891",
      "url": "https://t.me/davidstocknew/54919"
     },
     {
@@ -1971,7 +1971,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "930",
+     "views": "931",
      "url": "https://t.me/davidstocknew/54918"
     },
     {
@@ -2208,7 +2208,7 @@
      "kst": "2026-12-15 19:37",
      "text": "테슬라에 따르면 유럽연합(EU) 회원국들이 유럽 전역에서 테슬라의 주행 보조 시스템 사용을 승인하는 안건을 표결로 통과시킴.\n프리마켓 3% 상승",
      "preview": "",
-     "forwarded_from": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+     "forwarded_from": "",
      "document": "",
      "views": "1.41K",
      "url": "https://t.me/newszzang/37960"
@@ -2239,7 +2239,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "501",
+     "views": "505",
      "url": "https://t.me/triple_stock/17799"
     },
     {
@@ -2249,7 +2249,7 @@
      "preview": "네이버 뉴스 | 골드만삭스 \"美금리인상 내년 1월이 마지막\" 전망 변경 | 존 윌리엄스 뉴욕 연방준비은행(연은) 총재가 연준이 점진적인 긴축 속도를 유지할 가능성이 작아졌음을 시사한 뒤 골드만삭스가 이번 금리인상 주기의 마지막 인상 시점에 대한 전망을 애초 내년 3월에서 내년 1월로 앞당겼",
      "forwarded_from": "",
      "document": "",
-     "views": "694",
+     "views": "698",
      "url": "https://t.me/triple_stock/17798"
     },
     {
@@ -2438,7 +2438,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.95K",
+     "views": "3.96K",
      "url": "https://t.me/jeilstock/47785"
     },
     {
@@ -2597,7 +2597,7 @@
      "preview": "한스경제 | 올릭스, 글로벌 투자 신뢰 재확인…신약개발에 450억 추가 수혈 | | 서울=한스경제 김동주 기자 | 올릭스가 로레알 그룹과 미국 자산운용사로부터 약 450억원의 추가 투자를 유치하며 신약개발 실탄을 확보했다. 올릭스는 로레알 그룹의 벤처투자펀드 볼드(BOLD)와 미국 자산운용...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.86K",
+     "views": "3.87K",
      "url": "https://t.me/pharmbiohana/12322"
     },
     {
