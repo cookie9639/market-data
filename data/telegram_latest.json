@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-17 04:39:52",
- "window_start_kst": "2026-12-16 06:39",
+ "generated_at_kst": "2026-12-17 04:52:33",
+ "window_start_kst": "2026-12-16 06:52",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 26559.5,
+  "price": 26502.0,
   "prev_close": 26016.25,
-  "change_pct": 2.09,
-  "time_kst": "2026-12-17 04:29"
+  "change_pct": 1.87,
+  "time_kst": "2026-12-17 04:42"
  },
  "channels": {
   "FastStockNews": {
@@ -33,7 +33,7 @@
      "preview": "딜사이트 | [테일러메이드 M&A] F&F의 반전, 우선매수권 포기…1조 이상 현금 거둔다 - 딜사이트 | F&F가 테일러메이드 우선매수권을 포기하고 지분을 매각하여 약 1조2000억원 수준의 현금을 회수한다. 대규모 차입에 따른 재무 부담과 본업 실적 둔화, 주주들의 반발 등이 주요 원인으로 풀이된다. F&F는 확보한 유동성을 본업 경쟁력 강화와 신규 브랜드 및 라이프스타일 투자 재원으로 활용할 전망이다.",
      "forwarded_from": "",
      "document": "",
-     "views": "11.8K",
+     "views": "11.9K",
      "url": "https://t.me/FastStockNews/129588"
     },
     {
@@ -231,7 +231,7 @@
      "kst": "2026-12-16 13:49",
      "text": "한국, 트럼프-김정은 대화 가능성, 이재명-트럼프 정상회담 논의에 포함될 수 있다고 밝혀\n...",
      "preview": "X (formerly Twitter) | First Squawk (@FirstSquawk) on X | South Korea Says Possible Trump-Kim Dialogue Could Feature in Lee-Trump Summit Discussions",
-     "forwarded_from": "",
+     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
      "document": "",
      "views": "12.3K",
      "url": "https://t.me/FastStockNews/129568"
@@ -363,7 +363,7 @@
      "preview": "팍스경제TV | 알에스오토메이션, UC버클리와 휴머노이드 작업 기술 개발…100개 직무 목표 | 로봇 제어 기업 알에스오토메이션이 미국 UC버클리 켄 골드버그 교수 연구진과 협력해 '에이전틱 로보틱스 이니셔티브'를 추진합니다. 휴머노이드 로봇이 산업 현장의 주요 직무 100개를 해낼 수...",
      "forwarded_from": "",
      "document": "",
-     "views": "13K",
+     "views": "13.1K",
      "url": "https://t.me/FastStockNews/129555"
     },
     {
@@ -421,7 +421,7 @@
      "kst": "2026-12-16 10:01",
      "text": "자이에스앤디(317400)\n단일판매ㆍ공급계약체결\n📌\n규모\n매출대비 : 6.87 %\n계약총액 : 953 억원\n📌\n내용\n계약상대 : 구로동 451번지 일대 가로주택정비사업조합\n계약내용 : 구로동 451번지 일대 가로주택정비사업\n계약조건 : 분양불\n※ 시총 : 2,614 억원\n※ 현재가 : 6,740 원\n※ 2026-12-16 09:57:49\n공시 원문 보기",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "DAJU - 기업 공시",
      "document": "",
      "views": "11.5K",
      "url": "https://t.me/FastStockNews/129549"
@@ -561,7 +561,7 @@
      "kst": "2026-12-16 08:50",
      "text": "[엔비디아(NVDA) 젠슨 황 CEO, 2027년 1월 CES 참석 예정…오픈웨이트 모델 및 피지컬 AI 강조]\n* 젠슨 황 CEO의 CES 참석 계획\n- The Information에 따르면 젠슨 황 엔비디아 CEO는 2027년 1월 초 미국 라스베이거스에서 개최되는 CES에 특별 초청 연사로 참석할 예정\n- 행사 참석자 및 애널리스트를 대상으로 엔비디아의 사업 전략과 기술 발전 방향을 설명할 계획\n- 지난 11월 CEO 복귀 이후 제한적인 공개 활동을 이어온 가운데 본업과 기술 개발에 집중하고 있다는 메시지를 전달할 전망\n* 오픈웨이트 AI 모델 및 피지컬 AI 강조\n- 엔비디아의 오픈웨이트(Open-weight) AI 모델 지원 전략을 주요 주제로 다룰 전망\n- 로봇과 자율주행차 등 현실 세계에 AI를 적용하는 피지컬 AI(Physical AI) 사업 전략도 강조할 예정\n* AI 서버 임대 사업 모델 전환\n- 중소형 클라우드 서비스 제공업체에 AI 서버를 직접 임대하는 사업 모델에 대해서도 설명할 가능성\n- 엔비디아가 AI 서버의 소유권을 유지하면서 미국의 수출규제 대상인 중국 기업 및 기관으로의 반도체 유출을 방지하려는 목적\n- 기존 하드웨어 판매 중심의 사업 방식에 서버 임대 방식을 추가하는 변화\n* 젠슨 황 CEO 및 엔비디아 관련 조사 지속\n- 젠슨 황은 지난 11월 CEO 복귀 이후 12월 초 상원 은행위원회 증언을 제외하면 공개 활동을 최소화\n- 최근 워싱턴에서 개최된 엔비디아 행사에서도 제한적인 역할 수행\n- G20 만찬과 TSMC의 애리조나 공장 착공식에도 불참\n- 엔비디아의 수출규제 대상 AI 반도체가 중국으로 유입된 경위와 젠슨 황의 행위에 대한 정부 및 이사회 조사 지속\n- 관련 사건에 관여하지 않은 변호사들은 젠슨 황이 2027년 워싱턴에서 추가 증언에 나설 가능성이 있다고 전망\n링크:\nhttps://www.theinformation.com/briefings/jensen-huang-set-appear-ces-january",
      "preview": "The Information | Jensen Huang Set to Appear at CES in January | Nvidia CEO Jensen Huang is planning to be a “featured guest” at the Consumer Electronics Show in Las Vegas in early January, where he is slated to speak to attendees and analysts and signal that he is focused on Nvidia’s business and technology, according…",
-     "forwarded_from": "",
+     "forwarded_from": "하나증권 미국주식 강재구",
      "document": "",
      "views": "10K",
      "url": "https://t.me/FastStockNews/129535"
@@ -693,7 +693,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, 이틀째 하락 마감… 엔비디아 52주 신저가 추락 | 근원 생산자물가 예상치 상회 연준 추가 긴축 우려 확대 다우 786포인트 급락·올 상승분 반납 뉴욕증시가 예상보다 빠르게 치솟는 물가와 인공지능(AI) 투자 우려라는 이중 악재에 이틀 연속 주저앉았다. 미국 도매 물",
      "forwarded_from": "",
      "document": "",
-     "views": "15.6K",
+     "views": "15.7K",
      "url": "https://t.me/FastStockNews/129522"
     }
    ]
@@ -722,7 +722,7 @@
      "preview": "비즈니스포스트 | 삼성전자 8인치 파운드리 철수로 가격 오르는데, 한진만 첨단공정 집중 전략 시험대 올라 | 삼성전자 8인치 파운드리 철수로 가격 오르는데, 한진만 첨단공정 집중 전략 시험대 올라",
      "forwarded_from": "",
      "document": "",
-     "views": "5.53K",
+     "views": "5.54K",
      "url": "https://t.me/YeouidoStory2/121217"
     },
     {
@@ -752,7 +752,7 @@
      "preview": "여의도뉴스서비스 | [장마감 브리핑] 12월 16일(수) 16:00 | ■ 핵심 요약 (AI) · 코스피는 29.65포인트(0.59%) 오른 5039.69에 마감하며 5,000선을 사수했다. · 코스피는 미국 긴축 우려에도 상승 마감했고, AI반도체 저가매수 유입이 언급됐다. · 코스닥은 1%대 하락했다. · 은행주는 장중 급락세를 딛고…",
      "forwarded_from": "",
      "document": "",
-     "views": "4.65K",
+     "views": "4.66K",
      "url": "https://t.me/YeouidoStory2/121214"
     },
     {
@@ -1002,7 +1002,7 @@
      "preview": "뉴시스 | 이렘, 죠원인터내셔널과 뷰티 신사업 추진 MOU | [서울=뉴시스] 김경택 기자 = 이렘은 죠원인터내셔널과 뷰티 신사업 관련 양해각서(MOU)를 체결했다고 16일 밝혔다.회사 측에 따르면 죠원인터내셔널은 중국 인기 색조화장품 브랜드 '플라워노즈'의 국내 공식 유통사다. 중국 조이원 홀딩스 그룹 창업자인 장차오 회장과, 제이준코스메틱 창업자인 이진형 대표가 공동대표를 맡고 있다.플라워노즈는 중국 화장품 상장기..",
      "forwarded_from": "",
      "document": "",
-     "views": "4.51K",
+     "views": "4.52K",
      "url": "https://t.me/YeouidoStory2/121188"
     },
     {
@@ -1319,7 +1319,7 @@
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 34,
+   "count": 32,
    "pages_read": 2,
    "oldest_seen_kst": "2026-12-15 22:20",
    "latest_kst": "2026-12-17 01:50",
@@ -1331,7 +1331,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "158",
+     "views": "171",
      "url": "https://t.me/davidstocknew/54952"
     },
     {
@@ -1341,7 +1341,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "327",
+     "views": "338",
      "url": "https://t.me/davidstocknew/54951"
     },
     {
@@ -1351,7 +1351,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "431",
+     "views": "441",
      "url": "https://t.me/davidstocknew/54950"
     },
     {
@@ -1361,7 +1361,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "464",
+     "views": "473",
      "url": "https://t.me/davidstocknew/54949"
     },
     {
@@ -1371,7 +1371,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "515",
+     "views": "521",
      "url": "https://t.me/davidstocknew/54948"
     },
     {
@@ -1381,7 +1381,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "556",
+     "views": "562",
      "url": "https://t.me/davidstocknew/54947"
     },
     {
@@ -1391,7 +1391,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "737",
+     "views": "745",
      "url": "https://t.me/davidstocknew/54946"
     },
     {
@@ -1421,7 +1421,7 @@
      "preview": "Daum | 헤럴드경제 | [속보] “미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의” | [속보] “미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의”",
      "forwarded_from": "",
      "document": "",
-     "views": "6.4K",
+     "views": "6.41K",
      "url": "https://t.me/davidstocknew/54943"
     },
     {
@@ -1643,26 +1643,6 @@
      "document": "",
      "views": "973",
      "url": "https://t.me/davidstocknew/54920"
-    },
-    {
-     "id": 54919,
-     "kst": "2026-12-16 06:50",
-     "text": "📊\n경제지표 속보\n12.16 06:30\n⭐\n⭐\n🇺🇸\nAPI 주간 원유재고 (API Weekly Crude Oil Stock)\n실제\n-1.432M\n예상\n0.500M\n🔽\n예상 하회 (-386.4%)\n(이전 2.231M)\n📌\nBilanx Research\n📎\n주식소리통 NEO",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "920",
-     "url": "https://t.me/davidstocknew/54919"
-    },
-    {
-     "id": 54918,
-     "kst": "2026-12-16 06:40",
-     "text": "",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "971",
-     "url": "https://t.me/davidstocknew/54918"
     }
    ]
   },
@@ -1819,7 +1799,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "670",
+     "views": "683",
      "url": "https://t.me/triple_stock/17804"
     },
     {
@@ -1829,7 +1809,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "933",
+     "views": "943",
      "url": "https://t.me/triple_stock/17803"
     },
     {
@@ -1839,7 +1819,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.74K",
+     "views": "1.77K",
      "url": "https://t.me/triple_stock/17802"
     },
     {
@@ -1849,7 +1829,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "419",
+     "views": "424",
      "url": "https://t.me/triple_stock/17801"
     },
     {
@@ -1859,7 +1839,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "558",
+     "views": "561",
      "url": "https://t.me/triple_stock/17800"
     },
     {
@@ -1879,7 +1859,7 @@
      "preview": "네이버 뉴스 | 골드만삭스 \"美금리인상 내년 1월이 마지막\" 전망 변경 | 존 윌리엄스 뉴욕 연방준비은행(연은) 총재가 연준이 점진적인 긴축 속도를 유지할 가능성이 작아졌음을 시사한 뒤 골드만삭스가 이번 금리인상 주기의 마지막 인상 시점에 대한 전망을 애초 내년 3월에서 내년 1월로 앞당겼",
      "forwarded_from": "",
      "document": "",
-     "views": "1.23K",
+     "views": "1.24K",
      "url": "https://t.me/triple_stock/17798"
     },
     {
@@ -2067,7 +2047,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "998",
+     "views": "1.01K",
      "url": "https://t.me/pharmbiohana/12326"
     },
     {
