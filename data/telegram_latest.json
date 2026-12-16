@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-17 01:09:37",
- "window_start_kst": "2026-12-16 03:09",
+ "generated_at_kst": "2026-12-17 01:16:40",
+ "window_start_kst": "2026-12-16 03:16",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 26214.75,
+  "price": 26142.25,
   "prev_close": 26016.25,
-  "change_pct": 0.76,
-  "time_kst": "2026-12-17 00:59"
+  "change_pct": 0.48,
+  "time_kst": "2026-12-17 01:06"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "네이버 뉴스 | EU 자율주행 뚫은 테슬라… ‘C레벨 인재요람’으로 | 글로벌 완성차 업계의 미래차 패권 경쟁이 '테슬라 출신 인재 쟁탈전' 양상으로 가고 있다. 기존 완성차 업체들은 소프트웨어중심차량(SDV)과 자율주행 상용화 경쟁에 따라가기 위해 가장 앞선 테슬라 핵심 엔지니어를 적",
      "forwarded_from": "",
      "document": "",
-     "views": "10.9K",
+     "views": "11K",
      "url": "https://t.me/FastStockNews/129589"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "네이버 뉴스 | [단독] 삼성SDI, 미국서 전기차 LFP 배터리 만든다 | 중국 기업에 전기차 배터리 물량을 내준 삼성SDI가 미국에서 반격을 준비하고 있습니다. 미 현지 공장에서 전기차 리튬인산철 LFP 배터리까지 생산을 검토하고 있는 것으로 확인됐습니다. 에너지저장장치(ESS)로 실적을",
      "forwarded_from": "",
      "document": "",
-     "views": "12.2K",
+     "views": "12.3K",
      "url": "https://t.me/FastStockNews/129587"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "네이버 뉴스 | FSD 유료 이용자 1년새 67% 늘어…사실상 글로벌 표준 장악 | 테슬라가 자율주행 소프트웨어 공급 지역을 유럽연합(EU) 전역으로 확대할 수 있게 되면서 글로벌 자율주행 시장에서 영향력을 한층 키울 것이라는 관측이 나온다. 미국과 중국·유럽 등 세계 3대 자동차 시장에서 소프트웨",
      "forwarded_from": "",
      "document": "",
-     "views": "12.3K",
+     "views": "12.4K",
      "url": "https://t.me/FastStockNews/129586"
     },
     {
@@ -123,7 +123,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "13.1K",
+     "views": "13.2K",
      "url": "https://t.me/FastStockNews/129579"
     },
     {
@@ -183,7 +183,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "15.3K",
+     "views": "15.4K",
      "url": "https://t.me/FastStockNews/129573"
     },
     {
@@ -683,7 +683,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "15.1K",
+     "views": "15.2K",
      "url": "https://t.me/FastStockNews/129523"
     },
     {
@@ -712,7 +712,7 @@
      "preview": "네이버 뉴스 | “주식으로 이득 보면 15.4% 양도세… 손실은 평생 이월공제” | 주식 투자로 돈을 벌면 시세 차익의 15.4%를 세금으로 내도록 해야 한다는 국회 씽크탱크의 제언이 나왔다. 대신 투자에서 손실을 봤다면 무제한 공제를 허용해 균형점을 맞추자는 구상이다. 16일 국회미래연구원이 발간",
      "forwarded_from": "",
      "document": "",
-     "views": "4.84K",
+     "views": "4.87K",
      "url": "https://t.me/YeouidoStory2/121218"
     },
     {
@@ -992,7 +992,7 @@
      "preview": "네이버 뉴스 | 삼성·LG, 기판 투자 속도전…AI 반도체 수요 대응 바쁘다[비즈360] | 국내 양대 전자부품 기업인 삼성전기와 LG이노텍이 폭증하는 인공지능(AI) 반도체 수요에 대응하기 위해 조 단위 반도체 기판 투자 계획을 내놓고 있다. 지난 9월 삼성전기가 AI 서버용 플립칩볼그리드어레이(FC-BG",
      "forwarded_from": "",
      "document": "",
-     "views": "3.59K",
+     "views": "3.62K",
      "url": "https://t.me/YeouidoStory2/121189"
     },
     {
@@ -1002,7 +1002,7 @@
      "preview": "뉴시스 | 이렘, 죠원인터내셔널과 뷰티 신사업 추진 MOU | [서울=뉴시스] 김경택 기자 = 이렘은 죠원인터내셔널과 뷰티 신사업 관련 양해각서(MOU)를 체결했다고 16일 밝혔다.회사 측에 따르면 죠원인터내셔널은 중국 인기 색조화장품 브랜드 '플라워노즈'의 국내 공식 유통사다. 중국 조이원 홀딩스 그룹 창업자인 장차오 회장과, 제이준코스메틱 창업자인 이진형 대표가 공동대표를 맡고 있다.플라워노즈는 중국 화장품 상장기..",
      "forwarded_from": "",
      "document": "",
-     "views": "4.45K",
+     "views": "4.47K",
      "url": "https://t.me/YeouidoStory2/121188"
     },
     {
@@ -1331,7 +1331,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "159",
+     "views": "174",
      "url": "https://t.me/davidstocknew/54951"
     },
     {
@@ -1341,7 +1341,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "281",
+     "views": "293",
      "url": "https://t.me/davidstocknew/54950"
     },
     {
@@ -1351,7 +1351,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "336",
+     "views": "347",
      "url": "https://t.me/davidstocknew/54949"
     },
     {
@@ -1361,7 +1361,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "400",
+     "views": "408",
      "url": "https://t.me/davidstocknew/54948"
     },
     {
@@ -1371,7 +1371,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "450",
+     "views": "459",
      "url": "https://t.me/davidstocknew/54947"
     },
     {
@@ -1381,7 +1381,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "660",
+     "views": "664",
      "url": "https://t.me/davidstocknew/54946"
     },
     {
@@ -1391,7 +1391,7 @@
      "preview": "YouTube | 연준이 경제에 브레이크를 걸었다...그렇다면 우리의 행동강령은!?! #연준 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.25K",
+     "views": "1.26K",
      "url": "https://t.me/davidstocknew/54945"
     },
     {
@@ -1411,7 +1411,7 @@
      "preview": "Daum | 헤럴드경제 | [속보] “미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의” | [속보] “미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의”",
      "forwarded_from": "",
      "document": "",
-     "views": "6.17K",
+     "views": "6.18K",
      "url": "https://t.me/davidstocknew/54943"
     },
     {
@@ -1561,7 +1561,7 @@
      "preview": "네이버 뉴스 | [실전재테크]\"더 내릴 것\" vs \"한계 올 것\" 내년 환율, 1200원대 진입 가를 변수는 | 원·달러 환율이 1300원 초중반선 움직임을 보이고 있다. 수급과 심리 등에 따라 변동성을 보이기도 했지만, 하반기 이후 대규모 무역수지 흑자와 수출업체의 달러 매도세 등의 영향이 보다 강한 모습이었다. 시장의 관심",
      "forwarded_from": "",
      "document": "",
-     "views": "968",
+     "views": "969",
      "url": "https://t.me/davidstocknew/54928"
     },
     {
@@ -1631,7 +1631,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "966",
+     "views": "969",
      "url": "https://t.me/davidstocknew/54920"
     },
     {
@@ -1839,7 +1839,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "360",
+     "views": "395",
      "url": "https://t.me/triple_stock/17804"
     },
     {
@@ -1849,7 +1849,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "600",
+     "views": "638",
      "url": "https://t.me/triple_stock/17803"
     },
     {
@@ -1859,7 +1859,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.12K",
+     "views": "1.18K",
      "url": "https://t.me/triple_stock/17802"
     },
     {
@@ -1869,7 +1869,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "323",
+     "views": "335",
      "url": "https://t.me/triple_stock/17801"
     },
     {
@@ -1879,7 +1879,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "464",
+     "views": "473",
      "url": "https://t.me/triple_stock/17800"
     },
     {
@@ -1889,7 +1889,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.05K",
+     "views": "1.06K",
      "url": "https://t.me/triple_stock/17799"
     },
     {
@@ -1899,7 +1899,7 @@
      "preview": "네이버 뉴스 | 골드만삭스 \"美금리인상 내년 1월이 마지막\" 전망 변경 | 존 윌리엄스 뉴욕 연방준비은행(연은) 총재가 연준이 점진적인 긴축 속도를 유지할 가능성이 작아졌음을 시사한 뒤 골드만삭스가 이번 금리인상 주기의 마지막 인상 시점에 대한 전망을 애초 내년 3월에서 내년 1월로 앞당겼",
      "forwarded_from": "",
      "document": "",
-     "views": "1.15K",
+     "views": "1.16K",
      "url": "https://t.me/triple_stock/17798"
     },
     {
@@ -1909,7 +1909,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.25K",
+     "views": "1.26K",
      "url": "https://t.me/triple_stock/17797"
     },
     {
@@ -1929,7 +1929,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.29K",
+     "views": "2.3K",
      "url": "https://t.me/triple_stock/17795"
     }
    ]
@@ -1968,7 +1968,7 @@
      "preview": "Hankooki | 현대모비스, 로봇 부품 생산 시작…제품군 확대·고객 다변화 목표 - 데일리한국 | [데일리한국 천소진 기자] 현대모비스가 보스턴다이나믹스의 휴머노이드 로봇 ‘아틀라스’용 액추에이터(구동 장치) 시제품 공급을 기점으로 로보틱스 핵심부품 전문기업으로 도약한다. 핵심부품 확대, 영업 강...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.49K",
+     "views": "1.5K",
      "url": "https://t.me/jeilstock/47787"
     },
     {
@@ -1978,7 +1978,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.86K",
+     "views": "1.87K",
      "url": "https://t.me/jeilstock/47786"
     },
     {
@@ -2085,9 +2085,9 @@
      "kst": "2026-12-16 23:39",
      "text": "보우먼 연준 이사: \"인플레이션 압력이 2027년에 빠르게 해소될 가능성 있음\"",
      "preview": "",
-     "forwarded_from": "김치터미널",
+     "forwarded_from": "",
      "document": "",
-     "views": "756",
+     "views": "778",
      "url": "https://t.me/pharmbiohana/12326"
     },
     {
@@ -2095,9 +2095,9 @@
      "kst": "2026-12-16 16:42",
      "text": "안녕하세요, 한미 IR그룹입니다.\n한미약품이 미국혈액학회(ASH 2026)에 참가해 급성골수성백혈병(AML) 신약 후보물질\n'투스페티닙(Tuspetinib)'의 3제 병용요법 임상 1/2상\n에 대한 최신 데이터를 발표했습니다.\n투스페티닙은 FLT3, SYK 등 AML 세포의 생존과 증식에 관여하는 여러 키나아제를 표적하는 1일 1회 경구용 신약 후보물질입니다.\n한미약품은 이번 결과를 통해 다양한 유전적 특성을 가진 AML 환자군에서의 치료 가능성을 확인했으며, 축적된 임상 데이터를 바탕으로 글로벌 개발 전략을 구체화해 나갈 계획입니다.\n✅\n주요 임상 결과 (신규 진단 AML 환자 34명)\n▪️\n전체반응률(ORR) 82.4%\n▪️\n복합완전관해율(CRc) 79.4%\n▪️\nCR/CRh 도달 환자의 84.0%에서 MRD 음성 확인\n▪️\n치료 관련 사망 사례 없음\n🧬\n다양한 유전자 변이 환자군에서 치료 반응 확인\n▪️\nFLT3 변이 환자 100% 복합완전관해 (10/10명)\n▪️\nFLT3 비변이 환자에서도 70.8% 복합완전관해 (17/24명)\n▪️\nTP53 변이 또는 복합핵형 환자 72.7% 복합완전관해 (8/11명)\n📌\n보도자료 바로가기",
      "preview": "www.hanmi.co.kr | “복합완전관해율 79%”…한미약품 ‘투스페티닙’ 신규 AML 1/2상 결과 | 한미약품 | <h2>“복합완전관해율 79%”…한미약품 ‘투스페티닙’ 신규 AML 1/2상 결과</h2> 신규 진단 AML 환자 34명 분석…전체반응률 82.4%·복합완전관해율 79.4% FLT3 변이 10명 전원 복합완전관해…TP53 변이·복합핵형 환자군 72.7%CR/CRh 반응 환자 중 84.0% MRD 음성…치료 관련 사망 보고 없어 <사진> 올해 6월 스웨덴 스톡홀름에서 열린 유럽혈액학회(EHA 2026)에서 한미약품 자회사 앱토즈가 급성골수성백혈병 치료 혁신신약…",
-     "forwarded_from": "한미약품 IR 공식 채널",
+     "forwarded_from": "",
      "document": "",
-     "views": "2.76K",
+     "views": "2.77K",
      "url": "https://t.me/pharmbiohana/12325"
     },
     {
@@ -2107,7 +2107,7 @@
      "preview": "U.S. Food and Drug Administration | First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older | The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.09K",
+     "views": "4.1K",
      "url": "https://t.me/pharmbiohana/12324"
     },
     {
@@ -2117,7 +2117,7 @@
      "preview": "메디파나뉴스 | 보로노이, 기술이전 외 경영권 매각까지 사업화 전략으로 - 메디파나뉴스 | 보로노이가 핵심 파이프라인의 글로벌 임상 3상 및 상업화 속도를 높이기 위해 단순 기술이전(L/O)을 넘어 지배권 변동을 수반하는 경영권 매각(M&A)을 공식적인 전략 선택지로 추진하고 있다. 지난 11월 발행을 결정한 527억 원 규모의 5회차 신규 전환사채(CB) 조건에서 보로노이는 기존 콜옵션을 제외하는 대신, 인수인에게 공동매각청구권을 부여했다. 이",
      "forwarded_from": "",
      "document": "",
-     "views": "4.71K",
+     "views": "4.72K",
      "url": "https://t.me/pharmbiohana/12323"
     },
     {
@@ -2125,7 +2125,7 @@
      "kst": "2026-12-16 11:11",
      "text": ".\n■ 로레알 벤처펀드·美 와이스, 6개월 만에 추가 투자\n■ RNAi 플랫폼 고도화…전임상·임상 파이프라인 개발 가속\nhttps://www.hansbiz.co.kr/news/articleView.html?idxno=894615\n#올릭스",
      "preview": "한스경제 | 올릭스, 글로벌 투자 신뢰 재확인…신약개발에 450억 추가 수혈 | | 서울=한스경제 김동주 기자 | 올릭스가 로레알 그룹과 미국 자산운용사로부터 약 450억원의 추가 투자를 유치하며 신약개발 실탄을 확보했다. 올릭스는 로레알 그룹의 벤처투자펀드 볼드(BOLD)와 미국 자산운용...",
-     "forwarded_from": "상장기업 수사대 ☎️",
+     "forwarded_from": "",
      "document": "",
      "views": "4.07K",
      "url": "https://t.me/pharmbiohana/12322"
