@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-17 04:52:33",
- "window_start_kst": "2026-12-16 06:52",
+ "generated_at_kst": "2026-12-17 04:55:07",
+ "window_start_kst": "2026-12-16 06:55",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 26502.0,
+  "price": 26506.5,
   "prev_close": 26016.25,
-  "change_pct": 1.87,
-  "time_kst": "2026-12-17 04:42"
+  "change_pct": 1.88,
+  "time_kst": "2026-12-17 04:44"
  },
  "channels": {
   "FastStockNews": {
@@ -231,7 +231,7 @@
      "kst": "2026-12-16 13:49",
      "text": "한국, 트럼프-김정은 대화 가능성, 이재명-트럼프 정상회담 논의에 포함될 수 있다고 밝혀\n...",
      "preview": "X (formerly Twitter) | First Squawk (@FirstSquawk) on X | South Korea Says Possible Trump-Kim Dialogue Could Feature in Lee-Trump Summit Discussions",
-     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
+     "forwarded_from": "",
      "document": "",
      "views": "12.3K",
      "url": "https://t.me/FastStockNews/129568"
@@ -421,7 +421,7 @@
      "kst": "2026-12-16 10:01",
      "text": "자이에스앤디(317400)\n단일판매ㆍ공급계약체결\n📌\n규모\n매출대비 : 6.87 %\n계약총액 : 953 억원\n📌\n내용\n계약상대 : 구로동 451번지 일대 가로주택정비사업조합\n계약내용 : 구로동 451번지 일대 가로주택정비사업\n계약조건 : 분양불\n※ 시총 : 2,614 억원\n※ 현재가 : 6,740 원\n※ 2026-12-16 09:57:49\n공시 원문 보기",
      "preview": "",
-     "forwarded_from": "DAJU - 기업 공시",
+     "forwarded_from": "",
      "document": "",
      "views": "11.5K",
      "url": "https://t.me/FastStockNews/129549"
@@ -561,7 +561,7 @@
      "kst": "2026-12-16 08:50",
      "text": "[엔비디아(NVDA) 젠슨 황 CEO, 2027년 1월 CES 참석 예정…오픈웨이트 모델 및 피지컬 AI 강조]\n* 젠슨 황 CEO의 CES 참석 계획\n- The Information에 따르면 젠슨 황 엔비디아 CEO는 2027년 1월 초 미국 라스베이거스에서 개최되는 CES에 특별 초청 연사로 참석할 예정\n- 행사 참석자 및 애널리스트를 대상으로 엔비디아의 사업 전략과 기술 발전 방향을 설명할 계획\n- 지난 11월 CEO 복귀 이후 제한적인 공개 활동을 이어온 가운데 본업과 기술 개발에 집중하고 있다는 메시지를 전달할 전망\n* 오픈웨이트 AI 모델 및 피지컬 AI 강조\n- 엔비디아의 오픈웨이트(Open-weight) AI 모델 지원 전략을 주요 주제로 다룰 전망\n- 로봇과 자율주행차 등 현실 세계에 AI를 적용하는 피지컬 AI(Physical AI) 사업 전략도 강조할 예정\n* AI 서버 임대 사업 모델 전환\n- 중소형 클라우드 서비스 제공업체에 AI 서버를 직접 임대하는 사업 모델에 대해서도 설명할 가능성\n- 엔비디아가 AI 서버의 소유권을 유지하면서 미국의 수출규제 대상인 중국 기업 및 기관으로의 반도체 유출을 방지하려는 목적\n- 기존 하드웨어 판매 중심의 사업 방식에 서버 임대 방식을 추가하는 변화\n* 젠슨 황 CEO 및 엔비디아 관련 조사 지속\n- 젠슨 황은 지난 11월 CEO 복귀 이후 12월 초 상원 은행위원회 증언을 제외하면 공개 활동을 최소화\n- 최근 워싱턴에서 개최된 엔비디아 행사에서도 제한적인 역할 수행\n- G20 만찬과 TSMC의 애리조나 공장 착공식에도 불참\n- 엔비디아의 수출규제 대상 AI 반도체가 중국으로 유입된 경위와 젠슨 황의 행위에 대한 정부 및 이사회 조사 지속\n- 관련 사건에 관여하지 않은 변호사들은 젠슨 황이 2027년 워싱턴에서 추가 증언에 나설 가능성이 있다고 전망\n링크:\nhttps://www.theinformation.com/briefings/jensen-huang-set-appear-ces-january",
      "preview": "The Information | Jensen Huang Set to Appear at CES in January | Nvidia CEO Jensen Huang is planning to be a “featured guest” at the Consumer Electronics Show in Las Vegas in early January, where he is slated to speak to attendees and analysts and signal that he is focused on Nvidia’s business and technology, according…",
-     "forwarded_from": "하나증권 미국주식 강재구",
+     "forwarded_from": "",
      "document": "",
      "views": "10K",
      "url": "https://t.me/FastStockNews/129535"
@@ -712,7 +712,7 @@
      "preview": "네이버 뉴스 | “주식으로 이득 보면 15.4% 양도세… 손실은 평생 이월공제” | 주식 투자로 돈을 벌면 시세 차익의 15.4%를 세금으로 내도록 해야 한다는 국회 씽크탱크의 제언이 나왔다. 대신 투자에서 손실을 봤다면 무제한 공제를 허용해 균형점을 맞추자는 구상이다. 16일 국회미래연구원이 발간",
      "forwarded_from": "",
      "document": "",
-     "views": "4.99K",
+     "views": "5K",
      "url": "https://t.me/YeouidoStory2/121218"
     },
     {
@@ -742,7 +742,7 @@
      "preview": "Issuenbiz | 세미파이브, AI 반도체 개발 문턱 낮춘다…삼성·두산·대덕과 협력 - 이슈앤비즈 | [이슈앤비즈=최영운 기자] AI 맞춤형 반도체 전문기업 세미파이브가 국내 반도체 기업들의 기술을 하나로 연결해 AI 반도체 개발 비용과 기간을 줄이고 글로벌 시장 공략에 속도를 내고 있다.세미파이브는 16일 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "4.82K",
+     "views": "4.83K",
      "url": "https://t.me/YeouidoStory2/121215"
     },
     {
@@ -772,7 +772,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.84K",
+     "views": "2.85K",
      "url": "https://t.me/YeouidoStory2/121212"
     },
     {
@@ -782,7 +782,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261216코스닥거래량급증종목.pdf",
-     "views": "3.18K",
+     "views": "3.19K",
      "url": "https://t.me/YeouidoStory2/121210"
     },
     {
@@ -832,7 +832,7 @@
      "preview": "머니투데이 | 2040년 석탄발전 60기 모두 폐지…재생에너지·SMR로 전환 - 머니투데이 | 정부가 탄소 감축을 위해 2040년까지 현재 가동 중인 석탄화력발전 60기를 모두 폐지한다. 폐지 지역에는 지역별 맞춤형 대체산업을 육성하고 석탄발전 노동자의 고용안정을 위한 일자리 대책도 추진한다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.74K",
+     "views": "3.75K",
      "url": "https://t.me/YeouidoStory2/121205"
     },
     {
@@ -872,7 +872,7 @@
      "preview": "네이버 뉴스 | 1·2단 로켓 싹 다 회수, 이번엔 가능?…‘인류 최대 발사체’ 스타십, 오는 21일 16차 시험발사 | 미국 민간우주기업 스페이스X가 자사가 만든 인류 최대 발사체 ‘스타십’의 16차 시험발사를 시도한다. 핵심 목표는 발사 뒤 임무를 마친 1단과 2단 로켓을 지상으로 유도해 전부 회수하는 것이다. 성공한다면 발사 비용",
      "forwarded_from": "",
      "document": "",
-     "views": "3.98K",
+     "views": "3.99K",
      "url": "https://t.me/YeouidoStory2/121201"
     },
     {
@@ -1331,7 +1331,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "171",
+     "views": "173",
      "url": "https://t.me/davidstocknew/54952"
     },
     {
@@ -1341,7 +1341,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "338",
+     "views": "340",
      "url": "https://t.me/davidstocknew/54951"
     },
     {
@@ -1351,7 +1351,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "441",
+     "views": "444",
      "url": "https://t.me/davidstocknew/54950"
     },
     {
@@ -1361,7 +1361,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "473",
+     "views": "476",
      "url": "https://t.me/davidstocknew/54949"
     },
     {
@@ -1371,7 +1371,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "521",
+     "views": "524",
      "url": "https://t.me/davidstocknew/54948"
     },
     {
@@ -1381,7 +1381,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "562",
+     "views": "564",
      "url": "https://t.me/davidstocknew/54947"
     },
     {
@@ -1391,7 +1391,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "745",
+     "views": "746",
      "url": "https://t.me/davidstocknew/54946"
     },
     {
@@ -1799,7 +1799,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "683",
+     "views": "688",
      "url": "https://t.me/triple_stock/17804"
     },
     {
@@ -1809,7 +1809,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "943",
+     "views": "953",
      "url": "https://t.me/triple_stock/17803"
     },
     {
@@ -1819,7 +1819,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.77K",
+     "views": "1.78K",
      "url": "https://t.me/triple_stock/17802"
     },
     {
@@ -1829,7 +1829,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "424",
+     "views": "426",
      "url": "https://t.me/triple_stock/17801"
     },
     {
@@ -1839,7 +1839,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "561",
+     "views": "562",
      "url": "https://t.me/triple_stock/17800"
     },
     {
@@ -1849,7 +1849,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.14K",
+     "views": "1.15K",
      "url": "https://t.me/triple_stock/17799"
     },
     {
@@ -2057,7 +2057,7 @@
      "preview": "www.hanmi.co.kr | “복합완전관해율 79%”…한미약품 ‘투스페티닙’ 신규 AML 1/2상 결과 | 한미약품 | <h2>“복합완전관해율 79%”…한미약품 ‘투스페티닙’ 신규 AML 1/2상 결과</h2> 신규 진단 AML 환자 34명 분석…전체반응률 82.4%·복합완전관해율 79.4% FLT3 변이 10명 전원 복합완전관해…TP53 변이·복합핵형 환자군 72.7%CR/CRh 반응 환자 중 84.0% MRD 음성…치료 관련 사망 보고 없어 <사진> 올해 6월 스웨덴 스톡홀름에서 열린 유럽혈액학회(EHA 2026)에서 한미약품 자회사 앱토즈가 급성골수성백혈병 치료 혁신신약…",
      "forwarded_from": "",
      "document": "",
-     "views": "2.9K",
+     "views": "2.91K",
      "url": "https://t.me/pharmbiohana/12325"
     },
     {
@@ -2067,7 +2067,7 @@
      "preview": "U.S. Food and Drug Administration | First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older | The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.19K",
+     "views": "4.2K",
      "url": "https://t.me/pharmbiohana/12324"
     },
     {
