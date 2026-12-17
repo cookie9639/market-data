@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-18 01:31:13",
- "window_start_kst": "2026-12-17 03:31",
+ "generated_at_kst": "2026-12-18 01:42:40",
+ "window_start_kst": "2026-12-17 03:42",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 27440.75,
+  "price": 27494.0,
   "prev_close": 26520.25,
-  "change_pct": 3.47,
-  "time_kst": "2026-12-18 01:21"
+  "change_pct": 3.67,
+  "time_kst": "2026-12-18 01:32"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "Naver | 2차전지를 넘어 반도체로, 완전히 달라진 기업 | 안녕하세요  김과장입니다. 요즘 주식시장을 보면 AI와 반도체에 대한 관심이 정말 뜨겁습니다. 삼성전자와 SK하이닉스는 물론이고 반도체 장비와 소재 기업들까지 시장의 관심을 받고 있습니다. 그런데 관련 기업들을 하나씩 살펴보다 보면 의외로 흥미로운 기업을 발견하게 됩니",
      "forwarded_from": "",
      "document": "",
-     "views": "10.1K",
+     "views": "10.2K",
      "url": "https://t.me/FastStockNews/129653"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "이투데이 | [단독] 머스크도 반도체 확보전⋯스페이스X, 삼전닉스 출신 우대 [‘韓 칩 바이어’ 쟁탈전] | 공급 물량 확보ㆍ우선 배정 협상 등 담당반도체 쟁탈전에 조달 전문인력 중요성 부각 ▲미국 캘리포니아주 호손에 있는 스페이스X 본사 전경. (호손/AFP",
      "forwarded_from": "",
      "document": "",
-     "views": "13.8K",
+     "views": "13.9K",
      "url": "https://t.me/FastStockNews/129651"
     },
     {
@@ -113,7 +113,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "9.96K",
+     "views": "9.97K",
      "url": "https://t.me/FastStockNews/129644"
     },
     {
@@ -173,7 +173,7 @@
      "preview": "네이버 뉴스 | 클로드, 韓 협력사 확보전…삼성SDS·LG CNS·링크드 등 파트너로 | 글로벌 인공지능(AI) 기업들이 국내 정보기술(IT) 기업을 잇달아 협력사로 끌어들이고 있다. AI 활용 범위가 단순 문서 작성과 번역에서 인사·재무·연구개발 등 기업 경영 전반으로 확대되자 고객사 확보와 맞춤형 시",
      "forwarded_from": "",
      "document": "",
-     "views": "10.7K",
+     "views": "10.8K",
      "url": "https://t.me/FastStockNews/129638"
     },
     {
@@ -243,7 +243,7 @@
      "preview": "데이터투자뉴스 | 늘어나는 가전 칩 하나로 묶는다··어보브반도체, 28나노 '두뇌칩' 양산 | 어보브반도체, 국내외 고객사와 신규 프로젝트 다수 추진…가전 이어 산업용 공략음성인식 AI 칩, 환기가전 상용화 뒤 추가 고객사와 실증·상용화 논의전담 조직 중심으로 차량용 MCU 개발 추진어보브반도체(102120)가 올해 하반기부터 28나노 공정을 적용한 고성능 마이크로컨트롤러유닛(M",
      "forwarded_from": "",
      "document": "",
-     "views": "11.2K",
+     "views": "11.3K",
      "url": "https://t.me/FastStockNews/129631"
     },
     {
@@ -343,7 +343,7 @@
      "preview": "X (formerly Twitter) | First Squawk (@FirstSquawk) on X | AWS Confirms Deployment of Federal Post-Quantum Cryptography Standards Across Industry Today",
      "forwarded_from": "",
      "document": "",
-     "views": "18.4K",
+     "views": "18.5K",
      "url": "https://t.me/FastStockNews/129621"
     },
     {
@@ -423,7 +423,7 @@
      "preview": "알파경제 | 中, 삼성 출신 한국인 구금 3년 만에 징역 8년 선고...CXMT 내부 정보 제공 혐의 - 알파경제 | [알파경제 = 김민영 기자] 중국에서 간첩 혐의로 구금된 한국인 반도체 엔지니어가 체포 약 3년 만에 징역 8년을 선고받았다. 삼성전자 출신인 이 엔지니어는 중국",
      "forwarded_from": "",
      "document": "",
-     "views": "13.1K",
+     "views": "13.2K",
      "url": "https://t.me/FastStockNews/129613"
     },
     {
@@ -672,7 +672,7 @@
      "preview": "Naver | [탐방노트] 스피어, 발사체 특수합금 납기 80주→60일, 매출은 3배 | 탐방 일자: 2026년 12월 8일 📌 기업 개요 및 실적 # 회사 개요 • 동사는 우주 발사체에 쓰이는 특수합금 소재를 공급하는 업체 • 특수합금: 엔진처럼 고온·고압을 견뎌야 하는 부위에 쓰는 니켈계 합금 • 원소재 조달부터 가공, 품질 검증, 납품까지 공급망 전",
      "forwarded_from": "",
      "document": "",
-     "views": "3.43K",
+     "views": "3.45K",
      "url": "https://t.me/YeouidoStory2/121286"
     },
     {
@@ -682,7 +682,7 @@
      "preview": "www.pinpointnews.co.kr | 현대차 부품 넘어 로봇으로…한국단자, 글로벌 휴머노이드 기업 뚫었다 - 핀포인트뉴스 | 자동차 부품업체 한국단자가 원재료 가격과 환율 부담 완화에 따른 실적 개선, 휴머노이드 로봇용 커넥터 공급 확대라는 두 가지 성장 동력을 확보하고 있다.하나증권 송선재 연구원은 17일 보고서에서 한국단자...",
      "forwarded_from": "",
      "document": "",
-     "views": "4.3K",
+     "views": "4.31K",
      "url": "https://t.me/YeouidoStory2/121285"
     },
     {
@@ -702,7 +702,7 @@
      "preview": "네이버 뉴스 | [단독] '시총미달 상폐' 구제 기업들 '정리매매 직전가격'으로 복귀한다 | 한국거래소가 시가총액 미달로 상장폐지가 결정된 기업들의 내년 1월 거래재개를 앞두고 정리매매 가격을 배제하는 방향으로 가닥을 잡았다. 정리매매 직전 종가를 평가가격으로 적용해 기존 주주들의 불이익을 줄이고 기업들의",
      "forwarded_from": "",
      "document": "",
-     "views": "6.43K",
+     "views": "6.44K",
      "url": "https://t.me/YeouidoStory2/121283"
     },
     {
@@ -712,7 +712,7 @@
      "preview": "Daum | 한국경제TV | 갤럭시아에프엔, 국내 최초 수익증권 투자중개업 예비인가 | [한국경제TV 조예별 기자] 갤럭시아에프엔이 금융위원회로부터 수익증권 투자중개업 예비인가를 획득했다. 항공기 엔진을 기초자산으로 한 조각투자 상품을 시작으로 사업을 확대한다는 구상이다. 갤럭시아에프엔은 금융위원회로부터 국내 최초로 수익증권 투자중개업 예비인가를 받았다고 17일 밝혔다. 수익증권 투자중개업은 조각투자 상품의 발행과 투자자 모집을 중개하는 사",
      "forwarded_from": "",
      "document": "",
-     "views": "3.65K",
+     "views": "3.66K",
      "url": "https://t.me/YeouidoStory2/121282"
     },
     {
@@ -732,7 +732,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261217코스피거래량.pdf",
-     "views": "3.18K",
+     "views": "3.19K",
      "url": "https://t.me/YeouidoStory2/121279"
     },
     {
@@ -742,7 +742,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.69K",
+     "views": "3.7K",
      "url": "https://t.me/YeouidoStory2/121278"
     },
     {
@@ -752,7 +752,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.94K",
+     "views": "2.95K",
      "url": "https://t.me/YeouidoStory2/121277"
     },
     {
@@ -792,7 +792,7 @@
      "preview": "Chosun Biz | 한국도 스페이스X처럼 발사체 해상 회수 가능할까… “4~6월·10~11월이 적기” | 한국도 스페이스X처럼 발사체 해상 회수 가능할까 4~6월·10~11월이 적기 제1회 대한민국 우주수송 컨퍼런스 선박해양플랜트연구소, 30년간 해양환경 분석 발사체·회수선 공동 설계 조선해양 기술 확보 관건",
      "forwarded_from": "",
      "document": "",
-     "views": "3.48K",
+     "views": "3.49K",
      "url": "https://t.me/YeouidoStory2/121272"
     },
     {
@@ -1321,7 +1321,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "238",
+     "views": "252",
      "url": "https://t.me/davidstocknew/54980"
     },
     {
@@ -1331,7 +1331,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "606",
+     "views": "616",
      "url": "https://t.me/davidstocknew/54979"
     },
     {
@@ -1341,7 +1341,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.25K",
+     "views": "1.26K",
      "url": "https://t.me/davidstocknew/54978"
     },
     {
@@ -1361,7 +1361,7 @@
      "preview": "YouTube | 이제는 종목 장세 시작..! 그렇다면 어떤 종목을 추매해야 할까? #코스피 #코스닥 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "981",
+     "views": "983",
      "url": "https://t.me/davidstocknew/54976"
     },
     {
@@ -1379,9 +1379,9 @@
      "kst": "2026-12-17 16:14",
      "text": "[썸\n❤️\n리포트] 코미코 | 글로벌 반도체 공장 증설 수혜, 미코세라믹스 생산능력 확대와 투자비 부담이 관건\n➡️\nhttps://naver.me/I5wGMpzJ\n#코미코\n🔗\n큐리어스IR 텔레그램 링크:\nhttps://t.me/curiousir",
      "preview": "Naver | 코미코 | 글로벌 반도체 공장 증설 수혜, 미코세라믹스 생산능력 확대와 투자비 부담이 관건 | *해당 종합보고서는 11월 발간된 리포트들을 기준으로 작성되었습니다. • IBK투자증권: 22,000원, 매수 의견 신규 제시 • 유안타증권: 23,000원, 매수 의견으로 커버리지 재개 • 2개 증권사 목표주가 평균 22,500원, 11월 23일 종가 16,670원",
-     "forwarded_from": "",
+     "forwarded_from": "큐리어스IR",
      "document": "",
-     "views": "875",
+     "views": "876",
      "url": "https://t.me/davidstocknew/54974"
     },
     {
@@ -1429,7 +1429,7 @@
      "kst": "2026-12-17 12:29",
      "text": "https://www.ytn.co.kr/_ln/0104_202612170729249485",
      "preview": "YTN | 중국군 비기밀 입찰 살펴보니...곳곳에 '엔비디아 칩' 확보 시도 | 중국군과 군 관련 기관에서 엔비디아 반도체 확보를 모색하는 실태가 중국군 조달 자료를 통해 일부 드러났다고 미 일간 월스트리트저널(WSJ)이 보도했습니다. WSJ는 미 조지타운대 안보·신기술센터(CSET)가 2023년 중반 이후 기밀로 분류되지 않은 중국군 입찰 공고를 분석한 결과, 중국군이나 군 관련 기관에서 데이터센터용 인공지능(AI) 칩을 확보하려는 사례가 최소 79차례 있었던 것으로 파악했습니다.",
-     "forwarded_from": "",
+     "forwarded_from": "중국주식반점(饭店)",
      "document": "",
      "views": "1.18K",
      "url": "https://t.me/davidstocknew/54969"
@@ -1709,7 +1709,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "377",
+     "views": "402",
      "url": "https://t.me/triple_stock/17812"
     },
     {
@@ -1719,7 +1719,7 @@
      "preview": "Wallstreetcn | 快讯 - 华尔街见闻 | 美光科技将投资250亿美元到美国纽约州Marcy（马西），这将是该公司在美国首个用于高带宽内存（HBM）的先进封装基地。 马西的HBM生产预计将于2031年开始。 计划在2028年前于Wolfspeed的马西工厂建立先进封装中试线（Pilot Line）。 马西基地预计将创造约18000个就业岗位，其中包括3000个美光岗位。 马西项目获得12亿美元的“绿色芯片”税收抵免及2亿美元的基础设施支持。 美光与纽约州共同出资设立1.5亿美元的社区基金，资金由双方均摊。",
      "forwarded_from": "",
      "document": "",
-     "views": "281",
+     "views": "302",
      "url": "https://t.me/triple_stock/17811"
     },
     {
@@ -1729,7 +1729,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "940",
+     "views": "955",
      "url": "https://t.me/triple_stock/17810"
     },
     {
@@ -1779,7 +1779,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.11K",
+     "views": "2.12K",
      "url": "https://t.me/triple_stock/17805"
     }
    ]
@@ -1868,7 +1868,7 @@
      "preview": "",
      "forwarded_from": "이지스스트레티지 리서치",
      "document": "",
-     "views": "519",
+     "views": "520",
      "url": "https://t.me/jeilstock/47798"
     },
     {
@@ -1908,7 +1908,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.89K",
+     "views": "1.9K",
      "url": "https://t.me/jeilstock/47794"
     },
     {
@@ -1967,7 +1967,7 @@
      "preview": "Merck.com | Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA ® (pembrolizumab) in Patients… | Encouraging Phase 2 topline results for intismeran plus KEYTRUDA in a new tumor type mark an important step in evaluating the broader potential of individualized neoantigen therapy beyond completely resected melanoma Merck (NYSE: MRK), known as MSD outside…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.66K",
+     "views": "1.68K",
      "url": "https://t.me/pharmbiohana/12342"
     },
     {
@@ -1977,7 +1977,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.57K",
+     "views": "2.6K",
      "url": "https://t.me/pharmbiohana/12341"
     },
     {
@@ -1987,7 +1987,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.33K",
+     "views": "2.34K",
      "url": "https://t.me/pharmbiohana/12340"
     },
     {
@@ -1997,7 +1997,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.33K",
+     "views": "2.34K",
      "url": "https://t.me/pharmbiohana/12339"
     },
     {
@@ -2007,7 +2007,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.86K",
+     "views": "1.87K",
      "url": "https://t.me/pharmbiohana/12338"
     },
     {
@@ -2017,7 +2017,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.26K",
+     "views": "3.27K",
      "url": "https://t.me/pharmbiohana/12337"
     },
     {
@@ -2027,7 +2027,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.78K",
+     "views": "3.79K",
      "url": "https://t.me/pharmbiohana/12336"
     },
     {
@@ -2037,7 +2037,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.33K",
+     "views": "4.34K",
      "url": "https://t.me/pharmbiohana/12335"
     },
     {
@@ -2057,7 +2057,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.93K",
+     "views": "4.94K",
      "url": "https://t.me/pharmbiohana/12333"
     },
     {
@@ -2067,7 +2067,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.59K",
+     "views": "4.6K",
      "url": "https://t.me/pharmbiohana/12332"
     },
     {
@@ -2087,7 +2087,7 @@
      "preview": "fanding.kr | [무료신청] 바이오의 역습! 2027 주도주 대전망특강 3주 코스 | 원리버 강하나 | 신청만 하면, 3주간 바이오의 역습! 2027 주도주 대전망 자료집 6종 + 특별 라이브가 전부 무료! 3주간 밀착 케어해드립니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.43K",
+     "views": "4.44K",
      "url": "https://t.me/pharmbiohana/12330"
     },
     {
