@@ -1,17 +1,17 @@
 {
- "generated_at_kst": "2026-12-18 11:38:32",
- "window_start_kst": "2026-12-17 13:38",
- "trigger": "schedule",
+ "generated_at_kst": "2026-12-18 11:42:23",
+ "window_start_kst": "2026-12-17 13:42",
+ "trigger": "workflow_dispatch",
  "nq_futures": {
-  "price": 27406.25,
+  "price": 27408.5,
   "prev_close": 27668.0,
-  "change_pct": -0.95,
-  "time_kst": "2026-12-18 11:28"
+  "change_pct": -0.94,
+  "time_kst": "2026-12-18 11:32"
  },
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 57,
+   "count": 56,
    "pages_read": 3,
    "oldest_seen_kst": "2026-12-17 12:24",
    "latest_kst": "2026-12-18 10:45",
@@ -23,7 +23,7 @@
      "preview": "파이낸셜포스트 | 페스카로, 글로벌 IT기업 손잡고 車 사이버보안 공급망 확대…국내외 완성차 신규 프로젝트 논의 - 파이낸셜포스트 | 글로벌 완성차 기업들의 소프트웨어 중심 자동차(SDV) 전환과 자율주행 기술 고도화로 사이버보안 수요가 확대되는 가운데 페스카로가 국내외 완성차 및 모빌리티 기업",
      "forwarded_from": "",
      "document": "",
-     "views": "6.7K",
+     "views": "6.89K",
      "url": "https://t.me/FastStockNews/129686"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "Daum | 더구루 | 오라클·오픈AI 데이터센터 가스관 건설, 美 연방정부 승인 받아 | [더구루= 김수현 기자] 미국 연방 에너지 당국이 오라클·오픈AI 데이터센터에 연결할 가스관 건설을 승인했다. 규제 장벽이 상당 부분 해소되면서 5000억달러(약 670조원) 규모의 AI 인프라 사업 ‘스타게이트’ 추진에 탄력이 붙었다. 블룸버그통신은 18일 \"미 연방에너지규제위원회(FERC)가 지난 17일(현지시간) 뉴멕시코주 내 28.7㎞ 길이의",
      "forwarded_from": "",
      "document": "",
-     "views": "7.3K",
+     "views": "7.49K",
      "url": "https://t.me/FastStockNews/129685"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "네이버 뉴스 | 현대차, 새만금 AI 데이터센터 10조로 몸집 2배 키운다…내년 3월 첫 삽 | 현대자동차그룹의 새만금 인공지능(AI) 데이터센터 구축 프로젝트가 10조원 규모로 커졌다. 정부의 정책금융 지원에 이어 글로벌 자본까지 끌어들이면서 당초 5조8000억원이던 사업비가 2배 가까이 늘었다. 현대차그룹은",
      "forwarded_from": "",
      "document": "",
-     "views": "6.8K",
+     "views": "6.95K",
      "url": "https://t.me/FastStockNews/129684"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "The Yakup | 압타바이오, 신장질환 신약 '아이수지낙시브' 미국 특허 등록…세계 최대 시장 독점권 확보 | 난치성 항암치료제 및 당뇨합병증 치료제 개발업체 압타바이오(대표이사 이수진, 293780)는 조영제 유발 급성신손상(CI-AKI) 치료제 '아이수지낙시브(APX-115)'의 미국 특허가 등록 결정됐다고 18일 밝혔다.세계 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "8.46K",
+     "views": "8.64K",
      "url": "https://t.me/FastStockNews/129683"
     },
     {
@@ -63,7 +63,7 @@
      "preview": "프라임경제 | 폴라리스AI핸디, 공공기관 그룹웨어에 '양자보안' 입힌다…\"전자결재부터 기록물까지\" | 국정원 PQC 전환 2031년 조기 추진 수혜…실증 및 상용화 본격 추진",
      "forwarded_from": "",
      "document": "",
-     "views": "7.25K",
+     "views": "7.35K",
      "url": "https://t.me/FastStockNews/129682"
     },
     {
@@ -73,7 +73,7 @@
      "preview": "데이터투자뉴스 | 휴머노이드 AI 학습 데이터 확보 경쟁 본격화··마음AI, 엔비디아 Isaac Sim 활용·연 300TB 데이터 생산 역량 확보 | 휴머노이드 상용화 경쟁, 하드웨어 넘어 피지컬 AI 행동 데이터 확보전으로 본격 확전마음AI, 아이작 심 기반 심투리얼 학습 체계로 연간 300TB 이상 데이터 생산 인프라 확보온디바이스 AI 플랫폼 ‘MAIED’ 고도화, 산업부 K-휴머노이드 연합 기술 파트너로 참여글로벌 휴머노이드",
      "forwarded_from": "",
      "document": "",
-     "views": "7.53K",
+     "views": "7.62K",
      "url": "https://t.me/FastStockNews/129681"
     },
     {
@@ -83,7 +83,7 @@
      "preview": "뉴시스 | [속보]정부 \"보안 특파모 AI, 내년 1분기부터 쓴다\" | [서울=뉴시스]박은비 기자 = 정부가 인공지능(AI)을 악용한 사이버 공격에 대응하기 위해 국산 사이버보안 특화 AI 모델을 내년 1분기부터 활용할 방침이다.정부는 18일 관계부처 합동으로 '선제적·회복력 중심 사이버보안·개인정보보호 종합대책'을 발표하면서 이같이 밝혔다. 최우혁 과학기술정보통신부 정보보호네트워크정책실장은 \"원래 사업은 내년 7월까지인데 최..",
      "forwarded_from": "",
      "document": "",
-     "views": "7.4K",
+     "views": "7.46K",
      "url": "https://t.me/FastStockNews/129680"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "프라임경제 | [단독] 지에프아이, 삼성 휴머노이드 로봇 생태계 '본격 합류'…이중 안전망 '핵심 솔루션' 탑재한다 | 삼성SDI '8년 동맹' 결실…열폭주방지·소화시트 동시 공급으로 피지컬 AI 기업 '재평가'",
      "forwarded_from": "",
      "document": "",
-     "views": "8.3K",
+     "views": "8.36K",
      "url": "https://t.me/FastStockNews/129679"
     },
     {
@@ -103,7 +103,7 @@
      "preview": "네이버 뉴스 | LS일렉트릭, 美 반도체 변압기 특허 확보…AIDC 직류 시장 공략 | LS일렉트릭이 차세대 전력기기 원천 기술을 앞세워 북미 시장 공략에 나선다. LS일렉트릭은 미국 특허청(USPTO)으로부터 반도체 변압기(SST) 핵심 기술 특허를 획득했다고 18일 밝혔다. 이에 따라 미국 내 SS",
      "forwarded_from": "",
      "document": "",
-     "views": "11.8K",
+     "views": "11.9K",
      "url": "https://t.me/FastStockNews/129678"
     },
     {
@@ -113,7 +113,7 @@
      "preview": "디지털데일리 | AI가 위협 탐지해 대응까지…이글루코퍼레이션, '자율형 SOC' 시제품 개발 | [사진=이글루코퍼레이션][디지털데일리 김보민기자] 이글루코퍼레이션이 자율형 보안운영센터(SOC)를 구현하기 위한 에이전틱 인공지능(Agentic AI) 플랫폼 시제품을 완성했다....",
      "forwarded_from": "",
      "document": "",
-     "views": "8.13K",
+     "views": "8.19K",
      "url": "https://t.me/FastStockNews/129677"
     },
     {
@@ -123,7 +123,7 @@
      "preview": "네이버 뉴스 | HD현대중공업, 페루서 잠수함 2척 공동건조…2조원 추산 | 해외 잠수함 시장 첫 진출…내년 착수 목표 잠수함 사업 협력 연장 합의서 정기선 \"잠수함·상선 등으로 협력 확대…양국 조선산업 동반 성장\" HD현대중공업이 처음으로 해외 잠수함 시장에 진출한다. HD현대중공업은 페루",
      "forwarded_from": "",
      "document": "",
-     "views": "8.33K",
+     "views": "8.36K",
      "url": "https://t.me/FastStockNews/129676"
     },
     {
@@ -133,7 +133,7 @@
      "preview": "스마트비즈 | 한미 정상회담 앞둔 이재명·트럼프···골프 회동 성사될까 - 스마트비즈 | | 스마트비즈 = 기하늘 기자 | 이재명 대통령과 도널드 트럼프 미국 대통령이 미국 플로리다주 마러라고 리조트에서 열리는 한미 정상회담을 계기로 골프 회동에 나설",
      "forwarded_from": "",
      "document": "",
-     "views": "8.77K",
+     "views": "8.83K",
      "url": "https://t.me/FastStockNews/129675"
     },
     {
@@ -143,7 +143,7 @@
      "preview": "네이버 뉴스 | [특징주] ‘AI 플랫폼’ 기업 다비오, 코스닥 입성 첫날 60% 급등 | 다비오가 코스닥 입성 첫날인 18일 60% 급등하고 있다. 이날 오전 9시 13분 기준 다비오는 코스닥 시장에서 공모가(1만원) 대비 6040원(60.4%) 오른 1만6040원에 거래되고 있다. 다비오는 다출처 데이",
      "forwarded_from": "",
      "document": "",
-     "views": "8.73K",
+     "views": "8.76K",
      "url": "https://t.me/FastStockNews/129674"
     },
     {
@@ -153,7 +153,7 @@
      "preview": "이데일리 | MSD·모더나 암백신 병용 임상 진전…알테오젠 ‘키트루다SC’ 수혜 기대 | 알테오젠(196170)의 파트너사인 미국 머크(MSD)가 모더나와 공동 개발 중인 개인맞춤형 암백신과 면역항암제 ‘키트루다’(Keytruda)의 병용요법이 흑색종에 이어 요로상피암에서도 개발 가능성을 보였다. MSD가 암백신 병용 임상에 알테오젠의 기술이 적용된 키트...",
      "forwarded_from": "",
      "document": "",
-     "views": "8.83K",
+     "views": "8.86K",
      "url": "https://t.me/FastStockNews/129673"
     },
     {
@@ -163,7 +163,7 @@
      "preview": "Daum | 한스경제 | 빅웨이브로보틱스, 한·독·체코 국제 R&D 2건 선정 | | 서울=한스경제 김종효 기자 | 산업용 Physical AI 전문기업 빅웨이브로보틱스(대표 김민교)가 산업통상자원부 산업기술국제협력사업의 한·독 및 한·체코 공동 연구개발 과제에 동시 선정됐다고 18일 밝혔다. 두 과제의 총 사업비는 41억원 규모로, 회사는 향후 3년간 국내외 연구기관·글로벌 기업과 Physical AI 기술을 해외 제조 현장에 적용하는",
      "forwarded_from": "",
      "document": "",
-     "views": "8.95K",
+     "views": "9.01K",
      "url": "https://t.me/FastStockNews/129672"
     },
     {
@@ -173,7 +173,7 @@
      "preview": "프라임경제 | 액스비스, '휴머노이드 로봇 공정 핵심' 레이저 장비 본격 적용 '주목'…\"실적 성장 돌입\" | \"게임체인저가 될 레이저…반도체 기판 드릴링 장비 시장에 본격 진입도 긍정적\"",
      "forwarded_from": "",
      "document": "",
-     "views": "7.93K",
+     "views": "7.97K",
      "url": "https://t.me/FastStockNews/129671"
     },
     {
@@ -183,7 +183,7 @@
      "preview": "더바이오 | HLB 자회사 엘레바테라퓨틱스, 담관암 신약 ‘리픽투’ 미국 공식 출시 | [더바이오 강인효 기자] HLB(에이치엘비)는 미국 자회사인 엘레바테라퓨틱스(Elevar Therapeutics, 이하 엘레바)가 16일(현지시간) 담관암 치료제 ‘리픽투(LYRFIGTU, 성분 리라푸그라티닙)’를 미국에서 공식 출시했다고 밝혔다.지난 9월 미국 식품의약국(FDA)의",
      "forwarded_from": "",
      "document": "",
-     "views": "7.92K",
+     "views": "7.95K",
      "url": "https://t.me/FastStockNews/129670"
     },
     {
@@ -193,7 +193,7 @@
      "preview": "연합뉴스 | 하나증권 \"양자암호통신 보안 주류될 것…통신장비주 주목\" | 연합뉴스 | (서울=연합뉴스) 조현영 기자 = 하나증권은 18일 양자암호통신이 향후 보안 분야에서 주류를 이룰 것이라며 통신장비주에 주목할 필요성이 있다고 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "7.97K",
+     "views": "8K",
      "url": "https://t.me/FastStockNews/129669"
     },
     {
@@ -203,7 +203,7 @@
      "preview": "네이버 뉴스 | 한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지 | 코스닥 상장사 한국첨단소재가 양자컴퓨터 공격에 대비한 블록체인 보안 사업을 가상자산 지갑의 권한 관리 영역까지 확대한다. 한국첨단소재는 블록체인 보안 서비스 '퀀텀세이프(QuantumSafe)'에 이더리움 계정 권한",
      "forwarded_from": "",
      "document": "",
-     "views": "8.4K",
+     "views": "8.43K",
      "url": "https://t.me/FastStockNews/129668"
     },
     {
@@ -213,7 +213,7 @@
      "preview": "서울신문 | 페루와 잠수함서 상선까지 공동 생산…李대통령 “페루는 K방산의 남미 최대 파트너” | 한국과 페루가 리마에서 첫 정상회담을 열고 방산·조선, 인프라, 핵심광물, 에너지, AI·디지털 등 여러 분야 협력을 강화하기로 했다. 양국은 잠수함 공동생산과 상선 건조 협력, 아연정광 공급계약 갱신 등 15건의 MOU와 계약도 체결했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "9.06K",
+     "views": "9.12K",
      "url": "https://t.me/FastStockNews/129667"
     },
     {
@@ -223,7 +223,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "10.3K",
+     "views": "10.4K",
      "url": "https://t.me/FastStockNews/129666"
     },
     {
@@ -283,7 +283,7 @@
      "preview": "미디어펜 | [美증시 특징주] 로빈후드 12% 폭등…가상자산 수탁은행 설립 신청+비트코인 급등 | [미디어펜=김종현 기자] 주식 및 가상자산 거래소인 로빈후드가 가상자산 수탁은행 인가 신청서를 제출했다는 소식에 주가가 급등했다.17일(현지시간) 나스닥시장에서 로빈후드는 12.1",
      "forwarded_from": "",
      "document": "",
-     "views": "10.4K",
+     "views": "10.5K",
      "url": "https://t.me/FastStockNews/129660"
     },
     {
@@ -303,7 +303,7 @@
      "preview": "미디어펜 | [美증시 특징주] 마이크론 '어닝서프'에도 시간외 급락…실적 피크아웃 경계감 | [미디어펜=김종현 기자] 미국의 메모리반도체 업체인 마이크론 테크놀로지가 시장예상을 뛰어넘은 실적을 내놓았지만 시간외거래에서 주가는 오히려 하락했다.마이크론 테크놀로지는 17일(현",
      "forwarded_from": "",
      "document": "",
-     "views": "10.2K",
+     "views": "10.3K",
      "url": "https://t.me/FastStockNews/129658"
     },
     {
@@ -313,7 +313,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "10.3K",
+     "views": "10.4K",
      "url": "https://t.me/FastStockNews/129657"
     },
     {
@@ -323,7 +323,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11.7K",
+     "views": "11.8K",
      "url": "https://t.me/FastStockNews/129656"
     },
     {
@@ -575,16 +575,6 @@
      "document": "",
      "views": "12.3K",
      "url": "https://t.me/FastStockNews/129631"
-    },
-    {
-     "id": 129630,
-     "kst": "2026-12-17 13:40",
-     "text": "속보:\n🇳🇿\n뉴질랜드, 대규모 사이버 공격에 대비해 주민들에게 현금, 식수, 필수품 비축 권고\n국가재난관리청(NEMA)은 가정에서 최소 3일분의 필수품을 확보하고, 보조 배터리를 항상 충전해 두며, 디지털 서비스 중단에 대비해 예비 은행 계좌를 개설할 것을 권고하는 지침을 발표했습니다.\n이 지침은 예방 차원이며, 임박한 사이버 공격을 의미하는 것은 아닙니다.\n...",
-     "preview": "X (formerly Twitter) | Watcher Guru (@WatcherGuru) on X | JUST IN: 🇳🇿 New Zealand urges residents to stockpile cash, drinking water and essential supplies in case of a major cyberattack. The country's National Emergency Management Agency published gui…",
-     "forwarded_from": "급등일보 미국주식 🇺🇸 속보·매크로·리서치",
-     "document": "",
-     "views": "12.3K",
-     "url": "https://t.me/FastStockNews/129630"
     }
    ]
   },
@@ -602,7 +592,7 @@
      "preview": "데이터투자뉴스 | 정부,모두의 AI에  ‘피클’ 연동 검토…솔트룩스, KT ‘모두의 AI’ 공공 에이전트 개발·운영사 수혜 | 배경훈 부총리, ‘모두의 AI’에 피클 연동 검토…피클 측에 면담 요청솔트룩스, ‘MCP 팩토리’ 적용으로 공공서비스 연계 기반 마련국민비서 ‘구삐’ 구축 경험 바탕…내년 전자증명서 발급·국민비서 알림 지원 검토솔트룩스(304100)가 정부의 대국민 인공지능(AI) 사업 ‘모두의 AI’",
      "forwarded_from": "",
      "document": "",
-     "views": "516",
+     "views": "667",
      "url": "https://t.me/YeouidoStory2/121331"
     },
     {
@@ -612,7 +602,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "516",
+     "views": "667",
      "url": "https://t.me/YeouidoStory2/121330"
     },
     {
@@ -622,7 +612,7 @@
      "preview": "프라임경제 | 정부, AI 공격 AI로 대응…해킹범죄 법정형 2배 높여 | [프라임경제] 인공지능(AI)을 악용한 사이버 공격을 AI로 대응한다. 정기점검과 사후제재 중심에서 상시 예방 중심 보호 체계로 전환하고, 해킹 범죄의 법정형도 2배로 높인다.",
      "forwarded_from": "",
      "document": "",
-     "views": "486",
+     "views": "637",
      "url": "https://t.me/YeouidoStory2/121329"
     },
     {
@@ -632,7 +622,7 @@
      "preview": "www.straightnews.co.kr | AI 해킹에 AI로 맞선다…정부, 사이버보안 체계 전면 개편 - 스트레이트뉴스 | 정부가 인공지능(AI)을 활용한 사이버 공격에 대응해 보안체계를 정기점검과 사후제재 중심에서 상시 예방과 능동 방어 중심으로 전환한다. 해킹 범죄의 징역형 상한을 두 배로 높이고 기업 경영진의 보안 관리 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.69K",
+     "views": "1.75K",
      "url": "https://t.me/YeouidoStory2/121328"
     },
     {
@@ -642,7 +632,7 @@
      "preview": "파이낸셜포스트 | 페스카로, 글로벌 IT기업 손잡고 車 사이버보안 공급망 확대…국내외 완성차 신규 프로젝트 논의 - 파이낸셜포스트 | 글로벌 완성차 기업들의 소프트웨어 중심 자동차(SDV) 전환과 자율주행 기술 고도화로 사이버보안 수요가 확대되는 가운데 페스카로가 국내외 완성차 및 모빌리티 기업",
      "forwarded_from": "",
      "document": "",
-     "views": "1.9K",
+     "views": "1.96K",
      "url": "https://t.me/YeouidoStory2/121327"
     },
     {
@@ -652,7 +642,7 @@
      "preview": "매일경제 | “투자 규모 5.8조→10조”…현대차그룹, 새만금 AI 데이터센터 투자 확대 - 매일경제 | 현대자동차그룹이 글로벌 투자 유치를 통해 새만금 인공지능(AI) 데이터센터 사업비를 당초 계획보다 4조2000억원 늘린 10조원으로 확대한다고 18일 밝혔다. 그룹은 내년 3월 AI 데이터센터를 착공하고 2029년에 정식 서비스를 시작할 계획이다. 현대차그룹은 이날 정부세종청사에서 새만금개발청, 전북특별자치도, 군산시, 한국농어촌공사 등 관계 기관과 새만금",
      "forwarded_from": "",
      "document": "",
-     "views": "1.96K",
+     "views": "1.99K",
      "url": "https://t.me/YeouidoStory2/121326"
     },
     {
@@ -662,7 +652,7 @@
      "preview": "Daum | 더구루 | 오라클·오픈AI 데이터센터 가스관 건설, 美 연방정부 승인 받아 | [더구루= 김수현 기자] 미국 연방 에너지 당국이 오라클·오픈AI 데이터센터에 연결할 가스관 건설을 승인했다. 규제 장벽이 상당 부분 해소되면서 5000억달러(약 670조원) 규모의 AI 인프라 사업 ‘스타게이트’ 추진에 탄력이 붙었다. 블룸버그통신은 18일 \"미 연방에너지규제위원회(FERC)가 지난 17일(현지시간) 뉴멕시코주 내 28.7㎞ 길이의",
      "forwarded_from": "",
      "document": "",
-     "views": "1.94K",
+     "views": "1.97K",
      "url": "https://t.me/YeouidoStory2/121325"
     },
     {
@@ -702,7 +692,7 @@
      "preview": "이데일리 | 배경훈 \"'모두의 AI' 생태계 안정화 전까지 정부 재정 지원\" | 배경훈 부총리 겸 과학기술정보통신부 장관이 지난 14일 서울 광진구 파이팩토리에서 열린 '모두의 AI 출시 행사'에 참석해 비전발표를 하고 있다. (사진=방인권 기자) 배경훈 부총리 겸 과학기술정보통신부 장관이 대국민 인공지능(AI) 서비스 ‘모두의 AI’와 관련해 국...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.88K",
+     "views": "1.91K",
      "url": "https://t.me/YeouidoStory2/121321"
     },
     {
@@ -732,7 +722,7 @@
      "preview": "m.thebell.co.kr | 삼성전자, 온양 후공정 라인 로봇 추가 투입…자동화 실증 | 삼성전자가 충남 아산 온양캠퍼스의 반도체 후공정 생산라인에 로봇을 추가 투입했다. 설비 간 트레이 이송과 장비 투입·회수 등 물류 작업을 자동화하기 위한 실증 차원이다. 로봇 도입에 맞춰 기존 생산라인의 작업 환경도 정비하고 있다.  최근 디바이스솔루션(DS)부문에 로",
      "forwarded_from": "",
      "document": "",
-     "views": "2.04K",
+     "views": "2.07K",
      "url": "https://t.me/YeouidoStory2/121318"
     },
     {
@@ -792,7 +782,7 @@
      "preview": "네이버 뉴스 | 마이크론, 2028년까지 공급 부족 전망…HBM 내년 완판(종합) | 1분기 매출 366% 증가…매출총이익률 87% 뉴욕에 패키징 공장 신설…호실적에도 시간외 5~6%↓ 미국 최대 메모리 반도체 업체 마이크론이 17일(현지시간) 인공지능(AI) 데이터센터용 메모리 수요 급증에 힘입어",
      "forwarded_from": "",
      "document": "",
-     "views": "1.95K",
+     "views": "1.98K",
      "url": "https://t.me/YeouidoStory2/121312"
     },
     {
@@ -802,7 +792,7 @@
      "preview": "머니투데이 | AI 데이터센터 폭증에 'K변압기' 3년 뒤 수요까지 대비 - 머니투데이 | 인공지능(AI) 데이터센터 확산으로 전력 수요가 급증하면서 국내 전력기기 업계가 생산능력 확대에 속도를 내고 있다. 북미를 중심으로 변압기 공급 부족과 납기 지연이 이어지는 가운데 늘어나는 수요에 대응하기 위해 생산시설을 선제적으로 확충하는 모습이다.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.8K",
+     "views": "1.83K",
      "url": "https://t.me/YeouidoStory2/121311"
     },
     {
@@ -892,7 +882,7 @@
      "preview": "프라임경제 | 코리아써키트, 북미 고객사향 소캠2 양산 '본격화'…\"모듈 PCB 공급자 우위 시장 수혜\" | \"패키지기판 FC-CSP·FC-BOC 성장 가속에 FC-BGA 판가 인상까지 긍정적\"",
      "forwarded_from": "",
      "document": "",
-     "views": "1.7K",
+     "views": "1.73K",
      "url": "https://t.me/YeouidoStory2/121302"
     },
     {
@@ -942,7 +932,7 @@
      "preview": "www.pinpointnews.co.kr | 블룸에너지 10% 급등…AI 데이터센터가 바꾼 미국 전력시장 - 핀포인트뉴스 | 미국 증시에서 전력·중전기 장비 관련 종목들이 강세를 보이고 있다.인공지능(AI) 데이터센터 확산으로 전력 수요가 급증하면서 발전 설비와 전력 공급 기술을 보유한 기업에 매수세가 유입된 것으로 풀이된다. ...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.75K",
+     "views": "1.78K",
      "url": "https://t.me/YeouidoStory2/121297"
     },
     {
@@ -1012,7 +1002,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.45K",
+     "views": "2.48K",
      "url": "https://t.me/YeouidoStory2/121290"
     },
     {
@@ -1022,7 +1012,7 @@
      "preview": "미디어펜 | [美증시 특징주] 로빈후드 12% 폭등…가상자산 수탁은행 설립 신청+비트코인 급등 | [미디어펜=김종현 기자] 주식 및 가상자산 거래소인 로빈후드가 가상자산 수탁은행 인가 신청서를 제출했다는 소식에 주가가 급등했다.17일(현지시간) 나스닥시장에서 로빈후드는 12.1",
      "forwarded_from": "",
      "document": "",
-     "views": "2.51K",
+     "views": "2.54K",
      "url": "https://t.me/YeouidoStory2/121289"
     },
     {
@@ -1032,7 +1022,7 @@
      "preview": "국민일보 | [속보] 엔비디아 11.7% 급등⋯ 뉴욕증시 일제히 상승 마감",
      "forwarded_from": "",
      "document": "",
-     "views": "2.86K",
+     "views": "2.89K",
      "url": "https://t.me/YeouidoStory2/121288"
     },
     {
@@ -1042,7 +1032,7 @@
      "preview": "여의도뉴스서비스 | [오전 브리핑] 12월 18일(금) 07:30 | ■ 핵심 요약 (AI) · 뉴욕증시는 AI 반도체주 급등에 이틀째 랠리를 이어갔고, 나스닥은 4.1% 상승 마감했다. · 유럽중앙은행은 기준금리를 0.25%p 인상해 예금금리를 연 2.75%로 올렸고, 영국은 기준금리를 연 4.0%로 동결했다.   ■ 미국 증시 (54…",
      "forwarded_from": "",
      "document": "",
-     "views": "2.97K",
+     "views": "3K",
      "url": "https://t.me/YeouidoStory2/121287"
     },
     {
@@ -1221,7 +1211,7 @@
      "preview": "네이버 뉴스 | “삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑ | 하나증권은 18일 삼성E&A에 대해 삼성전자의 반도체 공장 증설에 따른 수주 확대 가능성을 반영해 목표주가를 기존 7만3000원에서 8만1000원으로 올렸다. 투자의견은 ‘매수’를 유지했다. 하나증권은 삼성E",
      "forwarded_from": "",
      "document": "",
-     "views": "742",
+     "views": "754",
      "url": "https://t.me/davidstocknew/54996"
     },
     {
@@ -1231,7 +1221,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "835",
+     "views": "845",
      "url": "https://t.me/davidstocknew/54995"
     },
     {
@@ -1241,7 +1231,7 @@
      "preview": "네이버 뉴스 | 현대차증권, 코리아써키트 목표가↓…\"업황 대비 성장 완만\" | 현대차증권은 18일 코리아써키트에 대해 \"원재료 조달 및 설비 리드타임(주문부터 납품까지 걸리는 시간)이 길어지며 업황 대비 (성장) 기울기가 다소 완만한 상황\"이라며 목표주가를 기존 15만원에서 11만원으로 하향",
      "forwarded_from": "",
      "document": "",
-     "views": "903",
+     "views": "913",
      "url": "https://t.me/davidstocknew/54994"
     },
     {
@@ -1251,7 +1241,7 @@
      "preview": "허프포스트코리아 | 삼성SDI 말레이시아에 4조8천억 원대 증설 제안 : 기존 2공장 투자계획의 3배 육박 | 삼성SDI가 말레이시아에 4조8천억 원대 규모의 생산시설 증설사업을 제안했다고 현지 주정부가 밝혔다. 삼성SDI가 2022년 발표한 말레이시아 배터리 제2공장 투자계획의 3배에 육박하는 규모다. 최주선 삼성SDI 대표이사 사장이 인공지능(AI) 데이터센터용 배터리 등으",
      "forwarded_from": "",
      "document": "",
-     "views": "911",
+     "views": "918",
      "url": "https://t.me/davidstocknew/54993"
     },
     {
@@ -1261,7 +1251,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.76K",
+     "views": "1.77K",
      "url": "https://t.me/davidstocknew/54992"
     },
     {
@@ -1271,7 +1261,7 @@
      "preview": "이데일리 | 코스피 반등 이어지나…1400억달러 주식 매수 수요 주목 | 연말 글로벌 연기금과 펀드의 리밸런싱에 따른 주식 매수 수요가 1400억달러에 달할 것으로 전망된다. 외국인의 10거래일 연속 순매도에도 반등에 나선 국내 증시가 연말 글로벌 자금 유입을 계기로 상승세를 이어갈 수 있을지 주목된다.  17일 서울시 중구 하나은행 본점...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.84K",
+     "views": "1.85K",
      "url": "https://t.me/davidstocknew/54991"
     },
     {
@@ -1281,7 +1271,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "943",
+     "views": "949",
      "url": "https://t.me/davidstocknew/54990"
     },
     {
@@ -1291,7 +1281,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "911",
+     "views": "916",
      "url": "https://t.me/davidstocknew/54989"
     },
     {
@@ -1301,7 +1291,7 @@
      "preview": "Telegram | 하나증권 통신 김홍식 | 통신 관련 소식 및 리포트",
      "forwarded_from": "",
      "document": "",
-     "views": "881",
+     "views": "886",
      "url": "https://t.me/davidstocknew/54988"
     },
     {
@@ -1311,7 +1301,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "751",
+     "views": "756",
      "url": "https://t.me/davidstocknew/54987"
     },
     {
@@ -1321,7 +1311,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "761",
+     "views": "766",
      "url": "https://t.me/davidstocknew/54986"
     },
     {
@@ -1331,7 +1321,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "714",
+     "views": "719",
      "url": "https://t.me/davidstocknew/54984"
     },
     {
@@ -1341,7 +1331,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "858",
+     "views": "863",
      "url": "https://t.me/davidstocknew/54983"
     },
     {
@@ -1351,7 +1341,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "938",
+     "views": "944",
      "url": "https://t.me/davidstocknew/54982"
     },
     {
@@ -1429,9 +1419,9 @@
      "kst": "2026-12-17 16:14",
      "text": "[썸\n❤️\n리포트] 코미코 | 글로벌 반도체 공장 증설 수혜, 미코세라믹스 생산능력 확대와 투자비 부담이 관건\n➡️\nhttps://naver.me/I5wGMpzJ\n#코미코\n🔗\n큐리어스IR 텔레그램 링크:\nhttps://t.me/curiousir",
      "preview": "Naver | 코미코 | 글로벌 반도체 공장 증설 수혜, 미코세라믹스 생산능력 확대와 투자비 부담이 관건 | *해당 종합보고서는 11월 발간된 리포트들을 기준으로 작성되었습니다. • IBK투자증권: 22,000원, 매수 의견 신규 제시 • 유안타증권: 23,000원, 매수 의견으로 커버리지 재개 • 2개 증권사 목표주가 평균 22,500원, 11월 23일 종가 16,670원",
-     "forwarded_from": "",
+     "forwarded_from": "큐리어스IR",
      "document": "",
-     "views": "1.07K",
+     "views": "1.08K",
      "url": "https://t.me/davidstocknew/54974"
     },
     {
@@ -1441,18 +1431,28 @@
      "preview": "YouTube | 자사주 매입 방패가 사라진 첫 날, 기관이 받아냈으나 시장은 전강후약 #셰르파K의마감시황 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.32K",
+     "views": "1.33K",
      "url": "https://t.me/davidstocknew/54973"
     }
    ]
   },
   "newszzang": {
    "name": "세모뉴",
-   "count": 5,
+   "count": 6,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-16 09:49",
-   "latest_kst": "2026-12-18 09:32",
+   "oldest_seen_kst": "2026-12-16 09:51",
+   "latest_kst": "2026-12-18 11:40",
    "posts": [
+    {
+     "id": 37988,
+     "kst": "2026-12-18 11:40",
+     "text": "https://daily.hankooki.com/news/articleView.html?idxno=1436897",
+     "preview": "Hankooki | 1500억弗 조선 협력 약속한 韓…李, 美 군함 수주길 넓힐까 - 데일리한국 | [데일리한국 박준영 기자] 이재명 대통령이 도널드 트럼프 미국 대통령과의 네 번째 정상회담에서 1500억달러 규모의 한미 조선 협력을 구체화하는 데 나선다. 미국이 한국 조선업계의 투자와 기술력을 필요로 하...",
+     "forwarded_from": "",
+     "document": "",
+     "views": "214",
+     "url": "https://t.me/newszzang/37988"
+    },
     {
      "id": 37987,
      "kst": "2026-12-18 09:32",
@@ -1460,7 +1460,7 @@
      "preview": "네이버 뉴스 | HD현대중공업, 페루서 잠수함 2척 공동건조…2조원 추산 | 해외 잠수함 시장 첫 진출…내년 착수 목표 잠수함 사업 협력 연장 합의서 정기선 \"잠수함·상선 등으로 협력 확대…양국 조선산업 동반 성장\" HD현대중공업이 처음으로 해외 잠수함 시장에 진출한다. HD현대중공업은 페루",
      "forwarded_from": "",
      "document": "",
-     "views": "888",
+     "views": "924",
      "url": "https://t.me/newszzang/37987"
     },
     {
@@ -1470,7 +1470,7 @@
      "preview": "www.safetimes.co.kr | 4대 시중은행 해킹에 금융위 5대 지주 소집 - 세이프타임즈 | 금융위원회가 4대 시중은행에서 모두 해킹 피해가 발생하자 5대 금융지주와 은행을 소집해 보안 대책을 점검한다.18일 금융권에 따르면 금융위는 오는 22일 정부서울청사에서 KB·신한·하나·우리·NH농협금융과...",
      "forwarded_from": "",
      "document": "",
-     "views": "967",
+     "views": "991",
      "url": "https://t.me/newszzang/37986"
     },
     {
@@ -1480,7 +1480,7 @@
      "preview": "DataNet | 북한, 2026년 디지털자산 80억 달러 탈취…역대 최대 규모 경신 | [데이터넷] 북한 연계 해커들이 올해 약 80억 달러 규모의 디지털자산을 탈취한 것으로 추정됐다. 역대 최대 규모로, 전 세계 디지털자산 서비스 해킹 피해액의 8",
      "forwarded_from": "",
      "document": "",
-     "views": "986",
+     "views": "1.01K",
      "url": "https://t.me/newszzang/37985"
     },
     {
@@ -1519,7 +1519,7 @@
      "preview": "X (formerly Twitter) | 루팡 (@DrNHJ) on X | a16z 2027년 빅 아이디어 종합 (Part 1·2) a16z가 발표한 2027년 기술 트렌드 전망 2026년이 AI가 디지털 지식노동의 생산성을 혁신한 해였다면, 2027년은 AI가 물리적 세계와 실물경제 전반으로 확장되는 해가 될 전망. $ANT, $NVDA, $META, $AVGO, $TSLA, $AMZN, $GOOGL, $PLTR,…",
      "forwarded_from": "",
      "document": "",
-     "views": "236",
+     "views": "245",
      "url": "https://t.me/triple_stock/17816"
     },
     {
@@ -1539,7 +1539,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.12K",
+     "views": "1.13K",
      "url": "https://t.me/triple_stock/17814"
     },
     {
@@ -1618,7 +1618,7 @@
      "preview": "아시아투데이 | 아틀라스가 바꾸는 현대모비스…車 부품에서 로봇 핵심으로 | 현대모비스가 자동차 부품 중심의 사업구조에서 로보틱스를 아우르는 미래 핵심 부품 기업으로 체질 전환을 본격화하고 있다. 그룹의 휴머노이드 로봇 사업을 담당하는 보스턴다이내믹스(BD)에 액추에이터를 공급하는 데 이어 핸드그리퍼와 퍼셉션 모듈 등으로 사업 영역을 넓히면서..",
      "forwarded_from": "",
      "document": "",
-     "views": "1.15K",
+     "views": "1.16K",
      "url": "https://t.me/jeilstock/47816"
     },
     {
@@ -1628,7 +1628,7 @@
      "preview": "네이버 뉴스 | 현대모비스, 램프사업 예정대로 분할…주주환원 확대 | 예상보다 많은 매수청구에도 분할 추진 현대모비스는 18일 임시이사회를 열고 램프 사업 부문 물적분할을 예정대로 추진하기로 했다고 공시했다. 주식매수청구권 행사 규모가 분할 철회 여부를 결정할 수 있는 기준액의 약 7",
      "forwarded_from": "",
      "document": "",
-     "views": "1.68K",
+     "views": "1.7K",
      "url": "https://t.me/jeilstock/47815"
     },
     {
@@ -1638,7 +1638,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.12K",
+     "views": "1.13K",
      "url": "https://t.me/jeilstock/47814"
     },
     {
@@ -1678,7 +1678,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.52K",
+     "views": "1.53K",
      "url": "https://t.me/jeilstock/47810"
     },
     {
@@ -1706,7 +1706,7 @@
      "kst": "2026-12-18 07:41",
      "text": "📰\nAI 비관론 걷히나…나스닥 4%·반도체 이틀새 15%↑[월스트리트in]\n이데일리 · 06:56\nhttps://n.news.naver.com/mnews/article/018/0006427363",
      "preview": "네이버 뉴스 | AI 비관론 걷히나…나스닥 4%·반도체 이틀새 15%↑[월스트리트in] | 뉴욕증시가 기술주를 앞세워 이틀째 크게 올랐다. 인공지능(AI) 거품 우려와 금리 인상 공포에 짓눌렸던 반도체주에 매수세가 몰리며 나스닥지수가 4% 넘게 뛰었다. 다만 장 마감 직후 나온 마이크론의 실적 전망이 기대",
-     "forwarded_from": "",
+     "forwarded_from": "24H 실시간 주식 뉴스 stock news",
      "document": "",
      "views": "1.46K",
      "url": "https://t.me/jeilstock/47807"
@@ -1716,7 +1716,7 @@
      "kst": "2026-12-17 17:07",
      "text": "[12.17] 증시 마감시황 및 오늘의 특징주\nhttps://hibulls.com/?p=91025\nhttps://naver.me/FYrZHcfH",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "하이불스(Hi,Bulls) #1",
      "document": "",
      "views": "2K",
      "url": "https://t.me/jeilstock/47806"
@@ -1726,9 +1726,9 @@
      "kst": "2026-12-17 14:51",
      "text": "▣ 현대모비스 램프 사업부 매각 주식매수청구권 관련 코멘트\n- 언론 보도(\nhttps://vo.la/UQ3VmUf\n)에 따르면 주식매수청구액 1.6조원에 달한다고 보도\n- 당초 회사가 분할을 철회할 수 있는 최대 청구액은 2,300억원이 상한이지만 의무는 아니며 1.6조원에 달해도 이를 수용할 수 있음\n- 이사회 결정에 따라 찬반이 갈릴 예정. 금액까지 포함된 상세한 기사까지 나올 정도면 이사회는 이미 완료했거나 조만간 개최될 예정\n- 1.6조원에도 이사회가 분할을 찬성한다면\n시가총액 약 4.6%에 해당되는 자기주식이 발생. 자기주식은 결국 소각으로 이어질 전망(의도치 않았지만 주주환원은 강화).\n- 또한 단기\n수급도 긍정적\n. 현대모비스 주식매수청구권을 신청했고 주식이 없는 펀드들은 다시 현대모비스를 일정 부분 재매입을 검토할 것으로 판단. 이럴 경우 현대모비스 수급에 긍정적",
      "preview": "데일리안 | [단독] 현대모비스 램프 매각에 1조6000억 매수청구…철회 기준 7배 | 현대모비스의 국내 램프사업 물적분할에 따른 주식매수청구액이 약 1조6000억원에 달하는 것으로 파악됐다. 현대모비스가 당초 설정한 분할 철회 검토 기준인 2300억원의 약 7배로, 램프사업 전체 거래 규모인 6000억원보다도 1조원 많다. 예정대로 사업 재편을 추진할 경우 현대모비스가 감내해야 할 현금 부담이 크게 늘어나는 셈이다.17일 데일리안 취재를 종",
-     "forwarded_from": "",
+     "forwarded_from": "[한투증권 🚘 자동차 / 김창호 & 전유나]",
      "document": "",
-     "views": "2.21K",
+     "views": "2.22K",
      "url": "https://t.me/jeilstock/47805"
     },
     {
@@ -1736,7 +1736,7 @@
      "kst": "2026-12-17 13:43",
      "text": "📰\nAI에 뚫린 '2차 인증' 방패…우리·SC제일은행도 정보 유출(종합)\n뉴스1 · 13:40\nhttps://n.news.naver.com/mnews/article/421/0009350853",
      "preview": "네이버 뉴스 | AI에 뚫린 '2차 인증' 방패…우리·SC제일은행도 정보 유출(종합) | 한병찬 김도엽 기자 = 우리은행과 SC제일은행에서 개인정보 유출 사고가 잇따라 발생했다. 해킹으로 정보가 유출된 은행은 총 8곳으로 늘었다. 특히 지난 10월 해킹 공격 당시 2차 인증 등을 통해 정보 유출을 막았던",
-     "forwarded_from": "",
+     "forwarded_from": "24H 실시간 주식 뉴스 stock news",
      "document": "",
      "views": "2.37K",
      "url": "https://t.me/jeilstock/47804"
@@ -1757,7 +1757,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.63K",
+     "views": "1.71K",
      "url": "https://t.me/pharmbiohana/12351"
     },
     {
@@ -1767,7 +1767,7 @@
      "preview": "뉴시스 | 13조 던진 외국인, 반도체 팔고 2차전지·바이오·손보주 담았다 | [서울=뉴시스] 강수윤 기자 = 외국인 투자자들이 코스피에서 10거래일 연속 약 13조 원어치를 쏟아낸 가운데 반도체 대형주는 팔고 2차전지·바이오·보험주는 장바구니에 집중적으로 사들인 것으로 나타났다.18일 한국거래소에 따르면 외국인은 지난 4일부터 17일까지 10거래일 연속 코스피 시장에서 순매도세를 기록하며 총 12조9264억 원어치를 팔아치웠다. 특..",
      "forwarded_from": "",
      "document": "",
-     "views": "2.77K",
+     "views": "2.84K",
      "url": "https://t.me/pharmbiohana/12350"
     },
     {
@@ -1777,7 +1777,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.33K",
+     "views": "2.36K",
      "url": "https://t.me/pharmbiohana/12349"
     },
     {
@@ -1787,7 +1787,7 @@
      "preview": "X (formerly Twitter) | 루팡 (@DrNHJ) on X | a16z 2027년 빅 아이디어 종합 (Part 1·2) a16z가 발표한 2027년 기술 트렌드 전망 2026년이 AI가 디지털 지식노동의 생산성을 혁신한 해였다면, 2027년은 AI가 물리적 세계와 실물경제 전반으로 확장되는 해가 될 전망. $ANT, $NVDA, $META, $AVGO, $TSLA, $AMZN, $GOOGL, $PLTR,…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.78K",
+     "views": "1.8K",
      "url": "https://t.me/pharmbiohana/12348"
     },
     {
@@ -1797,7 +1797,7 @@
      "preview": "의학신문 | 메타비아, ‘MASH-TAG 2027’서 DA-1726 구두 발표 | [의학신문·일간보사=김정일 기자] 동아에스티(대표이사 정재훈)는 관계사 메타비아가 비만 및 간 관련 대사질환 치료제 후보물질 DA-1726의 임상 1상 Part",
      "forwarded_from": "",
      "document": "",
-     "views": "1.65K",
+     "views": "1.68K",
      "url": "https://t.me/pharmbiohana/12347"
     },
     {
@@ -1807,7 +1807,7 @@
      "preview": "헬스조선 | 지니너스, AI 플랫폼으로 유방암 신약 타깃 5종 발굴 | 지니너스가 인공지능(AI) 기반 신약 타깃 발굴 플랫폼을 활용해 유방암 신규 항암 치료 타깃 후보 5종을 발굴했다. 엔허투 치료를 받은 진행성 유방암 환자 138명의 데이터를 분석해 플랫폼의 임상적 활용 가능성도 확인했다. 지니너스는 자체 개발한 AI 신약 타깃 발굴 …",
      "forwarded_from": "",
      "document": "",
-     "views": "1.47K",
+     "views": "1.49K",
      "url": "https://t.me/pharmbiohana/12346"
     },
     {
@@ -1817,7 +1817,7 @@
      "preview": "더벨 | 'RNA 치료제 개발' 알지노믹스, 500억 CB 발행 추진 | 리보핵산(RNA) 편집 기반 유전자치료제 개발사인 코스닥 상장사 알지노믹스가 대규모 자금 조달에 나선다. 지난해 12월 상장 이후 첫 외부 조달이다. 임상 확대와 미국 거점 구축으로 늘어날 지출에 대비해 재원을 선제적으로 확보하려는 행보로 풀이된다. 18일 투자은...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.36K",
+     "views": "3.38K",
      "url": "https://t.me/pharmbiohana/12345"
     },
     {
@@ -1827,7 +1827,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.71K",
+     "views": "2.72K",
      "url": "https://t.me/pharmbiohana/12344"
     },
     {
@@ -1837,7 +1837,7 @@
      "preview": "Merck.com | Merck and Moderna Announce Phase 2 INTerpath-005 Trial Evaluating Intismeran Autogene Plus KEYTRUDA ® (pembrolizumab) in Patients… | Encouraging Phase 2 topline results for intismeran plus KEYTRUDA in a new tumor type mark an important step in evaluating the broader potential of individualized neoantigen therapy beyond completely resected melanoma Merck (NYSE: MRK), known as MSD outside…",
      "forwarded_from": "",
      "document": "",
-     "views": "3.69K",
+     "views": "3.7K",
      "url": "https://t.me/pharmbiohana/12342"
     },
     {
@@ -1847,7 +1847,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "5.74K",
+     "views": "5.75K",
      "url": "https://t.me/pharmbiohana/12341"
     },
     {
@@ -1877,7 +1877,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.99K",
+     "views": "3K",
      "url": "https://t.me/pharmbiohana/12338"
     },
     {
@@ -1947,7 +1947,7 @@
      "preview": "",
      "forwarded_from": "역지사지(易地思之)",
      "document": "",
-     "views": "5.16K",
+     "views": "5.17K",
      "url": "https://t.me/pharmbiohana/12331"
     }
    ]
