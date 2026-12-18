@@ -1,5 +1,5 @@
 {
- "generated_at_kst": "2026-12-18 22:26",
+ "generated_at_kst": "2026-12-18 22:47",
  "krx_session_date": "2026-12-18",
  "market_open_today": true,
  "kospi_to_k200_index_ratio": 6.5123,
@@ -1181,23 +1181,23 @@
      "closePriceSendTime": "1630",
      "nameKor": "코스피",
      "nameEng": "KOSPI",
-     "name": "KOSPI",
      "stockType": "domestic",
      "nationCode": "KOR",
-     "nationName": "대한민국"
+     "nationName": "대한민국",
+     "name": "KOSPI"
     },
     "imageCharts": {
+     "candleWeek": "https://financial-vn.pstatic.net/chart/mobile/candle/week/KPI200_end.png",
+     "areaMonthThree": "https://financial-vn.pstatic.net/chart/mobile/area/month3/KPI200_end.png",
      "day_up": "https://financial-vn.pstatic.net/chart/mobile/mini/KPI200_end_up.png",
      "day": "https://financial-vn.pstatic.net/chart/mobile/day/KPI200_end.png",
-     "areaYearTen": "https://financial-vn.pstatic.net/chart/mobile/area/year10/KPI200_end.png",
-     "candleWeek": "https://financial-vn.pstatic.net/chart/mobile/candle/week/KPI200_end.png",
-     "areaYearThree": "https://financial-vn.pstatic.net/chart/mobile/area/year3/KPI200_end.png",
-     "areaMonthThree": "https://financial-vn.pstatic.net/chart/mobile/area/month3/KPI200_end.png",
      "transparent": "https://financial-vn.pstatic.net/chart/mobile/mini/KPI200_transparent.png",
-     "candleDay": "https://financial-vn.pstatic.net/chart/mobile/candle/day/KPI200_end.png",
-     "areaYear": "https://financial-vn.pstatic.net/chart/mobile/area/year/KPI200_end.png",
      "day_up_tablet": "https://financial-vn.pstatic.net/chart/mobile/mini/KPI200_end_up_tablet.png",
-     "candleMonth": "https://financial-vn.pstatic.net/chart/mobile/candle/month/KPI200_end.png"
+     "candleDay": "https://financial-vn.pstatic.net/chart/mobile/candle/day/KPI200_end.png",
+     "areaYearTen": "https://financial-vn.pstatic.net/chart/mobile/area/year10/KPI200_end.png",
+     "candleMonth": "https://financial-vn.pstatic.net/chart/mobile/candle/month/KPI200_end.png",
+     "areaYearThree": "https://financial-vn.pstatic.net/chart/mobile/area/year3/KPI200_end.png",
+     "areaYear": "https://financial-vn.pstatic.net/chart/mobile/area/year/KPI200_end.png"
     }
    },
    "mbasic_FUT": 200,
@@ -1235,16 +1235,16 @@
      "nationName": "대한민국"
     },
     "imageCharts": {
-     "areaMonthThree": "https://financial-vn.pstatic.net/chart/mobile/area/month3/FUT_end.png",
-     "transparent": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_transparent.png",
      "day": "https://financial-vn.pstatic.net/chart/mobile/day/FUT_end.png",
-     "areaYearTen": "https://financial-vn.pstatic.net/chart/mobile/area/year10/FUT_end.png",
-     "candleWeek": "https://financial-vn.pstatic.net/chart/mobile/candle/week/FUT_end.png",
-     "day_up_tablet": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_end_up_tablet.png",
      "candleDay": "https://financial-vn.pstatic.net/chart/mobile/candle/day/FUT_end.png",
-     "candleMonth": "https://financial-vn.pstatic.net/chart/mobile/candle/month/FUT_end.png",
+     "transparent": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_transparent.png",
      "day_up": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_end_up.png",
+     "candleWeek": "https://financial-vn.pstatic.net/chart/mobile/candle/week/FUT_end.png",
      "areaYear": "https://financial-vn.pstatic.net/chart/mobile/area/year/FUT_end.png",
+     "day_up_tablet": "https://financial-vn.pstatic.net/chart/mobile/mini/FUT_end_up_tablet.png",
+     "areaMonthThree": "https://financial-vn.pstatic.net/chart/mobile/area/month3/FUT_end.png",
+     "areaYearTen": "https://financial-vn.pstatic.net/chart/mobile/area/year10/FUT_end.png",
+     "candleMonth": "https://financial-vn.pstatic.net/chart/mobile/candle/month/FUT_end.png",
      "areaYearThree": "https://financial-vn.pstatic.net/chart/mobile/area/year3/FUT_end.png"
     }
    },
@@ -1301,11 +1301,11 @@
     "stockMiniImageChart": "https://financial-vn.pstatic.net/chart/mobile/mini/krx/252670_interest.png",
     "itemLogoUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/etf/StockKRETFKODEX.svg",
     "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/etf/StockKRETFKODEX.png",
-    "closePriceRaw": "110",
     "compareToPreviousClosePriceRaw": "0",
+    "closePriceRaw": "110",
+    "accumulatedTradingVolumeRaw": "6228183117",
     "accumulatedTradingValueRaw": "679444000000",
-    "marketValueRaw": "920975000000",
-    "accumulatedTradingVolumeRaw": "6228183117"
+    "marketValueRaw": "920975000000"
    },
    "rank_up_KOSPI": 200,
    "rank_marketValue_KOSPI": 200,
@@ -1364,9 +1364,9 @@
     "itemLogoPngUrl": "https://ssl.pstatic.net/imgstock/fn/real/logo/png/stock/Stock0012G0.png",
     "compareToPreviousClosePriceRaw": "18250",
     "closePriceRaw": "28250",
-    "accumulatedTradingVolumeRaw": "69170135",
+    "accumulatedTradingValueRaw": "1730873000000",
     "marketValueRaw": "237330255750",
-    "accumulatedTradingValueRaw": "1730873000000"
+    "accumulatedTradingVolumeRaw": "69170135"
    },
    "rank_up_KOSDAQ": 200,
    "rank_marketValue_KOSDAQ": 200
