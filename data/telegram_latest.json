@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-22 04:46:27",
- "window_start_kst": "2026-12-21 06:46",
+ "generated_at_kst": "2026-12-22 04:48:29",
+ "window_start_kst": "2026-12-21 06:48",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 28109.25,
+  "price": 28090.75,
   "prev_close": 28118.25,
-  "change_pct": -0.03,
-  "time_kst": "2026-12-22 04:36"
+  "change_pct": -0.1,
+  "time_kst": "2026-12-22 04:38"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "Topstarnews | 삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수혜 주목 | 삼성전자가 내년 HBM 출하량 점유율에서 SK하이닉스를 추월할 것이라는 전망이 나왔다. HBM4 경쟁력 회복에 따른 파운드리 사업의 수혜와 메모리 시장 확대에 따른 양사의 동반 성장 가능성도 주목된다.",
      "forwarded_from": "",
      "document": "",
-     "views": "7.68K",
+     "views": "7.69K",
      "url": "https://t.me/FastStockNews/129792"
     },
     {
@@ -121,9 +121,9 @@
      "kst": "2026-12-21 16:56",
      "text": ">>OpenAI, 삼성 Galaxy용 ‘Hey ChatGPT’ 음성 호출 기능 개발 중 (중국언론)\n•OpenAI가 삼성 Galaxy 스마트폰을 대상으로 ‘Hey ChatGPT’ 음성 호출 기능을 개발 중인 것으로 알려짐. 해당 기능은 ChatGPT를 삼성의 기본 앱인 캘린더, 시계, 갤러리, 노트, 리마인더 등과 연동하는 기능도 포함할 가능성이 있음\n>据报道，OpenAI被曝正在为三星Galaxy手机开发“Hey ChatGPT”语音唤醒功能，该功能还可能将ChatGPT与三星的日历、时钟、相册、笔记和提醒等原生应用打通。",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "하나 중국/신흥국 전략 김경환",
      "document": "",
-     "views": "9.2K",
+     "views": "9.21K",
      "url": "https://t.me/FastStockNews/129782"
     },
     {
@@ -1042,7 +1042,7 @@
      "preview": "Yahoo Finance | Cisco Went “From Zero to $9.3 Billion” in AI Orders in Two Years. GPUs Are “Useless” Without the Network | Key TakeawaysCisco took $9. 3 billion of AI infrastructure orders from hyperscalers in fiscal 2026, and it now expects about $9 billion of AI infrastructure revenue in fiscal 2027.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.39K",
+     "views": "3.4K",
      "url": "https://t.me/YeouidoStory2/121367"
     },
     {
@@ -1470,7 +1470,7 @@
      "preview": "Daum | MTN 머니투데이방송 | 국산 피지컬 AI , 엔비디아 모델 앞섰다…“현장 데이터가 핵심” | \"엔비디아 그루트나 파이보다 국산 모델이 더 좋은 성과를 보였습니다.\" 최홍섭 마음AI 기술총괄 최고경영자(CEO)가 21일 더그랜드롯데 서울에서 열린 '피지컬 AI 얼라이언스 총회 및 성과보고회'에서 이 같이 밝혔다. 과학기술정보통신부가 주최한 이번 행사에는 배경훈 부총리, 정동영·최형두·황정아 국회의원, 얼라이언스 공동의장인 조준희 한국인공지능·소프트웨",
      "forwarded_from": "",
      "document": "",
-     "views": "1.25K",
+     "views": "1.26K",
      "url": "https://t.me/newszzang/38009"
     },
     {
@@ -1530,7 +1530,7 @@
      "preview": "토큰포스트 | 美, 엔비디아 투자받은 日 유비타스 등 3곳 수출통제 명단 지정 | 토큰포스트 | 명단에 오른 일본 기업 가운데 엔비디아 투자를 받은 곳은 유비타스뿐이다.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.14K",
+     "views": "1.15K",
      "url": "https://t.me/newszzang/38003"
     },
     {
@@ -1807,7 +1807,7 @@
      "preview": "Madrigal Pharmaceuticals, Inc. | Madrigal Presents New Data Demonstrating Rezdiffra ® (resmetirom) Significantly Improved Multiple Noninvasive Imaging Tests and… | The Investor Relations website contains information about Madrigal Pharmaceuticals, Inc.'s business for stockholders, potential investors, and financial analysts.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.26K",
+     "views": "2.27K",
      "url": "https://t.me/pharmbiohana/12409"
     },
     {
@@ -1985,7 +1985,7 @@
      "kst": "2026-12-21 12:37",
      "text": "토모큐브 분위기가 좋은데 수출통계까지 잘 나와주네요!\n감사합니다\n😘",
      "preview": "",
-     "forwarded_from": "Long-term Optimization",
+     "forwarded_from": "",
      "document": "",
      "views": "4.65K",
      "url": "https://t.me/pharmbiohana/12388"
@@ -2005,7 +2005,7 @@
      "kst": "2026-12-21 11:33",
      "text": "글로벌 파트너사 Compass Therapeutics로부터 담도암 치료제 Tovecimig(ABL001) 임상 2/3상 중 2상 완료에 따른 마일스톤 600만 달러(약 80억원)를 수령하게 되어 관련 공시를 공유드립니다.\n마일스톤은 컴퍼스가 인보이스를 수신한 날로부터 30일 이내에 수령할 예정입니다.\nTovecimig는 당사가 개발해 Compass에 기술이전한 이중항체로, 현재 Compass는 FDA와 향후 개발 및 허가 절차에 대해 논의를 이어가고 있습니다.\n아울러 당사의 Grabody-B, Grabody-T, 이중항체 ADC 등 주요 플랫폼과 파이프라인의 연구개발 역시 계획대로 순조롭게 진행되고 있습니다.\n앞으로도 좋은 소식을 전해드릴 수 있도록 최선을 다하겠습니다.\n*공시 링크 :\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221900202",
      "preview": "",
-     "forwarded_from": "ablbio_official",
+     "forwarded_from": "",
      "document": "",
      "views": "3.9K",
      "url": "https://t.me/pharmbiohana/12386"
@@ -2055,7 +2055,7 @@
      "kst": "2026-12-21 10:22",
      "text": "씨어스는 부산광역시 남구에 ‘부산지사’를 열고 개소식을 개최했습니다.\n이날 개소식에는 이영신 씨어스 대표와 구자성 은성의료재단 이사장, 배장환 좋은삼선병원 심혈관 중재시술 연구소장, 윤주흥 미국 피츠버그대 의과대학 교수 등이 참석했습니다.\n부산지사는 지난 11월 개소한 ‘광주지사’에 이은 씨어스의 두 번째 지역 기술지원 거점입니다. 부산·울산·경남 등 동남권 의료기관을 대상으로, ‘씽크’와 웨어러블 인공지능(AI) 심전도 분석 솔루션인 ‘모비케어(mobiCARE)’의 시스템 운영 및 현장 기술지원을 담당합니다.\n씽크는 병동 단위로 구축되는 ‘AI 환자 모니터링 플랫폼’입니다. 이 플랫폼은 신규 도입 병상이 늘어나는 것뿐만 아니라, 기존 도입 병상의 서비스 사용량 증가도 매출 성장으로 이어지는 사업 구조를 갖추고 있습니다. 이에 따라 의료진의 사용 숙련도를 높이고, 병원별 진료 환경에 맞춘 운영 지원을 제공하는 것이 중요하다는 게 회사의 설명입니다.\n씨어스는 올해 3분기 기준 전국 230여개 의료기관의 약 2만1000개 병상에서 씽크를 운영하고 있습니다. 전체 도입 의료기관의 60% 이상이 ‘비수도권’에 위치해 있습니다. 대웅제약의 전국 판매 네트워크를 통해 씽크 도입이 확대되면서 씨어스는 지역 거점을 중심으로 사용자 교육과 시스템 유지 보수, 장애 대응 등 현장 지원을 강화하고 있습니다.\nhttps://www.thebionews.net/news/articleView.html?idxno=31623",
      "preview": "더바이오 | 씨어스, 부산지사 개소…AI 환자 모니터링 플랫폼 ‘씽크’ 국내 사업 확대 속도 | [더바이오 지용준 기자] 씨어스는 부산광역시 남구에 ‘부산지사’를 열고 개소식을 개최했다고 21일 밝혔다.이날 개소식에는 이영신 씨어스 대표와 구자성 은성의료재단 이사장, 배장환 좋은삼선병원 심혈관 중재시술 연구소장, 윤주흥 미국 피츠버그대 의과대학 교수 등이 참석했다.부산지사는 지난",
-     "forwarded_from": "더바이오 뉴스룸",
+     "forwarded_from": "",
      "document": "",
      "views": "4.92K",
      "url": "https://t.me/pharmbiohana/12381"
@@ -2087,7 +2087,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "7.02K",
+     "views": "7.03K",
      "url": "https://t.me/pharmbiohana/12378"
     },
     {
@@ -2095,7 +2095,7 @@
      "kst": "2026-12-21 10:13",
      "text": "빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구\nhttps://www.hitnews.co.kr/news/articleView.html?idxno=81862\n국내 제약바이오 업계에서도 AI 기업과의 협력이 늘고 있다.\n프로티나\n는\n지아이이노베이션\n과 AI 기반 항체 설계·최적화 기술을 활용한 항체 신약 공동개발 계약을 체결했다. 온코크로스는 에이프릴바이오, 오믹스AI와 이중표적 항체약물접합체(ADC) 공동연구개발에 나섰다. AI 기반 멀티오믹스 분석과 항체 개발, 공간단백체 분석 역량을 결합하는 방식이다.\n알지노믹스\n는\n아론티어\n와 AI 기반 RNA 치료제 개발을 위한 업무협약(MOU)을 맺었다. 유한양행은 온코마스터, 휴레이포지티브와 AI 기반 항암제 치료반응 예측 및 바이오마커 발굴을 위한 공동연구를 추진하고 있다. 한미약품도 퓨리오사AI 등과 국산 AI 반도체와 자체 구축형 AI 모델을 활용한 디지털 헬스케어 인프라 전환을 추진 중이다.",
      "preview": "Hit News | 빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구 | [히트뉴스=김선경 기자] 글로벌 제약사들이 인공지능(AI) 신약개발 기업과 대규모 계약을 잇달아 체결하고 있다. 올해 4분기 발표된 6건의 주요 계약에 담긴 최대 잠재 규모는 71억달러(약 9조5000억원)에 이른다...",
-     "forwarded_from": "Yeouido Lab_여의도 톺아보기",
+     "forwarded_from": "",
      "document": "",
      "views": "3.89K",
      "url": "https://t.me/pharmbiohana/12377"
@@ -2145,7 +2145,7 @@
      "kst": "2026-12-21 08:51",
      "text": "안녕하세요\n인벤티지랩 IR팀입니다.\n당사의 마이크로플루이딕 기반 플랫폼 기술 전반을 담은 기술백서가 미국 제약·바이오 전문매체 Drug Development & Delivery에 게재돼 관련 내용을 공유드립니다.\n(해당 매체의 주요 독자층은 글로벌 제약·바이오기업의 R&D 및 BD 담당자로, 잠재 파트너사가 당사 플랫폼의 기술력과 상업 생산 역량을 한 번에 검토할 수 있는 자료)\n■ 장기지속형 주사제 플랫폼 'IVL-DrugFluidic\n®\n'\n- 수천 개의 미세 채널을 병렬로 배치한 칩으로 균일한 미립구 제조(입자 크기 분포 폭 Span 0.25~0.34)\n- 저분자 화합물부터 펩타이드까지 폭넓은 물질에 적용 가능(도네페질, 피나스테리드 임상에서 지속 방출 확인)\n■ 상업 생산 확장성 입증\n- 동일한 생산 모듈을 병렬로 추가해 품질을 유지하면서 생산량을 늘리는 모듈형 GMP 설계 공개\n- 50L 모듈 3기 병렬 운영 시 배치당 약 10kg 미립구 생산 가능 (패러다임X)\n■ 초고농축 SC 제형 플랫폼 'IVL-BioFluidic\n®\n'\n- 항체·ADC에서 400mg/mL 이상의 고농도 구현\n- 정맥주사(IV) 바이오의약품을 적은 부피의 피하주사(SC)로 전환할 가능성 제시\n■ 향후 계획\n- 45회 JPM Annual Healthcare Conference(1/11~1/14)에 바이오의약품 분야 탑티어 글로벌 제약사의 초청을 받아 참석해 개별 미팅 예정\n- 이번 백서를 글로벌 제약사와의 플랫폼 사업화 논의를 위한 기술 검토 자료로 활용 예정\n자세한 사항은 아래 링크를 통해 확인 부탁 드립니다.\n감사합니다.\n🔗\n보도자료:\nhttps://inventagelab.com/ko/press-room/80?tab=press-releases",
      "preview": "Inventage Lab | 인벤티지랩, 美 전문매체에 마이크로플루이딕 기반 플랫폼 기술백서 발간 | 美 Drug Development & Delivery 게재...저분자부터 펩타이드까지 LAI 개발 사례 소개 고품질을 확보한 모듈형 GMP 스케일업 시스템 공개...상업 생산 확장성 근거 제시 마이크로플루이딕 기반 고농축 바이오의약품 SC 제형개발 사례 소개   약물전달 플랫폼 기...",
-     "forwarded_from": "인벤티지랩 IR",
+     "forwarded_from": "",
      "document": "",
      "views": "4.22K",
      "url": "https://t.me/pharmbiohana/12372"
