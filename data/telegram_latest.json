@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-24 02:15:12",
- "window_start_kst": "2026-12-23 04:15",
+ "generated_at_kst": "2026-12-24 02:26:11",
+ "window_start_kst": "2026-12-23 04:26",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 27948.5,
+  "price": 27938.25,
   "prev_close": 27814.5,
-  "change_pct": 0.48,
-  "time_kst": "2026-12-24 02:05"
+  "change_pct": 0.44,
+  "time_kst": "2026-12-24 02:16"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "네이버 뉴스 | [속보]150만 명 정보 털린 한전 \"비공개 군사정보 6건도 유출\" | 한국전력이 지난달 발생한 대규모 정보 유출 사건으로 비공개 군사정보 6건이 유출됐다고 23일 밝혔습니다. 한전은 파일명에 '공군', '부대' 등 군 관련 단어가 포함된 자료 466건이 유출된 것으로 집계했습니다. 여",
      "forwarded_from": "",
      "document": "",
-     "views": "2.36K",
+     "views": "2.45K",
      "url": "https://t.me/FastStockNews/129899"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11.4K",
+     "views": "11.5K",
      "url": "https://t.me/FastStockNews/129896"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "네이버 뉴스 | [단독] 킹넷, 위메이드 인수 앞두고 中 '미르' PC판 권한 확보 | 위메이드 경영권 인수에 참여하는 중국 게임사 킹넷이 인수 절차를 마무리하기에 앞서 '미르의 전설' 지식재산권(IP)의 중국 PC판 관련 사업 권한을 확보했다. 킹넷이 위메이드 지분 인수를 통해 모바일·웹게임 등의 개",
      "forwarded_from": "",
      "document": "",
-     "views": "12.2K",
+     "views": "12.3K",
      "url": "https://t.me/FastStockNews/129892"
     },
     {
@@ -103,7 +103,7 @@
      "preview": "데이터투자뉴스 | 희토류 다음은 광트랜시버…中 보복 카드에 美 AI 데이터센터 공급망 비상 | 美 의회, 대중 칩 통제 강화 법안 가결…트럼프 대통령 서명 절차만 남아中 상무부 반격 경고…광트랜시버 핵심 소재 통제 강화 가능성 제기북미 조달처 다변화 움직임…국내외 광트랜시버 기업에 관심미국 의회의 대중국 반도체 규제 강화에 맞서 중국이 희토류에 이어 차세대 AI 데이터센터 핵심",
      "forwarded_from": "",
      "document": "",
-     "views": "12.3K",
+     "views": "12.4K",
      "url": "https://t.me/FastStockNews/129891"
     },
     {
@@ -143,7 +143,7 @@
      "preview": "디일렉(THE ELEC) | 파네시아, AMD와 CXL 메모리 확장 협력 - 디일렉(THE ELEC) | 파네시아가 AMD와 여러 서버 랙이 하나의 대용량 메모리를 공유할 수 있는 인공지능(AI) 데이터센터 기술을 개발한다.파네시아는 자체 개발한 'PCIe 6.4-C",
      "forwarded_from": "",
      "document": "",
-     "views": "13.6K",
+     "views": "13.7K",
      "url": "https://t.me/FastStockNews/129887"
     },
     {
@@ -221,7 +221,7 @@
      "kst": "2026-12-23 12:14",
      "text": "플리토(300080)\n단일판매ㆍ공급계약체결\n📌\n규모\n기간대비 : 27.25 %\n매출대비 : 27.25 %\n계약총액 : 98 억원\n📌\n내용\n계약상대 : 글로벌 IT기업 (수요업체)\n계약내용 : AI(인공지능) 기반 언어 모델의 연구 및 개발용 데이터 공급\n계약조건 : 납품완료 후 45일내 지급\n📌\n일정 (약 5개월)\n시작일 : 2026-12-22\n종료일 : 2027-05-11\n📌\n유보\n유보기간 : 2027-05-11\n유보사유 : 계약상대방의 영업비밀 보호요청\n※ 시총 : 1,524 억원\n※ 현재가 : 9,220 원\n※ 2026-12-23 12:12:36\n공시 원문 보기",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "DAJU - 기업 공시",
      "document": "",
      "views": "11.3K",
      "url": "https://t.me/FastStockNews/129879"
@@ -431,7 +431,7 @@
      "kst": "2026-12-23 08:31",
      "text": "중국의 휴머노이드 로봇이 '자율 생산'에 돌입했습니다. 베이징에 본사를 둔 X-Humanoid는 생산 라인에서 휴머노이드 로봇이 다른 로봇을 위한 부품을 조립하는 영상을 공개했습니다. 영상에는 로봇들이 일렬로 이동하며 작업대에서 회로 기판/케이블 및 기계 부품을 가공하고, 모터 모듈, 다리/팔 부품, 외장 부품 등이 라인을 따라 운반되는 모습이 담겨 있습니다.",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "CTRINE",
      "document": "",
      "views": "12.5K",
      "url": "https://t.me/FastStockNews/129858"
@@ -512,7 +512,7 @@
      "preview": "Chosun Biz | 美 11월 PCE 물가 3.8% 상승… 시장 전망치 웃돌아 | 美 11월 PCE 물가 3.8% 상승 시장 전망치 웃돌아",
      "forwarded_from": "",
      "document": "",
-     "views": "1.48K",
+     "views": "1.49K",
      "url": "https://t.me/YeouidoStory2/121541"
     },
     {
@@ -522,7 +522,7 @@
      "preview": "TIKR.com | Samsung Sees AI’s KV Cache Alone Outgrowing Today’s Memory Supply by 2030. That’s Great News for Micron | Bears are looking at the wrong year.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.61K",
+     "views": "1.62K",
      "url": "https://t.me/YeouidoStory2/121540"
     },
     {
@@ -532,7 +532,7 @@
      "preview": "이데일리 | [미리보는 이데일리 신문] 의사 눈치 보느라 퇴보한 원격진료 | 다음은 12월 24일자 이데일리 신문 주요 기사다.   △1면  -의사 눈치 보느라 퇴보한 원격진료  -한은 가고 산은 남는다  -“曺 탄핵 사실상 대통령이 시킨 것, 李 ‘퇴임후 재판받겠다’ 선언해야”  -“권력 남용 역사 끝내자” 2년 만에 거리 나선 청년들  -1...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.92K",
+     "views": "1.93K",
      "url": "https://t.me/YeouidoStory2/121539"
     },
     {
@@ -542,7 +542,7 @@
      "preview": "이데일리 | 애플, 아이폰 수요·AI 수익화 기대…적정 목표주가 400달러-요크빌아이브스 | 애플(AAPL)이 강력한 아이폰 수요와 시리 AI를 통한 서비스 부문 매출 확대가 기대된다는 분석이 나왔다.  댄 아이브스 요크빌아이브스 애널리스트는 23일(현지시간) 보고서를 통해 이 같은 평가와 함께 애플에 대한 투자의견 ‘시장 수익률 상회’와 목표주가 400달러...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.03K",
+     "views": "2.04K",
      "url": "https://t.me/YeouidoStory2/121538"
     },
     {
@@ -552,7 +552,7 @@
      "preview": "이데일리 | “좌우 상관없이 해야 할 일”…‘극우’ 낙인 경계한 대학생들 | 전국 대학생 총궐기대회에서 학생들의 발언에는 유독 정치적 성향에 관한 설명이 뒤따랐다. 조희대 대법원장 탄핵소추에 반대한다는 입장은 분명했지만 이것이 특정 정치세력에 대한 지지를 의미하는 것은 아니라는 것이다. 정치적 현안에 목소리를 내기 위해 거리로 나온 학생들은 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.95K",
+     "views": "1.96K",
      "url": "https://t.me/YeouidoStory2/121536"
     },
     {
@@ -562,7 +562,7 @@
      "preview": "Chosun Biz | 李, 부동산 불법 행위 단속 ‘부동산감독원 설립’ 논의 | 李, 부동산 불법 행위 단속 부동산감독원 설립 논의 부동산 불법투기 대책회의 주재",
      "forwarded_from": "",
      "document": "",
-     "views": "2.76K",
+     "views": "2.77K",
      "url": "https://t.me/YeouidoStory2/121535"
     },
     {
@@ -572,7 +572,7 @@
      "preview": "이데일리 | 中 보복이냐 의회 반란이냐…칩 통제법 쥔 트럼프, 삼성·SK도 촉각 | 도널드 트럼프 미국 대통령이 의회가 통과시킨 대중국 반도체 수출통제법을 놓고 진퇴양난에 빠졌다. 서명하면 중국의 보복을, 거부하면 의회의 반란을 감수해야 한다. 중국에 공장을 둔 삼성전자와 SK하이닉스도 결정에 촉각을 곤두세우고 있다.  서명, 거부, 버티기…어느 쪽...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.69K",
+     "views": "2.7K",
      "url": "https://t.me/YeouidoStory2/121534"
     },
     {
@@ -582,7 +582,7 @@
      "preview": "시그널 | [단독] 효성, 알짜 건설 자회사 진흥기업 매각 본격화 [시그널] | SIGNAL | 효성그룹이 유가증권시장 상장 자회사인 진흥기업 경영권 매각 작업에 본격 착수했다. 인공지능(AI) 데이터센터 확대로 호황을 맞은 전력기기 부문에 역량을 집중하는 동시에 비주력 건설 계열사를 매각해 유동성을 확보하려는 사업 재편 행보로 풀이된다. 23일 투자은행(IB) 업계에 따르면 효성중공업은 최근 진흥기업 매각 주관사로 KB증권을 선임하고 잠재 원매자들을 대상으로 투자안내문(티저레터)을 배포했다. 매각 대상은 효성중공업이 보유한 진흥기업 지분 48.2%…",
      "forwarded_from": "",
      "document": "",
-     "views": "3.69K",
+     "views": "3.7K",
      "url": "https://t.me/YeouidoStory2/121533"
     },
     {
@@ -592,7 +592,7 @@
      "preview": "생생비즈플러스 | 美 의회 AI칩 수출통제에 中 반격 본격화...희토류 관리·단속 강화 조치 발표 - 생생비즈플러스 | 미국 의회가 첨단 인공지능(AI) 반도체의 중국 수출을 차단하는 법안을 통과시키자 중국 정부가 23일 희토류 관리와 단속을 강화하는 조치를 발표하며 본격적인 대응",
      "forwarded_from": "",
      "document": "",
-     "views": "3.87K",
+     "views": "3.88K",
      "url": "https://t.me/YeouidoStory2/121532"
     },
     {
@@ -652,7 +652,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.29K",
+     "views": "3.3K",
      "url": "https://t.me/YeouidoStory2/121525"
     },
     {
@@ -662,7 +662,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.67K",
+     "views": "2.68K",
      "url": "https://t.me/YeouidoStory2/121524"
     },
     {
@@ -882,7 +882,7 @@
      "preview": "네이버 뉴스 | 정전 우려 커진 미국, K전력기업에는 기회 | 미국 전력 수요가 빠르게 늘어나면서 발전·송전 설비 확충이 시급한 과제로 떠올랐다. 전력 공급이 수요를 따라가지 못하며 일부 지역에서는 순환 정전 가능성까지 거론되고 있다. 북미 시장에 생산 거점과 고객망을 갖춘 국",
      "forwarded_from": "",
      "document": "",
-     "views": "3.21K",
+     "views": "3.22K",
      "url": "https://t.me/YeouidoStory2/121502"
     },
     {
@@ -1221,7 +1221,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "212",
+     "views": "217",
      "url": "https://t.me/davidstocknew/55095"
     },
     {
@@ -1231,7 +1231,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "330",
+     "views": "333",
      "url": "https://t.me/davidstocknew/55094"
     },
     {
@@ -1241,7 +1241,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.98K",
+     "views": "2K",
      "url": "https://t.me/davidstocknew/55093"
     },
     {
@@ -1251,7 +1251,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "5.32K",
+     "views": "5.36K",
      "url": "https://t.me/davidstocknew/55092"
     },
     {
@@ -1261,7 +1261,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "797",
+     "views": "800",
      "url": "https://t.me/davidstocknew/55091"
     },
     {
@@ -1578,7 +1578,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.33K",
+     "views": "1.34K",
      "url": "https://t.me/jeilstock/47880"
     },
     {
@@ -1608,7 +1608,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.79K",
+     "views": "1.8K",
      "url": "https://t.me/jeilstock/47877"
     },
     {
@@ -1786,7 +1786,7 @@
      "kst": "2026-12-23 08:02",
      "text": "[12.23] 증시 개장 전 핵심뉴스 하이불스 Pick\nhttps://hibulls.com/?p=91223\nhttps://naver.me/GlRnH0GR",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "하이불스(Hi,Bulls) #1",
      "document": "",
      "views": "1.39K",
      "url": "https://t.me/jeilstock/47859"
@@ -1846,7 +1846,7 @@
      "kst": "2026-12-23 07:20",
      "text": "📰\n수출통제 법 통과·엔비디아 신용등급 강등…나스닥 1.08% ↓[뉴욕증시]\n아시아경제 · 06:45\nhttps://n.news.naver.com/mnews/article/277/0005859942",
      "preview": "네이버 뉴스 | [뉴욕증시]수출통제 법 통과·엔비디아 신용등급 강등…나스닥 1.08% ↓ | 22일(현지시간) 뉴욕증시의 3대 지수는 일제히 하락 마감했다. 미 연방하원의 반도체 수출통제 강화 입법과 엔비디아의 신용등급 강등이 겹치면서 반도체주에 매도세가 집중됐다. 뉴욕증시에서 다우지수는 전 거래일보다 18",
-     "forwarded_from": "",
+     "forwarded_from": "24H 실시간 주식 뉴스 stock news",
      "document": "",
      "views": "1.89K",
      "url": "https://t.me/jeilstock/47853"
@@ -1867,7 +1867,7 @@
      "preview": "",
      "forwarded_from": "KB 채권 - 임재균&박문현&이정욱 🙂",
      "document": "",
-     "views": "1.54K",
+     "views": "1.56K",
      "url": "https://t.me/pharmbiohana/12433"
     },
     {
@@ -1877,7 +1877,7 @@
      "preview": "네이버 뉴스 | 내년 바이오·의료 R&D 8736억원 투입…AI 신약 집중 육성 | 정부가 반도체에 이은 미래 성장동력으로 바이오산업을 육성하기 위해 내년 바이오·의료 분야 연구개발(R&D)에 8736억원을 투입한다. 인공지능(AI)이 신약 후보물질을 설계하고 로봇이 실험하는 연구체계를 구축하는 한",
      "forwarded_from": "",
      "document": "",
-     "views": "4.69K",
+     "views": "4.71K",
      "url": "https://t.me/pharmbiohana/12432"
     },
     {
@@ -1887,7 +1887,7 @@
      "preview": "fanding.kr | [오늘 마감] 바이오 시그널 랩 12개월 동행권 🌿 | 원리버 강하나 | [체계적인 포트폴리오 구축 가이드]와 [지속적 리밸런싱]을 1년간 [바이오 시그널 랩]과 함께!",
      "forwarded_from": "",
      "document": "",
-     "views": "3.84K",
+     "views": "3.85K",
      "url": "https://t.me/pharmbiohana/12431"
     },
     {
@@ -1897,7 +1897,7 @@
      "preview": "Businesswire | Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA ® (pembrolizumab) as Adjuvant Therapy for… | Merck (NYSE: MRK), known as MSD outside of the United States and Canada, and Moderna, Inc. (NASDAQ: MRNA) today announced the U.S. Food and Drug Administrati...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.97K",
+     "views": "3.98K",
      "url": "https://t.me/pharmbiohana/12430"
     },
     {
@@ -1907,7 +1907,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.93K",
+     "views": "3.94K",
      "url": "https://t.me/pharmbiohana/12429"
     },
     {
