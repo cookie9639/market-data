@@ -1,6 +1,6 @@
 {
- "generated_at_kst": "2026-12-25 08:35:47",
- "window_start_kst": "2026-12-24 10:35",
+ "generated_at_kst": "2026-12-25 08:42:21",
+ "window_start_kst": "2026-12-24 10:42",
  "trigger": "workflow_dispatch",
  "nq_futures": {
   "price": 28272.5,
@@ -23,7 +23,7 @@
      "preview": "Naver | 공공 AI 에이전트 시장 장악 후, 민간 시장 공략 본격화 | 안녕하세요  김과장입니다. 최근 인공지능 산업의 흐름을 살펴보면 단순히 질문에 답변하는 생성형 AI를 넘어 스스로 판단하고 업무를 수행하는 ‘AI 에이전트(AI Agent)’ 시대가 열리고 있습니다. 챗GPT의 등장이 인공지능의 대중화를 이끌었다면, 앞으로는 AI가 기",
      "forwarded_from": "",
      "document": "",
-     "views": "8.01K",
+     "views": "8.05K",
      "url": "https://t.me/FastStockNews/129963"
     },
     {
@@ -290,11 +290,21 @@
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 21,
+   "count": 20,
    "pages_read": 2,
-   "oldest_seen_kst": "2026-12-24 08:55",
-   "latest_kst": "2026-12-24 20:43",
+   "oldest_seen_kst": "2026-12-24 08:56",
+   "latest_kst": "2026-12-25 08:40",
    "posts": [
+    {
+     "id": 121599,
+     "kst": "2026-12-25 08:40",
+     "text": "출산율 반등배경.삼진닉스에 다 개쳐물려 집에만 있어서...\nhttps://www.mk.co.kr/news/economy/12242707",
+     "preview": "매일경제 | “다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목 - 매일경제 | “기업 출산 보너스·혼인 증가 덕분”",
+     "forwarded_from": "",
+     "document": "",
+     "views": "70",
+     "url": "https://t.me/YeouidoStory2/121599"
+    },
     {
      "id": 121598,
      "kst": "2026-12-24 20:43",
@@ -302,7 +312,7 @@
      "preview": "한국경제 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다, 내수 절벽에…中서 자동차 판매, 12년전으로 후퇴 승용차 판매량, 작년대비 22% 뚝 \"3년 뒤 교체주기 와야 수요 회복\"",
      "forwarded_from": "",
      "document": "",
-     "views": "2.81K",
+     "views": "2.87K",
      "url": "https://t.me/YeouidoStory2/121598"
     },
     {
@@ -312,7 +322,7 @@
      "preview": "여의도뉴스서비스 | 삼천당제약 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.24K",
+     "views": "3.28K",
      "url": "https://t.me/YeouidoStory2/121597"
     },
     {
@@ -322,7 +332,7 @@
      "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
      "forwarded_from": "",
      "document": "",
-     "views": "4.08K",
+     "views": "4.11K",
      "url": "https://t.me/YeouidoStory2/121596"
     },
     {
@@ -332,7 +342,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261224코스닥거래량.pdf",
-     "views": "3.96K",
+     "views": "3.97K",
      "url": "https://t.me/YeouidoStory2/121593"
     },
     {
@@ -342,7 +352,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.34K",
+     "views": "4.36K",
      "url": "https://t.me/YeouidoStory2/121592"
     },
     {
@@ -352,7 +362,7 @@
      "preview": "엠투데이 | 애플 2세대 폴더블폰 윤곽⋯후면 디자인·힌지 대폭 개선 전망 - 엠투데이 | [엠투데이 이세민 기자] 애플이 2027년 출시할 것으로 예상되는 2세대 폴더블 스마트폰 ‘아이폰 듀오2’의 디자인을 대폭 변경할 가능성이 제기됐다.23일(현지시",
      "forwarded_from": "",
      "document": "",
-     "views": "3.51K",
+     "views": "3.52K",
      "url": "https://t.me/YeouidoStory2/121590"
     },
     {
@@ -402,7 +412,7 @@
      "preview": "매일경제 | LS일렉트릭, 블룸에너지 타고 질주 ... 누적 수주 5억弗 돌파 - 매일경제 | 블룸에너지 연료전지 발전설비 LS일렉트릭 배전 솔루션 결합 든든한 ‘AI 전력 동맹’으로 우뚝  AI 증설 속도전 속 공급망 안착 3분기 북미 매출 75%나 폭증",
      "forwarded_from": "",
      "document": "",
-     "views": "3.64K",
+     "views": "3.65K",
      "url": "https://t.me/YeouidoStory2/121585"
     },
     {
@@ -422,7 +432,7 @@
      "preview": "YouTube | 외국인 선물·옵션 실시간 (매일 평일 08:30~15:45) | 사람의 판단오류를 제거 하기 위하여 현재 1분단위로 외국인 선물옵션 매매동향을 체크하여 전달해 드립니다. 매매추천이 아니며 외국인의 놀이터가 된 한국 증시에 열받아서 만들었습니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.73K",
+     "views": "3.74K",
      "url": "https://t.me/YeouidoStory2/121583"
     },
     {
@@ -452,7 +462,7 @@
      "preview": "YouTube | 인류 역사상 가장 어설픈 강도 | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.98K",
+     "views": "2.99K",
      "url": "https://t.me/YeouidoStory2/121580"
     },
     {
@@ -462,7 +472,7 @@
      "preview": "네이버 뉴스 | “로봇 4백대, 24시간 설거지 연습”…미 기업의 대규모 로봇 훈련 시설 [잇슈 SNS] | 한 공간 안에 일정한 간격으로 빼꼭히 설치된 싱크대마다 인간을 닮은 휴머노이드 로봇들이 한대씩 서있는데요. 잠시후 일제히 싱크대에 설치된 식기 세척기의 문을 열고 갖가지 모양의 접시와 컵을 넣기 시작합니다. 요리 경",
      "forwarded_from": "",
      "document": "",
-     "views": "3.24K",
+     "views": "3.25K",
      "url": "https://t.me/YeouidoStory2/121579"
     },
     {
@@ -472,7 +482,7 @@
      "preview": "마켓잉크 | 완전동형암호, 마침내 ISO·IEC 국제표준 제정 - 마켓잉크 | 디사일로 일라리아 킬로티·다미앙 리지에 박사, 표준 제정 과정에서 핵심 역할첫 완전동형암호 국제표준 ‘ISO/IEC 28033-4’ 공식 발간… 산업 현장의 구현",
      "forwarded_from": "",
      "document": "",
-     "views": "3.06K",
+     "views": "3.07K",
      "url": "https://t.me/YeouidoStory2/121578"
     },
     {
@@ -484,26 +494,6 @@
      "document": "",
      "views": "3.09K",
      "url": "https://t.me/YeouidoStory2/121577"
-    },
-    {
-     "id": 121576,
-     "kst": "2026-12-24 10:38",
-     "text": "아이폰부품 테마가 오늘 쎔...역시 나만 들은건 아닌거 같은데..",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.32K",
-     "url": "https://t.me/YeouidoStory2/121576"
-    },
-    {
-     "id": 121575,
-     "kst": "2026-12-24 10:38",
-     "text": "https://www.datatooza.com/article/202612221625485228afd33d0cda_80",
-     "preview": "데이터투자뉴스 | 에스비비테크, 휴머노이드 로봇손 감속기 고객사 평가통과 \"2차 개발개시\" | 손가락 관절용 초소형 제품, 고객사 긍정 평가…2차 개발 병행유성기어 감속기 연 2만대 생산능력 확보…현대차 모베드용 부품 공급대기업 휴머노이드용 물량이 성장 견인…내년 매출 70% 증가 예상에스비비테크(389500)가 휴머노이드 로봇손에 들어가는 초소형 감속기를 1차 개발해 이달 초",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.52K",
-     "url": "https://t.me/YeouidoStory2/121575"
     }
    ]
   },
@@ -517,11 +507,11 @@
     {
      "id": 55122,
      "kst": "2026-12-25 07:00",
-     "text": "📊\n에너지\n(+0.88%)\n섹터는 당일 +0.88%로 S&P500(+0.79%)을 소폭 웃돌았고, 1주 +5.8%로 시장(+2.9%)보다 강했지만 1개월은 +2.7%로 시장(+3.0%)에 약간 뒤졌다.\n21개 종목 중 20개가 올랐고 중앙값이 +1.12%여서 상승 폭은 넓었다.\n유가·천연가스·OPEC+ 같은 핵심 변수의 움직임은 이번 자료에 없어 섹터 전체 원인을 특정하기 어렵고, 10년물 금리는 5.03%로 보합이었으며 하이일드 스프레드는 3bp 축소됐다.\n오늘은 WTI·브렌트 가격과\n1.\nONEOK 배당수익률과 ABM 배당 성장 비교\nABM Industries는 12월 16일 분기 배당을 11% 올렸고 59년 연속 인상이라고 밝혔다. ONEOK의 배당수익률은 4.6%로 ABM의 2.4%보다 높지만, EBITDA 대비 부채 배수는 3.7배로 ABM의 2.8배보다 높다.\n💡\nOKE가 +1.8%로 섹터 안에서 강했던 만큼, 미드스트림 기업의 배당 수익률과 재무 부담을 함께 보는 비교 자료로 읽을 수 있다.\nYahoo Finance · 23시간 전 · OKE ABM\n2.\n타거 리소시스, 대형 인수 길 열려\n타거 리소시스(TRGP)가 대형 인수합병의 길을 열었다는 내용의 기사 제목이다.\nKalkine Media · 3시간 전 · TRGP",
+     "text": "📈\n주식소리통 NEO by Bilanx Research\n오늘의 미장 섹터별 트래픽 (2026. 12. 25.)\n관심있는 섹터를 눌러보세요\n⤵️",
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "212",
+     "views": "233",
      "url": "https://t.me/davidstocknew/55122"
     },
     {
@@ -531,7 +521,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "201",
+     "views": "222",
      "url": "https://t.me/davidstocknew/55120"
     },
     {
@@ -541,7 +531,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "827",
+     "views": "840",
      "url": "https://t.me/davidstocknew/55119"
     },
     {
@@ -551,7 +541,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "969",
+     "views": "975",
      "url": "https://t.me/davidstocknew/55118"
     },
     {
@@ -561,7 +551,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "877",
+     "views": "879",
      "url": "https://t.me/davidstocknew/55117"
     },
     {
@@ -690,7 +680,7 @@
      "preview": "X (formerly Twitter) | 大猫调研信息 (@dmjk001) on X | Optimus北美调研",
      "forwarded_from": "",
      "document": "",
-     "views": "962",
+     "views": "964",
      "url": "https://t.me/newszzang/38034"
     },
     {
@@ -717,16 +707,16 @@
      "kst": "2026-12-24 23:18",
      "text": "AI era를 구분하면,\nAI Training era\nAI Inference era\nAI Agentic era\n를 현재 지나오고 있는데, 현재 마켓은 메모리 산업의 실적과 주주환원 vs 데이터센터 민주당 규제, 버블논쟁에만 집중되어 있는 것 같습니다.\n더 중요한 지점은 투자가들이 이 긴 여정에서 다음 AI era가 무엇이 될 것인지에 대해서는 큰 고민을 하지 않는 것으로 보여집니다. 기술주들의 기술 사이클에 대해서는 오히려 논쟁이 없어보입니다. 이 역시 하반기 마켓의 반도체 주식들의 변동성 피로가 시선을 짧게 만들기 때문입니다.\n시간지평을 더 넓혀 향후 AI 산업과 향후 메모리 산업에서 앞으로 이슈가 될 것은 다음 AI era가 무엇인지 생각해보는 일입니다.\nPersistent AI agent era\nContinual AI\nera\n현재 AI산업 핵심 인프라인 메모리, 스토리지 기업들은 지속학습 시대를 미리 준비하고 있습니다. 현재 시장이 가격화하지 않는 것은 \"어떤 시대\"가 다음에 오는지, 새로운 기술주로서 메모리 업체들에게 다음 기술 사이클은 어떻게 이어질지에 대한 토론입니다. 향후, 이에 대해서 투자자들이 관심가지게 될 가능성이 높다고 보입니다.\n기업들은 지속학습 시대를 겨냥합니다. 그리고 이에 맞춘 AI 메모리 아키텍쳐의 변화 (HBF, SCM, CXL, 3D DRAM(zHBM & vHBM), PIM 등) 각 메모리 및 스토리지 업체들이 신제품을 개발하고 있는 상황입니다. 또한, 모든 기업들이 마찬가지지만, SK하이닉스는 가장 노골적으로 Tiered Memory architecture를 이야기하고 있습니다. 그리고 고객들 입장에서 지속가능한 컴퓨팅 자본지출을 위해 필요한 것은 지출금액 대비 토큰 효율성이고, 이에 맞춘 제품들이 위 제시된 아키텍쳐들입니다.\n관련 힌트는 SALP의 주주서한 보고서, 마이크론의 실적발표에서도 나타납니다.\nPersistent AI는 현재 기업들이 신속하게 출시하고 있는, 우리가 임무를 맡긴 Agent들이 상시 24시간 움직이는 것이고, SALP의 주주서한, MU의 어닝콜은 움직이는 컴퓨팅인 (Moving Computing) 로보틱스 다이내믹의 메모리 활용률을 지목했습니다. (SALP 주주서한, 마이크론 실적발표 콜에서 강조한 점)\nAI 투자자들은 지금 무엇을 가격화하고있나요? 기술주식들의 실적과 주주환원 외에 새로운 기술발전과 다음 AI era에 대한 고민이 필요한 지점입니다.\n앞으로 화두가 될 지점이라고 생각합니다.",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "Macro Jungle | micro lens",
      "document": "",
-     "views": "794",
+     "views": "798",
      "url": "https://t.me/triple_stock/17836"
     }
    ]
   },
   "jeilstock": {
    "name": "이지스스트레티지 리서치",
-   "count": 7,
+   "count": 6,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-23 15:17",
    "latest_kst": "2026-12-24 18:00",
@@ -790,16 +780,6 @@
      "document": "",
      "views": "2.08K",
      "url": "https://t.me/jeilstock/47890"
-    },
-    {
-     "id": 47889,
-     "kst": "2026-12-24 10:36",
-     "text": "삼성전자 주도 '제조 AX' 판 커진다…반도체·로봇·보안 공급사 주목\nLG CNS는 로봇 전환(RX) 플랫폼 '피지컬웍스(PhysicalWorks)'를 기반으로 로봇 학습·운영 사업을 확대하고 있다. 통합 보안 브랜드 '시큐엑스퍼(SecuXper)'를 통해 AI 기반 위협 탐지 및 필터링 솔루션도 제공한다.\nhttps://n.news.naver.com/mnews/article/014/0005623468?sid=101",
-     "preview": "네이버 뉴스 | 삼성전자 주도 '제조 AX' 판 커진다…반도체·로봇·보안 공급사 주목 | 삼성전자가 주도하는 대·중소기업 상생형 인공지능 전환(AX) 시장이 내년 본격적으로 커진다. 정부의 상생형 AX 지원 대상이 올해 7개 과제에서 내년 43개사 내외로 확대되는 가운데 삼성전자가 전체 물량의 80% 이",
-     "forwarded_from": "",
-     "document": "",
-     "views": "2.3K",
-     "url": "https://t.me/jeilstock/47889"
     }
    ]
   },
@@ -817,7 +797,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.9K",
+     "views": "2.91K",
      "url": "https://t.me/pharmbiohana/12440"
     },
     {
@@ -827,7 +807,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.38K",
+     "views": "3.39K",
      "url": "https://t.me/pharmbiohana/12439"
     },
     {
@@ -837,7 +817,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.79K",
+     "views": "2.8K",
      "url": "https://t.me/pharmbiohana/12438"
     },
     {
@@ -847,7 +827,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.76K",
+     "views": "3.77K",
      "url": "https://t.me/pharmbiohana/12437"
     },
     {
