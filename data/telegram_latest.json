@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-25 01:52:37",
- "window_start_kst": "2026-12-24 03:52",
+ "generated_at_kst": "2026-12-25 02:10:42",
+ "window_start_kst": "2026-12-24 04:10",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 28330.0,
+  "price": 28340.0,
   "prev_close": 28142.5,
-  "change_pct": 0.67,
-  "time_kst": "2026-12-25 01:42"
+  "change_pct": 0.7,
+  "time_kst": "2026-12-25 02:00"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "Naver | 공공 AI 에이전트 시장 장악 후, 민간 시장 공략 본격화 | 안녕하세요  김과장입니다. 최근 인공지능 산업의 흐름을 살펴보면 단순히 질문에 답변하는 생성형 AI를 넘어 스스로 판단하고 업무를 수행하는 ‘AI 에이전트(AI Agent)’ 시대가 열리고 있습니다. 챗GPT의 등장이 인공지능의 대중화를 이끌었다면, 앞으로는 AI가 기",
      "forwarded_from": "",
      "document": "",
-     "views": "6.79K",
+     "views": "6.84K",
      "url": "https://t.me/FastStockNews/129963"
     },
     {
@@ -353,7 +353,7 @@
      "preview": "라이센스뉴스 | 201조5000억 규모 미래대응기금 시동...19조6000억 주식 시장에 풀린다 - 라이센스뉴스 | 라이센스뉴스 = 박창배 기자 | 정부가 단년도 회계주의의 한계를 넘어 미래 성장동력을 확보하기 위해 조성한 201조5000억 원 규모의 ‘미래대응기금(미래기금)’",
      "forwarded_from": "",
      "document": "",
-     "views": "11.4K",
+     "views": "11.5K",
      "url": "https://t.me/FastStockNews/129930"
     },
     {
@@ -371,7 +371,7 @@
      "kst": "2026-12-24 09:49",
      "text": "오늘도 집행하나보네요?",
      "preview": "",
-     "forwarded_from": "IH Research",
+     "forwarded_from": "",
      "document": "",
      "views": "10.2K",
      "url": "https://t.me/FastStockNews/129928"
@@ -451,7 +451,7 @@
      "kst": "2026-12-24 09:02",
      "text": "미국 AI 데이터센터 전력 부족 심화\n미국 최대 전력망 운영기관\nPJM은 AI 데이터센터의 급속한 확장으로 전력 공급 부족 규모가 최대 16.3GW에 달할 수 있다고 경고.\n이르면 2027년 여름부터 정전 위험에 직면할 가능성.\n독립 시장감시기관은\n신규 데이터센터에 자체 발전설비 구축을 요구\n해야 한다고 주장.\n이에 따라 Time to Power(전력 공급까지 걸리는 시간)가 AI 인프라 경쟁의 핵심 요소로 부상\n하면서 중전기기 업체에 대규모 사업 기회가 열리고 있음.\nhttps://money.udn.com/money/story/5612/9959133",
      "preview": "經濟日報 | 美國部分地區明年夏季恐因 AI 太耗電而停電 引爆重電商機 大同受惠大 | 產業熱點 | 產業 | 經濟日報 | 美國最大電網公司PJM聯合電網公司示警，AI資料中心快速在全美擴張，電力缺口可能高達16.3GW，最快2027年夏季將面臨停電風險，獨立市場監督機構更呼籲新建資料中心應自建發電設施配套，讓「Time to Power（即時供電）」成為AI基礎建設勝負關鍵，為重電業者帶來龐大商機，大同（2371）受惠大。",
-     "forwarded_from": "루팡",
+     "forwarded_from": "",
      "document": "",
      "views": "9.49K",
      "url": "https://t.me/FastStockNews/129920"
@@ -551,7 +551,7 @@
      "kst": "2026-12-24 08:04",
      "text": "☑️\n레인보우로보틱스 RB-Y1 미국 FCC 규제 조건부 승인 획득",
      "preview": "",
-     "forwarded_from": "유진투자증권 산업분석실 테크/인프라팀",
+     "forwarded_from": "",
      "document": "",
      "views": "10.5K",
      "url": "https://t.me/FastStockNews/129910"
@@ -571,7 +571,7 @@
      "kst": "2026-12-24 07:56",
      "text": "중국 특정하지는 않았지만\n중국이 타겟일 가능성이 높은 조치\n=========================\n~ 미국 에너지부가 공개한 제안서는 총 105쪽 분량이다. 검토 대상에는 변압기, 발전기, 배터리, 인버터, 전력망 제어 소프트웨어가 포함된다\n~ 이 규정은 에너지 기술의 주요 공급국인 중국산 장비에 영향을 줄 수 있다. 다만 중국만을 특정해 규제하거나 원산지를 기준으로 포괄 제한을 가하는 방식은 아니다\n~ 규정안은 올해 8월 26일 이후 시작된 거래에 적용된다. 특정 장비의 사용을 즉시 금지하지 않으며, 이미 설치된 장비를 제거하거나 교체하도록 전력 회사에 요구하지도 않는다. 제안서는 29일 연방 관보에 게재될 예정이다. 게재 이후 60일간 공개 의견 수렴 기간이 진행된다\nhttps://www.g-enews.com/article/World/2026/12/2026122407011338608c1ed9d56c_1",
      "preview": "글로벌이코노믹 | 중국 특정 없는 안보 심사…미 에너지부, 전력망 규정안 제안 | 미국 에너지부가 전력망에 외국산 장비 설치를 제한하는 규정을 제안했다. 로이터통신은 12월 23일(현지시각) 도널드 트럼프 대통령이 지난 8월 서명한 행정명령을 이행하기 위해 미국 에너지부가 이 같은 규정안을 내놨다고 보도했다. 105쪽 분량 검토 절차와 대상 품목",
-     "forwarded_from": "한투증권 미국/중국전략 정정영",
+     "forwarded_from": "",
      "document": "",
      "views": "11.5K",
      "url": "https://t.me/FastStockNews/129908"
@@ -662,7 +662,7 @@
      "preview": "한국경제 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다, 내수 절벽에…中서 자동차 판매, 12년전으로 후퇴 승용차 판매량, 작년대비 22% 뚝 \"3년 뒤 교체주기 와야 수요 회복\"",
      "forwarded_from": "",
      "document": "",
-     "views": "2.29K",
+     "views": "2.31K",
      "url": "https://t.me/YeouidoStory2/121598"
     },
     {
@@ -672,7 +672,7 @@
      "preview": "여의도뉴스서비스 | 삼천당제약 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.73K",
+     "views": "2.75K",
      "url": "https://t.me/YeouidoStory2/121597"
     },
     {
@@ -682,7 +682,7 @@
      "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
      "forwarded_from": "",
      "document": "",
-     "views": "3.77K",
+     "views": "3.78K",
      "url": "https://t.me/YeouidoStory2/121596"
     },
     {
@@ -692,7 +692,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261224코스닥거래량.pdf",
-     "views": "3.68K",
+     "views": "3.69K",
      "url": "https://t.me/YeouidoStory2/121593"
     },
     {
@@ -702,7 +702,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.03K",
+     "views": "4.04K",
      "url": "https://t.me/YeouidoStory2/121592"
     },
     {
@@ -782,7 +782,7 @@
      "preview": "YouTube | 외국인 선물·옵션 실시간 (매일 평일 08:30~15:45) | 사람의 판단오류를 제거 하기 위하여 현재 1분단위로 외국인 선물옵션 매매동향을 체크하여 전달해 드립니다. 매매추천이 아니며 외국인의 놀이터가 된 한국 증시에 열받아서 만들었습니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.64K",
+     "views": "3.65K",
      "url": "https://t.me/YeouidoStory2/121583"
     },
     {
@@ -802,7 +802,7 @@
      "preview": "YouTube | 차량 급발진 상황 | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.04K",
+     "views": "3.05K",
      "url": "https://t.me/YeouidoStory2/121581"
     },
     {
@@ -822,7 +822,7 @@
      "preview": "네이버 뉴스 | “로봇 4백대, 24시간 설거지 연습”…미 기업의 대규모 로봇 훈련 시설 [잇슈 SNS] | 한 공간 안에 일정한 간격으로 빼꼭히 설치된 싱크대마다 인간을 닮은 휴머노이드 로봇들이 한대씩 서있는데요. 잠시후 일제히 싱크대에 설치된 식기 세척기의 문을 열고 갖가지 모양의 접시와 컵을 넣기 시작합니다. 요리 경",
      "forwarded_from": "",
      "document": "",
-     "views": "3.18K",
+     "views": "3.19K",
      "url": "https://t.me/YeouidoStory2/121579"
     },
     {
@@ -832,7 +832,7 @@
      "preview": "마켓잉크 | 완전동형암호, 마침내 ISO·IEC 국제표준 제정 - 마켓잉크 | 디사일로 일라리아 킬로티·다미앙 리지에 박사, 표준 제정 과정에서 핵심 역할첫 완전동형암호 국제표준 ‘ISO/IEC 28033-4’ 공식 발간… 산업 현장의 구현",
      "forwarded_from": "",
      "document": "",
-     "views": "3.01K",
+     "views": "3.02K",
      "url": "https://t.me/YeouidoStory2/121578"
     },
     {
@@ -862,7 +862,7 @@
      "preview": "데이터투자뉴스 | 에스비비테크, 휴머노이드 로봇손 감속기 고객사 평가통과 \"2차 개발개시\" | 손가락 관절용 초소형 제품, 고객사 긍정 평가…2차 개발 병행유성기어 감속기 연 2만대 생산능력 확보…현대차 모베드용 부품 공급대기업 휴머노이드용 물량이 성장 견인…내년 매출 70% 증가 예상에스비비테크(389500)가 휴머노이드 로봇손에 들어가는 초소형 감속기를 1차 개발해 이달 초",
      "forwarded_from": "",
      "document": "",
-     "views": "3.47K",
+     "views": "3.48K",
      "url": "https://t.me/YeouidoStory2/121575"
     },
     {
@@ -882,7 +882,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.31K",
+     "views": "3.32K",
      "url": "https://t.me/YeouidoStory2/121573"
     },
     {
@@ -1092,7 +1092,7 @@
      "preview": "Bloomberg.com | China Weighs Rare Earth Curbs Over US Chip Bill, Reuters Says | Beijing is considering broad new rare earth export curbs in response to sweeping US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.5K",
+     "views": "2.51K",
      "url": "https://t.me/YeouidoStory2/121551"
     },
     {
@@ -1102,7 +1102,7 @@
      "preview": "Bizwnews | [단독] AI 에이전트, 반도체 불량 원인 찾아낸다…구글·마이크론, 검증형 AI 개발 - 비즈월드 | [비즈월드] 반도체 제조공정에서 발생하는 수율 저하나 품질 이상은 공정 단계에서의 문제이기 때문에 불량 칩을 찾아내는 것만으로는 해결할 수 없다.칩 설계부터 마지막 패키징, 테스트 및 출하까지 수십 개의 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.45K",
+     "views": "2.46K",
      "url": "https://t.me/YeouidoStory2/121550"
     },
     {
@@ -1191,7 +1191,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "712",
+     "views": "716",
      "url": "https://t.me/davidstocknew/55119"
     },
     {
@@ -1201,7 +1201,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "904",
+     "views": "907",
      "url": "https://t.me/davidstocknew/55118"
     },
     {
@@ -1211,7 +1211,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "827",
+     "views": "830",
      "url": "https://t.me/davidstocknew/55117"
     },
     {
@@ -1221,7 +1221,7 @@
      "preview": "네이버 뉴스 | \"엔비디아 약세의 수혜자\"…'빅쇼트' 버리, 브로드컴 매수 공개 | 영화 '빅쇼트'의 실제 모델로 알려진 유명 투자자 마이클 버리가 미국 대형 반도체 기업 브로드컴 주식을 매수했다. 버리는 23일(현지시간) 자신의 블로그 '카산드라 언체인드'에서 브로드컴 투자 사실을 공개했다. 그는",
      "forwarded_from": "",
      "document": "",
-     "views": "973",
+     "views": "975",
      "url": "https://t.me/davidstocknew/55116"
     },
     {
@@ -1271,7 +1271,7 @@
      "preview": "조선일보 | 대법 “최태원, 노소영에 9440억 줘야” 재산분할 확정 | 최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 이혼 소송에서 대법원이 9440억원의 재산분할 지급을 최종 확정했습니다. 혼인 기간 중 발생한 주식 가치 증대에 대한 노 관장의 기여가 인정되었으며, 양측은 판결을 수용하며 9년 5개월간 이어진 법적 분쟁을 종료하게 되었습니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.24K",
+     "views": "1.25K",
      "url": "https://t.me/davidstocknew/55111"
     },
     {
@@ -1450,7 +1450,7 @@
      "preview": "X (formerly Twitter) | 大猫调研信息 (@dmjk001) on X | Optimus北美调研",
      "forwarded_from": "",
      "document": "",
-     "views": "937",
+     "views": "939",
      "url": "https://t.me/newszzang/38034"
     },
     {
@@ -1509,7 +1509,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "543",
+     "views": "553",
      "url": "https://t.me/triple_stock/17836"
     }
    ]
@@ -1528,7 +1528,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.04K",
+     "views": "1.05K",
      "url": "https://t.me/jeilstock/47895"
     },
     {
@@ -1538,7 +1538,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "997",
+     "views": "1K",
      "url": "https://t.me/jeilstock/47894"
     },
     {
@@ -1687,7 +1687,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.53K",
+     "views": "2.54K",
      "url": "https://t.me/pharmbiohana/12440"
     },
     {
@@ -1695,7 +1695,7 @@
      "kst": "2026-12-24 17:55",
      "text": "2026.12.24 17:41:54\n기업명: 리가켐바이오(시가총액: 2조 3,590억) A141080\n보고서명: [기재정정]투자판단관련주요경영사항(임상시험계획승인신청)              (BCMA 항체약물 접합체(ADC) LCB43의 제 1a/1b상 임상시험 계획 승인 신청)\n* 임상명칭 : 재발성/불응성 다발성골수종 환자에서 LCB43의 안전성, 내약성 및 예비 효능을 평가하기 위한 최초 인체 대상, 제 1a/1b상 용량 증량 및 용량 확장 임상시험\n(A First-in-Human Phase 1a/1b, Dose Escalation and Dose Expansion Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of LCB43 in Patients with Relapsed/Refractory Multiple Myeloma)\n* 대상질환 : 재발성/불응성 다발성골수종\n* 임상단계 : 제 1a/1b상 임상시험\n* 승인기관 : - 미국 식품의약국 (FDA)\n- 캐나다 보건부 (Health Canada)\n* 임상국가 : 미국, 캐나다, 브라질 및 유럽(프랑스, 그리스, 노르웨이) (예정)\n* 시험목적 : 제 1a상 (용량 증량 단계)\n- 안전성, 내약성, 약동학(PK), 약력학(PD), 면역원성 및 예비효능을 평가하기 위한 LCB43의 용량 증량 및 backfill 코호트로 구성\n- 1차 목적: 최대내약용량(MTD)을 결정하고 권장 제2상 용량(RP2D)을 선정하며, LCB43 단독요법의 안전성과 내약성을 평가\n제 1b상 (용량 확장 단계)\n- 권장 제2상 용량에서 BCMA 표적치료 전력에 따라 구분된 2개 확장 코호트로 구성\n- 1차 목적: 권장 용량에서의 안전성 및 내약성을 평가하고, IMWG 반응기준에 따른 임상활성(ORR)을 평가\n* 임상방법 : LCB43의 안전성 및 내약성, 약동학적 특성, 및 예비 효능(항종양 활성)을 평가하기 위한 최초 인체 대상, 공개, 다기관, 제 1a/1b상 임상시험으로, 제 1a상 용량 증량 및 backfill 코호트를 통한 권장 제2상 용량(RP2D) 결정과 제 1b상 2개 코호트(BCMA 표적치료 경험군 / 미경험군) 용량 확장으로 구성됨. LCB43은 4주 간격(Q4W) 정맥투여.\n* 기타투자판단 관련사항\n- 상기 신청일 및 사실발생(확인)일은 미국 임상시험계획 승인 신청 기준이며, 사실발생(확인)일은 미국 FDA로부터 임상시험계획서 제출을 확인 받은 날짜임. (한국 시간 기준이며, 미국 동부 시간 기준 제출일은 2026년 12월 18일임)\n- 당사는 2026년 12월 24일(한국 시간 기준) 캐나다 보건부(Health Canada)에 LCB43의 제 1a/1b상 임상시험계획 승인 신청서 제출이 완료되었음을 확인함. (미국 동부 시간 기준 제출일은 2026년 12월 23일임) 임상시험 관련 주요내용은 기공시한 내용과 동일함.\n- 유럽 및 브라질 임상시험계획 승인 신청 시 본 공시를 정정하여 제출 예정.\n- 추후 임상시험계획 승인 시 관련 공시를 즉시 제출 예정.\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900860\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/141080",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "AWAKE - 실시간 주식 공시 정리채널",
      "document": "",
      "views": "3.15K",
      "url": "https://t.me/pharmbiohana/12439"
@@ -1705,9 +1705,9 @@
      "kst": "2026-12-24 17:53",
      "text": "2026.12.24 16:39:13\n기업명: 삼천당제약(시가총액: 4조 4,733억) A000250\n보고서명: 주요사항보고서(신주인수권부사채권발행결정)\n발행금액 : 70억(전체대비 : 0.16%)\n발행방법 : 사모\\행사가액 : 191,265원(현재가 : 190,200원)\n최저조정 : -\n표면이율 : 0.0%\n만기이율 : 1.0%\n납입일자 : 2027-01-22\n행사시작 : 2028-01-23\n행사종료 : 2029-12-22\n* 투자자\n㈜메리디안원자산운용\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/000250",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "AWAKE - 실시간 주식 공시 정리채널",
      "document": "",
-     "views": "2.61K",
+     "views": "2.62K",
      "url": "https://t.me/pharmbiohana/12438"
     },
     {
@@ -1715,7 +1715,7 @@
      "kst": "2026-12-24 15:30",
      "text": "",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "한양증권 제약/바이오 오병용",
      "document": "",
      "views": "3.64K",
      "url": "https://t.me/pharmbiohana/12437"
@@ -1725,7 +1725,7 @@
      "kst": "2026-12-24 12:01",
      "text": ".\n※ 토모큐브는 11분10초부터\nhttps://youtu.be/1AURdrq1aG0?si=pozCYCIZCEQIa-S9\n#토모큐브",
      "preview": "YouTube | [다큐S프라임] 홀로그램, 빛으로 읽어내다 | 홀로그램은 우리 일상 깊숙이 들어와 있습니다. 하지만 우리가 일상에서 만나는 그 빛의 마법 너머, 과학의 세계에서는 전혀 다른 차원의 홀로그램 혁명이 일어나고 있습니다. 사람의 얼굴을 알아보는 센서가 되고, 살아있는 세포 속을 들여다보는 눈이 되어 가고 있었죠. 빛으로 보여주던 시대에서, 빛으로 읽어내는 시대로! 그 변화의 현장을 따라갑니다. YTN 홍종현  hjh1229@ytn.co.kr ========…",
-     "forwarded_from": "",
+     "forwarded_from": "상장기업 수사대 ☎️",
      "document": "",
      "views": "4.16K",
      "url": "https://t.me/pharmbiohana/12436"
@@ -1735,7 +1735,7 @@
      "kst": "2026-12-24 08:15",
      "text": "안녕하세요, 알테오젠입니다.\n알테오젠이 아일리아 HD(EYLEA HD) 바이오시밀러 개발을 위한 신규 제형 기술의 국제특허(PCT)를 출원했습니다.\n이번 제형 기술은 오리지널 제품 대비 향상된 안정성을 확보하고, 고농도 제형 개발에 활용할 수 있는 부형제의 선택 폭을 넓힌 것이 특징입니다.\n알테오젠은 아일리아 바이오시밀러의 유럽 및 국내 품목허가를 통해 축적한 개발 역량을 바탕으로 고용량 아일리아 바이오시밀러 ALT-L9F를 개발하고 있습니다.\n앞으로도 독자적인 제형 기술과 지식재산권을 지속적으로 확보해 고용량 중심으로 재편되는 글로벌 망막질환 치료제 시장에서 경쟁력을 강화해 나가겠습니다.\n감사합니다.\n[보도자료]\nhttps://alteogen.com/kr/sub/ir/news.php?mode=view&bid=1&idx=583&page=1",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "알테오젠 IR",
      "document": "",
      "views": "3.68K",
      "url": "https://t.me/pharmbiohana/12435"
@@ -1745,7 +1745,7 @@
      "kst": "2026-12-24 07:53",
      "text": "[리브스메드(491000)/ BUY(유지)/ TP 6만원(하향)/ 다올 의료기기 박종현]\n★ SPOT: 대장정 한번 더\n▶\nSTARK 국내 허가, 2027년 중으로 지연\n12/23 STARK 국내 품목허가 지연 공지. 8월 임상시험 없이 동등성 비교로 신청했으나, 식약처가 10월에 이어 12/14 임상시험자료를 재요구. 제출 기한은 12/24로 반려 가능성 높은 상황. 즉각 임상 준비에 착수, 최종 허가 시점은 2027년 중으로 변경. 임상 타임라인은 추후 공개 예정\n▶\n전망\n당사 판매 개시 가정은 국내 3Q27에서 3Q28로, 해외 2Q28에서 4Q28로 순연\n2027E 매출액 700억원, 영업적자 308억원으로 변화 제한적. 2028E 매출액 1,077억원(기존 1,407억원), 영업적자 168억원(기존 영업이익 14억원). 2029E 매출액 1,750억원(기존 2,388억원), 영업이익 199억원(기존 502억원)으로 흑자 전환 시점은 2029E로 이동. 매출 하향분은 전부 STARK와 연계 패키지, 기구 본업 가정은 유지\n▶\n투자의견\n추정치 하향을 반영해 적정주가를 8만원에서 6만원으로 하향, 투자의견 BUY 유지. 2029E 매출액에 Intuitive Surgical PSR 9.12배를 15% 할인한 7.75배 적용\n12/24 의무보유 물량(4.3%) 해제에 따른 오버행 출회로 추가적인 주가 하락 우려. 핵심 이슈는 글로벌 피어 대비 개발 속도와 경험의 지연. 그만큼 해외 개발을 비롯한 진행 상황이 공개되면 주가 상승 기대\n* 보고서 원문 및 컴플라이언스 <\nhttps://buly.kr/B7dQIXS\n>\n* 텔레그램 채널 링크 <\nhttps://t.me/alexppark\n>",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "다올 의료기기/화장품 박종현",
      "document": "",
      "views": "4.3K",
      "url": "https://t.me/pharmbiohana/12434"
