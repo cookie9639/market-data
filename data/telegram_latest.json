@@ -1,17 +1,17 @@
 {
- "generated_at_kst": "2026-12-25 08:05:44",
- "window_start_kst": "2026-12-24 10:05",
+ "generated_at_kst": "2026-12-25 08:20:34",
+ "window_start_kst": "2026-12-24 10:20",
  "trigger": "workflow_dispatch",
  "nq_futures": {
   "price": 28272.5,
-  "prev_close": 28142.5,
-  "change_pct": 0.46,
+  "prev_close": 28272.5,
+  "change_pct": 0.0,
   "time_kst": "2026-12-25 03:14"
  },
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 32,
+   "count": 30,
    "pages_read": 2,
    "oldest_seen_kst": "2026-12-24 09:19",
    "latest_kst": "2026-12-24 19:50",
@@ -23,7 +23,7 @@
      "preview": "Naver | 공공 AI 에이전트 시장 장악 후, 민간 시장 공략 본격화 | 안녕하세요  김과장입니다. 최근 인공지능 산업의 흐름을 살펴보면 단순히 질문에 답변하는 생성형 AI를 넘어 스스로 판단하고 업무를 수행하는 ‘AI 에이전트(AI Agent)’ 시대가 열리고 있습니다. 챗GPT의 등장이 인공지능의 대중화를 이끌었다면, 앞으로는 AI가 기",
      "forwarded_from": "",
      "document": "",
-     "views": "7.81K",
+     "views": "7.91K",
      "url": "https://t.me/FastStockNews/129963"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "디일렉(THE ELEC) | 이녹스리튬, 고순도 수산화리튬 공급…고객사 삼성SDI 유력 - 디일렉(THE ELEC) | 이녹스리튬이 국내 주요 배터리 기업에 고순도 수산화리튬 양산품을 공급한다. 고객사명은 공개하지 않았지만 삼성SDI가 유력하다.이녹스리튬은 고객사로부터 최종 품질",
      "forwarded_from": "",
      "document": "",
-     "views": "11.3K",
+     "views": "11.4K",
      "url": "https://t.me/FastStockNews/129961"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11K",
+     "views": "11.1K",
      "url": "https://t.me/FastStockNews/129960"
     },
     {
@@ -73,7 +73,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "10.4K",
+     "views": "10.5K",
      "url": "https://t.me/FastStockNews/129958"
     },
     {
@@ -83,7 +83,7 @@
      "preview": "중앙이코노미뉴스 | 삼성전자·SK하이닉스, 빅테크에 예치금까지 받는다…달라진 메모리 공급계약 - 중앙이코노미뉴스 | [중앙이코노미뉴스 윤남웅] 삼성전자와 SK하이닉스가 글로벌 빅테크와 수년 치 메모리 반도체 공급 물량을 미리 확보하고 고객사의 구매 이행을 담보할 예치금까지 계약",
      "forwarded_from": "",
      "document": "",
-     "views": "12.3K",
+     "views": "12.4K",
      "url": "https://t.me/FastStockNews/129957"
     },
     {
@@ -143,7 +143,7 @@
      "preview": "더벨 | '5년째 매물' 진흥기업, 주관사 선정에 속도 붙나 | 효성그룹 계열 건설사 진흥기업의 경영권 매각 작업에 속도가 붙을 전망이다. 최대주주인 효성중공업이 최근 매각 주관사를 선정하고 잠재적 원매자들을 대상으로 투자안내문을 배포했다. 2021년부터 지분 매각 가능성을 열어두고 전략적 검토를 이어온 가운데 이번에는 구체적인 매...",
      "forwarded_from": "",
      "document": "",
-     "views": "11.4K",
+     "views": "11.5K",
      "url": "https://t.me/FastStockNews/129951"
     },
     {
@@ -153,7 +153,7 @@
      "preview": "의약뉴스 | 올루미언트, 다양한 부위 원형탈모 개선 | [의약뉴스] 릴리의 JAK 억제제 올루미언트(성분명 바리시티닙)가 다양한 부위의 원형탈모증에서 전반적으로 효과를 보였다는 연구 결과가 보고됐다.23일, Dermatology and Therapy에는 2023년 8월부터 2025년 3월...",
      "forwarded_from": "",
      "document": "",
-     "views": "11.2K",
+     "views": "11.3K",
      "url": "https://t.me/FastStockNews/129950"
     },
     {
@@ -313,34 +313,14 @@
      "preview": "데이터투자뉴스 | 메디아나, 퓨리오사AI 서버 내년 병원 적용 추진··'패혈증 예측' AI 공동개발 | 환자 데이터 외부 반출 없이 병원 안에서 실시간 분석하는 구조심전도 이어 산소포화도로 경증 환자용 웨어러블 제품군 확대장비 판매 넘어 AI 소프트웨어·구독형 사업으로 확장 추진메디아나(041920)가 인공지능(AI) 반도체 기업 퓨리오사AI와 공동 개발 중인 병원용 AI 플랫폼을 내년",
      "forwarded_from": "",
      "document": "",
-     "views": "11.3K",
+     "views": "11.4K",
      "url": "https://t.me/FastStockNews/129934"
-    },
-    {
-     "id": 129933,
-     "kst": "2026-12-24 10:20",
-     "text": "✅\n효성그룹, 18년 만에 진흥기업 매각 추진\nhttps://www.financialpost.co.kr/news/articleView.html?idxno=308599",
-     "preview": "파이낸셜포스트 | 효성그룹, 18년 만에 진흥기업 매각 추진 - 파이낸셜포스트 | 효성그룹이 중견 건설사 진흥기업을 인수한 지 18년 만에 경영권 매각에 나선다. 진흥기업의 최대주주인 효성중공업이 보유한 보통주 706만6133주(48.19%)",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11K",
-     "url": "https://t.me/FastStockNews/129933"
-    },
-    {
-     "id": 129932,
-     "kst": "2026-12-24 10:15",
-     "text": "✅\n“현대차 제치고 세계 3위?”…닛산·혼다 합병설 재점화\nhttps://www.ekn.kr/web/view.php?key=20261224025237733",
-     "preview": "에너지경제 | 日 닛산·혼다 합병설 재점화…현대차 다시 넘보나 | 일본 닛산자동차와 혼다자동차의 합병 가능성이 다시 부상하면서 글로벌 자동차업계가 촉각을 곤두세우고 있다. 24일 블룸버그통신은 영국 파이낸셜타임스(FT)를 인용해 닛산과 혼다가 초..",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.9K",
-     "url": "https://t.me/FastStockNews/129932"
     }
    ]
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 25,
+   "count": 22,
    "pages_read": 2,
    "oldest_seen_kst": "2026-12-24 08:55",
    "latest_kst": "2026-12-24 20:43",
@@ -352,7 +332,7 @@
      "preview": "한국경제 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다, 내수 절벽에…中서 자동차 판매, 12년전으로 후퇴 승용차 판매량, 작년대비 22% 뚝 \"3년 뒤 교체주기 와야 수요 회복\"",
      "forwarded_from": "",
      "document": "",
-     "views": "2.72K",
+     "views": "2.76K",
      "url": "https://t.me/YeouidoStory2/121598"
     },
     {
@@ -362,7 +342,7 @@
      "preview": "여의도뉴스서비스 | 삼천당제약 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.15K",
+     "views": "3.19K",
      "url": "https://t.me/YeouidoStory2/121597"
     },
     {
@@ -372,7 +352,7 @@
      "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
      "forwarded_from": "",
      "document": "",
-     "views": "4.01K",
+     "views": "4.04K",
      "url": "https://t.me/YeouidoStory2/121596"
     },
     {
@@ -382,7 +362,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261224코스닥거래량.pdf",
-     "views": "3.91K",
+     "views": "3.93K",
      "url": "https://t.me/YeouidoStory2/121593"
     },
     {
@@ -392,7 +372,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.28K",
+     "views": "4.3K",
      "url": "https://t.me/YeouidoStory2/121592"
     },
     {
@@ -402,7 +382,7 @@
      "preview": "엠투데이 | 애플 2세대 폴더블폰 윤곽⋯후면 디자인·힌지 대폭 개선 전망 - 엠투데이 | [엠투데이 이세민 기자] 애플이 2027년 출시할 것으로 예상되는 2세대 폴더블 스마트폰 ‘아이폰 듀오2’의 디자인을 대폭 변경할 가능성이 제기됐다.23일(현지시",
      "forwarded_from": "",
      "document": "",
-     "views": "3.48K",
+     "views": "3.49K",
      "url": "https://t.me/YeouidoStory2/121590"
     },
     {
@@ -412,7 +392,7 @@
      "preview": "블로터 | 대원제약 두 번째 국산 신약 배출 눈앞…‘파도원’ P-CAB 시장 공략 | 대원제약이 식품의약품안전처에 위식도역류질환 치료제 '파도원'(성분명 파도프라잔)의 품목허가를 신청했다. 상업화를 위한 마지막 관문인 식약처의 품목허가를 획득하면 대원제약은 두 번째 국산 신약을 배출하게 된다. 대원제약이 2028년 상반기 상용화를 목표로 개발 중인 파도원을 통해 위식도",
      "forwarded_from": "",
      "document": "",
-     "views": "3.61K",
+     "views": "3.62K",
      "url": "https://t.me/YeouidoStory2/121589"
     },
     {
@@ -422,7 +402,7 @@
      "preview": "프라임경제 | 넥스트레이드, 내년 1분기 거래 종목 630개로 확대…카카오 등 90개 편입 | [프라임경제] 대체거래소(ATS) 넥스트레이드(NXT)가 내년 1분기 거래 대상 종목을 기존 598개에서 630개로 확대한다. 카카오와 대한항공, 두산로보틱스 등이 새로 편입되는 반면 신풍제약과 로보티즈, 루닛 등은 거래 대상에서 제외된다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.73K",
+     "views": "3.74K",
      "url": "https://t.me/YeouidoStory2/121588"
     },
     {
@@ -432,7 +412,7 @@
      "preview": "이투데이 | 유니테스트, HBMㆍSSD 차세대 규격 장비 대응…반도체 풀캐파 2000억 준비 OK | ▲유니테스트 CI (사진제공=유니테스트)반도체 검사장비 전문기업 유니테스트가 고대역폭메모리(HBM)와 솔리드스테이트드라이브(SSD)의 차세대 규격 전",
      "forwarded_from": "",
      "document": "",
-     "views": "3.61K",
+     "views": "3.62K",
      "url": "https://t.me/YeouidoStory2/121587"
     },
     {
@@ -442,7 +422,7 @@
      "preview": "디일렉(THE ELEC) | 삼성전기 반도체 유리기판 브로드컴 신뢰성 평가 통과 - 디일렉(THE ELEC) | 삼성전기가 개발한 반도체용 유리기판이 미국 브로드컴의 초기 신뢰성 평가를 통과한 것으로 24일 확인됐다.실제 인공지능(AI) 반도체 칩과 수동부품을 실장한 패키지",
      "forwarded_from": "",
      "document": "",
-     "views": "3.7K",
+     "views": "3.71K",
      "url": "https://t.me/YeouidoStory2/121586"
     },
     {
@@ -452,7 +432,7 @@
      "preview": "매일경제 | LS일렉트릭, 블룸에너지 타고 질주 ... 누적 수주 5억弗 돌파 - 매일경제 | 블룸에너지 연료전지 발전설비 LS일렉트릭 배전 솔루션 결합 든든한 ‘AI 전력 동맹’으로 우뚝  AI 증설 속도전 속 공급망 안착 3분기 북미 매출 75%나 폭증",
      "forwarded_from": "",
      "document": "",
-     "views": "3.62K",
+     "views": "3.63K",
      "url": "https://t.me/YeouidoStory2/121585"
     },
     {
@@ -472,7 +452,7 @@
      "preview": "YouTube | 외국인 선물·옵션 실시간 (매일 평일 08:30~15:45) | 사람의 판단오류를 제거 하기 위하여 현재 1분단위로 외국인 선물옵션 매매동향을 체크하여 전달해 드립니다. 매매추천이 아니며 외국인의 놀이터가 된 한국 증시에 열받아서 만들었습니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.71K",
+     "views": "3.72K",
      "url": "https://t.me/YeouidoStory2/121583"
     },
     {
@@ -482,7 +462,7 @@
      "preview": "데이터투자뉴스 | 저궤도 위성도 '신원확인'한다…드림시큐리티, ETRI와 위성 보안기술 개발 | 위성·지상국 간 데이터링크 보안 담당…식별체계 구축·암호키 관리 기술 개발정부 2035년 한국형 저궤도 위성통신망 구축 추진…공공기관·위성통신 운영사 보안 수요 겨냥양자내성암호·양자키분배 연동 키 관리 기술 보유…2029년 말까지 원천기술 확보 목표드림시큐리티(203650)가 한국전자통",
      "forwarded_from": "",
      "document": "",
-     "views": "3.27K",
+     "views": "3.28K",
      "url": "https://t.me/YeouidoStory2/121582"
     },
     {
@@ -492,7 +472,7 @@
      "preview": "YouTube | 차량 급발진 상황 | Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.08K",
+     "views": "3.09K",
      "url": "https://t.me/YeouidoStory2/121581"
     },
     {
@@ -532,7 +512,7 @@
      "preview": "한국경제 | 정보보호 스타트업 디사일로…SV인베·산업은행서 투자 유치 [긱스] | 정보보호 스타트업 디사일로…SV인베·산업은행서 투자 유치 [긱스], 김주완 기자, 경제",
      "forwarded_from": "",
      "document": "",
-     "views": "3.07K",
+     "views": "3.08K",
      "url": "https://t.me/YeouidoStory2/121577"
     },
     {
@@ -564,36 +544,6 @@
      "document": "",
      "views": "3.27K",
      "url": "https://t.me/YeouidoStory2/121574"
-    },
-    {
-     "id": 121573,
-     "kst": "2026-12-24 10:20",
-     "text": "현재 어제 오늘 들리는 것으로는 폴더블 삼성 5종. 아이폰 3종?",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.34K",
-     "url": "https://t.me/YeouidoStory2/121573"
-    },
-    {
-     "id": 121572,
-     "kst": "2026-12-24 10:19",
-     "text": "알테오젠, 고용량 아일리아 ’신규 제형‘ 국제특허 출원\n’아일리아HD‘ 대비 향상된 제형 안전성, 부형제 선택폭 확대\nhttps://m.biospectator.com/view/news_view.php?varAtcId=30815",
-     "preview": "바이오스펙테이터 | 알테오젠, 고용량 아일리아 '신규 제형' 국제특허 출원 | 알테오젠(Alteogen)은 ‘아일리아HD(EYLEA HD, 성분명 애플리버셉트)’ 바이오시밀러 개발을 위한 신규 제형기술에 대해 국제특허(PCT)를 출원했다고 24",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.46K",
-     "url": "https://t.me/YeouidoStory2/121572"
-    },
-    {
-     "id": 121571,
-     "kst": "2026-12-24 10:12",
-     "text": "아이폰 이야기가 왜 벌써 나오는지......개플이 뭔 신작을 낼려고?",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.41K",
-     "url": "https://t.me/YeouidoStory2/121571"
     }
    ]
   },
@@ -607,11 +557,11 @@
     {
      "id": 55122,
      "kst": "2026-12-25 07:00",
-     "text": "📊\n헬스케어\n(+0.96%)\n헬스케어 ETF는 당일 +0.96%로 S&P500(+0.79%)을 웃돌았으나 1주 +2.1%·1개월 -1.8%로 시장에 뒤처졌고, 60개 중 56개 종목이 올라 상승 폭은 넓었습니다.\n섹터 전체를 설명할 약가·FDA 재료는 후보 뉴스에 없었고, VIX 14.8과 하이일드 스프레드 축소로 위험선호는 유지됐습니다.\n오늘은 10년물 금리(5.03%) 움직임과 LLY 등 개별 종목 거래량을 지켜볼 점입니다.\n1.\n건강보험사의 합의금 청구 가능성\n건강보험사가 뉴욕시 낙상 사고 치료비를 낸 경우 환자의 합의금 일부를 가져갈 수 있는지 다룬 기사입니다.\nfinchannel · 3시간 전\n2.\n향정신성 약물 FDA 승인 임박\n향정신성 약물이 FDA 승인에 가까워졌지만 엄격한 사용 제한이 남을 수 있다는 내용의 기사입니다.\nOregon Public Broadcasting - OPB · 5시간 전\n3.\n다중암 혈액검사 FDA 승인\n다중암 혈액검사가 FDA 승인을 받았으나 의사들은 신중할 것을 촉구하고 있다는 기사입니다.\nCT Insider · 6시간 전\n4.\n릴리 주가를 더 끌어올릴 요인은\n릴리는 미국에서 환자의 약 10명 중 1명에게만 도달하고 있다고 밝혔으며, 마운자로와 젭바운드는 9월 종료 3개월간 160억 달러 이상을 벌어 총매출 244억 달러 가운데 큰 비중을 차지했습니다.\n💡\n비만·당뇨 치료제의 환자 침투율이 아직 낮다는 점이 LLY의 성장 여력을 보는 헬스케어 투자자들의 관심 포인트입니다.\nYahoo Finance · 9시간 전 · LLY\n5.\n찰스리버 연구소, 나스닥 대비 수익률은\n찰스리버 연구소의 주가가 나스닥 지수 대비 어떤 수익률을 보이는지 다룬 기사입니다.\nYahoo Finance · 11시간 전 · CRL",
+     "text": "📈\n주식소리통 NEO by Bilanx Research\n오늘의 미장 섹터별 트래픽 (2026. 12. 25.)\n관심있는 섹터를 눌러보세요\n⤵️",
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "151",
+     "views": "182",
      "url": "https://t.me/davidstocknew/55122"
     },
     {
@@ -621,7 +571,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "143",
+     "views": "172",
      "url": "https://t.me/davidstocknew/55120"
     },
     {
@@ -631,7 +581,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "805",
+     "views": "811",
      "url": "https://t.me/davidstocknew/55119"
     },
     {
@@ -641,7 +591,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "957",
+     "views": "961",
      "url": "https://t.me/davidstocknew/55118"
     },
     {
@@ -651,7 +601,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "867",
+     "views": "871",
      "url": "https://t.me/davidstocknew/55117"
     },
     {
@@ -661,7 +611,7 @@
      "preview": "네이버 뉴스 | \"엔비디아 약세의 수혜자\"…'빅쇼트' 버리, 브로드컴 매수 공개 | 영화 '빅쇼트'의 실제 모델로 알려진 유명 투자자 마이클 버리가 미국 대형 반도체 기업 브로드컴 주식을 매수했다. 버리는 23일(현지시간) 자신의 블로그 '카산드라 언체인드'에서 브로드컴 투자 사실을 공개했다. 그는",
      "forwarded_from": "",
      "document": "",
-     "views": "995",
+     "views": "996",
      "url": "https://t.me/davidstocknew/55116"
     },
     {
@@ -728,7 +678,7 @@
   },
   "newszzang": {
    "name": "세모뉴",
-   "count": 7,
+   "count": 6,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-22 12:44",
    "latest_kst": "2026-12-24 14:40",
@@ -740,7 +690,7 @@
      "preview": "비즈트리뷴 | [미리 보는 CES 2027 ②] 삼성·LG 휴머노이드 경쟁 예고… 피지컬 AI 생태계 넓어진다 | 인공지능(AI)을 둘러싼 국내 전자업계 경쟁 무대가 가전과 모바일 기기를 넘어 로봇으로 확대되고 있다.삼성전자와 LG전자가 휴머노이드 개발에 속도를 내면서 로봇의 두뇌 역할을 하는 반도체부터 관절을 구성하...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.14K",
+     "views": "1.15K",
      "url": "https://t.me/newszzang/38038"
     },
     {
@@ -750,7 +700,7 @@
      "preview": "뉴시스 | [속보]이 대통령 \"기득권 저항·부당 압력에 주저하지 않고 국정과제 추진\" | [속보]이 대통령 \"기득권 저항·부당 압력에 주저하지 않고 국정과제 추진\"",
      "forwarded_from": "",
      "document": "",
-     "views": "1.2K",
+     "views": "1.21K",
      "url": "https://t.me/newszzang/38037"
     },
     {
@@ -760,7 +710,7 @@
      "preview": "의약뉴스 | 올루미언트, 다양한 부위 원형탈모 개선 | [의약뉴스] 릴리의 JAK 억제제 올루미언트(성분명 바리시티닙)가 다양한 부위의 원형탈모증에서 전반적으로 효과를 보였다는 연구 결과가 보고됐다.23일, Dermatology and Therapy에는 2023년 8월부터 2025년 3월...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.17K",
+     "views": "1.18K",
      "url": "https://t.me/newszzang/38036"
     },
     {
@@ -770,7 +720,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.13K",
+     "views": "1.14K",
      "url": "https://t.me/newszzang/38035"
     },
     {
@@ -780,7 +730,7 @@
      "preview": "X (formerly Twitter) | 大猫调研信息 (@dmjk001) on X | Optimus北美调研",
      "forwarded_from": "",
      "document": "",
-     "views": "961",
+     "views": "962",
      "url": "https://t.me/newszzang/38034"
     },
     {
@@ -792,16 +742,6 @@
      "document": "",
      "views": "1.15K",
      "url": "https://t.me/newszzang/38033"
-    },
-    {
-     "id": 38032,
-     "kst": "2026-12-24 10:09",
-     "text": "https://www.etnews.com/20261224000033",
-     "preview": "미래를 보는 창 - 전자신문 | 테슬라, 獨 공작기계사 EMAG 자산 인수 승인…로봇 부품 내재화 속도 | 독일 경쟁당국이 테슬라의 독일 정밀 공작기계 제조사 EMAG 그룹 일부 자산 인수를 최종 승인했다. 독일 당국이 해당 설비의 용도를 휴머노이드 로봇 부품 생산으로 공식 확인하면서 테슬라의 로봇 핵심 부품 내재화에 속도가 붙을 전망이다. 23일(현지시간) 독일 연방카르텔청과 로이터·dpa 통신 등 주요 외신에 따르면 연방카르텔청은 테슬라가 바덴뷔르템베르크주 잘라흐 소재 EMAG 그룹의 특정 자산을 인수하는 안건을 법정 심사 기한인 1개월 이내에",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.33K",
-     "url": "https://t.me/newszzang/38032"
     }
    ]
   },
@@ -819,7 +759,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "766",
+     "views": "780",
      "url": "https://t.me/triple_stock/17836"
     }
    ]
@@ -838,7 +778,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.14K",
+     "views": "1.15K",
      "url": "https://t.me/jeilstock/47895"
     },
     {
@@ -848,7 +788,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.09K",
+     "views": "1.1K",
      "url": "https://t.me/jeilstock/47894"
     },
     {
@@ -868,7 +808,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.36K",
+     "views": "1.37K",
      "url": "https://t.me/jeilstock/47892"
     },
     {
@@ -917,7 +857,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.85K",
+     "views": "2.88K",
      "url": "https://t.me/pharmbiohana/12440"
     },
     {
@@ -925,9 +865,9 @@
      "kst": "2026-12-24 17:55",
      "text": "2026.12.24 17:41:54\n기업명: 리가켐바이오(시가총액: 2조 3,590억) A141080\n보고서명: [기재정정]투자판단관련주요경영사항(임상시험계획승인신청)              (BCMA 항체약물 접합체(ADC) LCB43의 제 1a/1b상 임상시험 계획 승인 신청)\n* 임상명칭 : 재발성/불응성 다발성골수종 환자에서 LCB43의 안전성, 내약성 및 예비 효능을 평가하기 위한 최초 인체 대상, 제 1a/1b상 용량 증량 및 용량 확장 임상시험\n(A First-in-Human Phase 1a/1b, Dose Escalation and Dose Expansion Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of LCB43 in Patients with Relapsed/Refractory Multiple Myeloma)\n* 대상질환 : 재발성/불응성 다발성골수종\n* 임상단계 : 제 1a/1b상 임상시험\n* 승인기관 : - 미국 식품의약국 (FDA)\n- 캐나다 보건부 (Health Canada)\n* 임상국가 : 미국, 캐나다, 브라질 및 유럽(프랑스, 그리스, 노르웨이) (예정)\n* 시험목적 : 제 1a상 (용량 증량 단계)\n- 안전성, 내약성, 약동학(PK), 약력학(PD), 면역원성 및 예비효능을 평가하기 위한 LCB43의 용량 증량 및 backfill 코호트로 구성\n- 1차 목적: 최대내약용량(MTD)을 결정하고 권장 제2상 용량(RP2D)을 선정하며, LCB43 단독요법의 안전성과 내약성을 평가\n제 1b상 (용량 확장 단계)\n- 권장 제2상 용량에서 BCMA 표적치료 전력에 따라 구분된 2개 확장 코호트로 구성\n- 1차 목적: 권장 용량에서의 안전성 및 내약성을 평가하고, IMWG 반응기준에 따른 임상활성(ORR)을 평가\n* 임상방법 : LCB43의 안전성 및 내약성, 약동학적 특성, 및 예비 효능(항종양 활성)을 평가하기 위한 최초 인체 대상, 공개, 다기관, 제 1a/1b상 임상시험으로, 제 1a상 용량 증량 및 backfill 코호트를 통한 권장 제2상 용량(RP2D) 결정과 제 1b상 2개 코호트(BCMA 표적치료 경험군 / 미경험군) 용량 확장으로 구성됨. LCB43은 4주 간격(Q4W) 정맥투여.\n* 기타투자판단 관련사항\n- 상기 신청일 및 사실발생(확인)일은 미국 임상시험계획 승인 신청 기준이며, 사실발생(확인)일은 미국 FDA로부터 임상시험계획서 제출을 확인 받은 날짜임. (한국 시간 기준이며, 미국 동부 시간 기준 제출일은 2026년 12월 18일임)\n- 당사는 2026년 12월 24일(한국 시간 기준) 캐나다 보건부(Health Canada)에 LCB43의 제 1a/1b상 임상시험계획 승인 신청서 제출이 완료되었음을 확인함. (미국 동부 시간 기준 제출일은 2026년 12월 23일임) 임상시험 관련 주요내용은 기공시한 내용과 동일함.\n- 유럽 및 브라질 임상시험계획 승인 신청 시 본 공시를 정정하여 제출 예정.\n- 추후 임상시험계획 승인 시 관련 공시를 즉시 제출 예정.\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900860\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/141080",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "AWAKE - 실시간 주식 공시 정리채널",
      "document": "",
-     "views": "3.35K",
+     "views": "3.37K",
      "url": "https://t.me/pharmbiohana/12439"
     },
     {
@@ -935,9 +875,9 @@
      "kst": "2026-12-24 17:53",
      "text": "2026.12.24 16:39:13\n기업명: 삼천당제약(시가총액: 4조 4,733억) A000250\n보고서명: 주요사항보고서(신주인수권부사채권발행결정)\n발행금액 : 70억(전체대비 : 0.16%)\n발행방법 : 사모\\행사가액 : 191,265원(현재가 : 190,200원)\n최저조정 : -\n표면이율 : 0.0%\n만기이율 : 1.0%\n납입일자 : 2027-01-22\n행사시작 : 2028-01-23\n행사종료 : 2029-12-22\n* 투자자\n㈜메리디안원자산운용\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/000250",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "AWAKE - 실시간 주식 공시 정리채널",
      "document": "",
-     "views": "2.76K",
+     "views": "2.78K",
      "url": "https://t.me/pharmbiohana/12438"
     },
     {
@@ -945,9 +885,9 @@
      "kst": "2026-12-24 15:30",
      "text": "",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "한양증권 제약/바이오 오병용",
      "document": "",
-     "views": "3.74K",
+     "views": "3.75K",
      "url": "https://t.me/pharmbiohana/12437"
     },
     {
@@ -955,7 +895,7 @@
      "kst": "2026-12-24 12:01",
      "text": ".\n※ 토모큐브는 11분10초부터\nhttps://youtu.be/1AURdrq1aG0?si=pozCYCIZCEQIa-S9\n#토모큐브",
      "preview": "YouTube | [다큐S프라임] 홀로그램, 빛으로 읽어내다 | 홀로그램은 우리 일상 깊숙이 들어와 있습니다. 하지만 우리가 일상에서 만나는 그 빛의 마법 너머, 과학의 세계에서는 전혀 다른 차원의 홀로그램 혁명이 일어나고 있습니다. 사람의 얼굴을 알아보는 센서가 되고, 살아있는 세포 속을 들여다보는 눈이 되어 가고 있었죠. 빛으로 보여주던 시대에서, 빛으로 읽어내는 시대로! 그 변화의 현장을 따라갑니다. YTN 홍종현  hjh1229@ytn.co.kr ========…",
-     "forwarded_from": "",
+     "forwarded_from": "상장기업 수사대 ☎️",
      "document": "",
      "views": "4.24K",
      "url": "https://t.me/pharmbiohana/12436"
