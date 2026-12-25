@@ -1,6 +1,6 @@
 {
- "generated_at_kst": "2026-12-25 21:38:01",
- "window_start_kst": "2026-12-24 15:30",
+ "generated_at_kst": "2026-12-26 01:52:38",
+ "window_start_kst": "2026-12-25 03:52",
  "trigger": "schedule",
  "nq_futures": {
   "price": 28272.5,
@@ -11,7 +11,7 @@
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 9,
+   "count": 3,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 12:54",
    "latest_kst": "2026-12-25 19:57",
@@ -23,7 +23,7 @@
      "preview": "한국경제 | AI 셜로킹 공포…\"오픈AI가 제품 다 죽였다\" | AI 셜로킹 공포…\"오픈AI가 제품 다 죽였다\", 범용 AI가 성능 끌어올리면서 스타트업들 사업 기반 '흔들'",
      "forwarded_from": "",
      "document": "",
-     "views": "3.43K",
+     "views": "5.81K",
      "url": "https://t.me/FastStockNews/129966"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "10.2K",
+     "views": "11.4K",
      "url": "https://t.me/FastStockNews/129965"
     },
     {
@@ -43,74 +43,14 @@
      "preview": "네이버 뉴스 | 뉴욕증시, '산타 랠리' 기대감 속 일제히 상승 마감 | ▲ 크리스마스 이브를 맞은 뉴욕증권거래소 현지시간 24일 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했습니다. 미·중 무역휴전 6개월 연장에 따른 낙관론이 이어진 데다 기술주가 강세를 보이면서 상승세",
      "forwarded_from": "",
      "document": "",
-     "views": "10.3K",
+     "views": "11.5K",
      "url": "https://t.me/FastStockNews/129964"
-    },
-    {
-     "id": 129963,
-     "kst": "2026-12-24 19:50",
-     "text": "📌\n[김과장 네프콘]\n공공 AI 에이전트 시장 장악 후, 민간 시장 공략 본격화\n와이즈넛은 2026년 상반기 조달청 디지털서비스몰 AI 에이전트 분야에서 71.5%의 점유율로 1위를 기록하며 경쟁력을 입증했습니다.\n공공시장에서 검증된 기술력과 고객 네트워크를 기반으로 금융·제조 등 민간시장까지 사업 영역을 확대하며 새로운 성장동력을 확보하고 있습니다.\n1. 공공 AI 에이전트 조달시장 점유율 71.5% 장악\n2. 2026년 3분기 누적 AI 에이전트 매출액 전년 동기 대비 약 3.4배 성장\n3. 공공기관에서 검증된 AI 기술력으로 민간 AX 시장 공략을 본격화\n4. 2000년 설립 이후 26년간 축적한 사업 경험과 6,500개 이상의 고객사를 확보\n5. 보안 최적화 폐쇄망 기반의 보안 특화 AI 시스템 구축이 가능\n6. AI 에이전트 구축부터 운영까지 지원하는 자체 AI 통합 플랫폼을 보유\n관련 내용이 궁금하신 분들은 아래 링크를 통해 확인해 주세요\n👇\n👇\nhttps://contents.premium.naver.com/faststocknews/stock/contents/261223161826606wi",
-     "preview": "Naver | 공공 AI 에이전트 시장 장악 후, 민간 시장 공략 본격화 | 안녕하세요  김과장입니다. 최근 인공지능 산업의 흐름을 살펴보면 단순히 질문에 답변하는 생성형 AI를 넘어 스스로 판단하고 업무를 수행하는 ‘AI 에이전트(AI Agent)’ 시대가 열리고 있습니다. 챗GPT의 등장이 인공지능의 대중화를 이끌었다면, 앞으로는 AI가 기",
-     "forwarded_from": "",
-     "document": "",
-     "views": "13.1K",
-     "url": "https://t.me/FastStockNews/129963"
-    },
-    {
-     "id": 129962,
-     "kst": "2026-12-24 16:43",
-     "text": "✅\n이녹스리튬, 고순도 수산화리튬 공급…고객사 삼성SDI 유력  https://www.thelec.kr/news/articleView.html?idxno=67363",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "14.8K",
-     "url": "https://t.me/FastStockNews/129962"
-    },
-    {
-     "id": 129961,
-     "kst": "2026-12-24 16:42",
-     "text": "✅\n이녹스리튬, 고순도 수산화리튬 공급…고객사 삼성SDI 유력\nhttps://www.thelec.kr/news/articleView.html?idxno=67363",
-     "preview": "디일렉(THE ELEC) | 이녹스리튬, 고순도 수산화리튬 공급…고객사 삼성SDI 유력 - 디일렉(THE ELEC) | 이녹스리튬이 국내 주요 배터리 기업에 고순도 수산화리튬 양산품을 공급한다. 고객사명은 공개하지 않았지만 삼성SDI가 유력하다.이녹스리튬은 고객사로부터 최종 품질",
-     "forwarded_from": "",
-     "document": "",
-     "views": "13.9K",
-     "url": "https://t.me/FastStockNews/129961"
-    },
-    {
-     "id": 129960,
-     "kst": "2026-12-24 16:17",
-     "text": "공유는 맘껏~자유롭게~~\n링크도 지인분들께 같이 공유해주시면 감사\n❤️\n✅\n링크:\nt.me/faststocknews",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "13.2K",
-     "url": "https://t.me/FastStockNews/129960"
-    },
-    {
-     "id": 129959,
-     "kst": "2026-12-24 16:00",
-     "text": "✅\n삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가\n에스앤에스텍, 파티클 줄이려 제조 공정과 장비 부품 변경\n내년 첫 양산 매출 유력\n日호야 의존도 90% 넘는 삼성, 추가 물량 확보 절실\nhttps://www.thelec.kr/news/articleView.html?idxno=67390",
-     "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
-     "forwarded_from": "",
-     "document": "",
-     "views": "12.3K",
-     "url": "https://t.me/FastStockNews/129959"
-    },
-    {
-     "id": 129958,
-     "kst": "2026-12-24 15:57",
-     "text": "오름테라퓨틱(475830)\n주식등의대량보유상황보고서\n📌\n보고자\n이름 : 삼성자산운용\n관계 : 금융기관 | 주주\n📌\n변동\n지분변동 : +5.02 %p ▲\n지분비율 : 0 % → 5.02 %\n변동주식 : +117 만주\n📌\n참고\n총보유액 : 204 억원(현재가 17,410 원)\n변동일자 : 2026-12-22\n보유목적 : 단순투자\n보고사유 : 매매로 인한 신규보고의무 발생\n📌\n거래요약\nㆍ 삼성자산운용\n(2026-12-22)\n└ 신규보고 : 1건 | +117 만주\n└ 기타 : 2건 | +5,610주\n※ 현재가 : 17,410 원\n※ 시총 : 3,791 억원\n※ 2026-12-24 15:57:22\n공시 원문 보기",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.8K",
-     "url": "https://t.me/FastStockNews/129958"
     }
    ]
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 6,
+   "count": 1,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 11:15",
    "latest_kst": "2026-12-25 08:40",
@@ -122,64 +62,14 @@
      "preview": "매일경제 | “다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목 - 매일경제 | “기업 출산 보너스·혼인 증가 덕분”",
      "forwarded_from": "",
      "document": "",
-     "views": "3.37K",
+     "views": "3.67K",
      "url": "https://t.me/YeouidoStory2/121599"
-    },
-    {
-     "id": 121598,
-     "kst": "2026-12-24 20:43",
-     "text": "\"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다\n내수 절벽에…中서 자동차 판매, 12년전으로 후퇴\n승용차 판매량, 작년대비 22% 뚝\n\"3년 뒤 교체주기 와야 수요 회복\"\nhttps://www.hankyung.com/article/2026122413611",
-     "preview": "한국경제 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다, 내수 절벽에…中서 자동차 판매, 12년전으로 후퇴 승용차 판매량, 작년대비 22% 뚝 \"3년 뒤 교체주기 와야 수요 회복\"",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.64K",
-     "url": "https://t.me/YeouidoStory2/121598"
-    },
-    {
-     "id": 121597,
-     "kst": "2026-12-24 20:23",
-     "text": "오늘 삼천당제약이 전환사채 발행 공시가 있었는데..잡주들은  연휴 장끝나고 이럴때 하드라....\n투자는 안하면  본전은 함.\n개천당제약 상세리포트\nhttps://yeouidonews.com/s/29MJck9U4pt4T0r8P9D5Hw\nyeouidonews.com\n상세리포트 알고리즘 업데이트중이라 1월달 부터 서비스 예정입니다.",
-     "preview": "여의도뉴스서비스 | 삼천당제약 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.8K",
-     "url": "https://t.me/YeouidoStory2/121597"
-    },
-    {
-     "id": 121596,
-     "kst": "2026-12-24 15:56",
-     "text": "삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가\nhttps://www.thelec.kr/news/articleView.html?idxno=67390",
-     "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
-     "forwarded_from": "",
-     "document": "",
-     "views": "5.08K",
-     "url": "https://t.me/YeouidoStory2/121596"
-    },
-    {
-     "id": 121593,
-     "kst": "2026-12-24 15:51",
-     "text": "",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "20261224코스닥거래량.pdf",
-     "views": "4.57K",
-     "url": "https://t.me/YeouidoStory2/121593"
-    },
-    {
-     "id": 121592,
-     "kst": "2026-12-24 15:41",
-     "text": "▶️\n광고. 제휴문의\nhttps://yeouidonews.com/contact/\n▶️\n전문가를 위한 기업분석서비스\nhttps://yeouidonews.com/\n<12월 24일 보고서‧기사‧특징주>\n▶️\n보고서\n티앤엘 : 계단식 성장의 정석(IBK)\nhttps://zrr.kr/5hi1zJ\n제이투케이바이오 : K-뷰티 호황으로 소재도 호황\nhttps://www.iprovest.com/upload/research/report/cominf/20261224/20261224-제이투케이바이오.pdf\nBDC 인사이트 vol.4 : BDC 세제 국회 통과, 2027년이 공모 BDC 원년(신한)\nhttp://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355659\n▶️\n기사\n뉴욕증시, 물가 압박 딛고 기술주 반등⋯다우 5만선 회복 [종합]\nhttps://www.etoday.co.kr/news/view/2664858?trc=main_market_lnews\n美, 中·러 변압기 수입 금지 추진…韓전력기기 반사이익 볼까\nhttps://n.news.naver.com/mnews/article/018/0006430378\n[단독] AI 에이전트, 반도체 불량 원인 찾아낸다…구글·마이크론, 검증형 AI 개발\nhttps://www.bizwnews.com/news/articleView.html?idxno=156385\nHT로보틱스, 휴머노이드 부품 공급 본격화…4분기 매출 50억 목표\nhttps://www.etoday.co.kr/news/view/2664759?trc=ir_news\n알테오젠, 고용량 아일리아 시장 정조준…제형 특허 추가 출원\nhttps://www.edaily.co.kr/News/Read?newsId=02837206645681800&mediaCodeNo=257\n프레스티지바이오파마IDC, 'PBP1710' 국제학술지 게재…\"항암 효과 개선 가능성 확인\"\nhttp://www.newsprime.co.kr/news/article.html?no=760620\n비에이치, '글로벌 휴머노이드 TOP 3' 확보…'로봇 핵심' 무선충전에 손가락·관절까지 '선점\nhttps://www.newsprime.co.kr/news/article/?no=760593&sec_no=56\n온누리상품권 역대 최대 6.1조원 판매...2027년 전통시장 소비혜택 최대 15%로 확대\nhttps://www.korea.kr/briefing/pressReleaseView.do?newsId=156795301&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=\n아이컴포넌트, 日·中 페로브스카이트 기업과 본격 협력…\"제품 검증 단계 확대\"\nhttp://www.newsprime.co.kr/news/article.html?no=760628\n“1.6조 청구에도 램프사업 판다”…현대모비스, 로봇·전장으로 체질 바꾼다\nhttps://www.mk.co.kr/news/stock/12241936\n로켓랩, 우주 연료 보급 시대 연다…나사 액체산소 실험 위성 발사 성공\nhttps://www.jemin.com/news/articleView.html?idxno=854711\n지슨, AI 해킹 시대 무선백도어 막는 제품 나라장터 종합쇼핑몰 '1호' 등록…공공시장 확대\nhttps://www.newsprime.co.kr/news/article/?no=760640\n韓 ‘모두의 AI’가 美에 던진 경고…“AI 접근성 높여야”\nhttps://www.edaily.co.kr/News/Read?newsId=03004486645681800&mediaCodeNo=257\nNHN KCP,, 블록체인 기반 쿠폰 토큰화 기술 특허 등록\nhttps://www.edaily.co.kr/News/Read?newsId=03053686645681800&mediaCodeNo=257\n알테오젠, 고용량 아일리아 ’신규 제형‘ 국제특허 출원\nhttps://m.biospectator.com/view/news_view.php?varAtcId=30815\n미코 “계열사 NEM, 올해 신규 수주 약 1조 8600억원… 창립 이래 최대”\nhttps://v.daum.net/v/20261224100834223?sicode=01\n에스비비테크, 휴머노이드 로봇손 감속기 고객사 평가통과 \"2차 개발개시\"\nhttps://www.datatooza.com/article/202612221625485228afd33d0cda_80\n정보보호 스타트업 디사일로…SV인베·산업은행서 투자 유치 [긱스]\nhttps://www.hankyung.com/article/2024032710151\nSV인베 산업은행이 투자한 디사일로 완전동형암호  국제표준 체택\nhttps://www.market-ink.co.kr/news/articleView.html?idxno=17528\n“로봇 4백대, 24시간 설거지 연습”…미 기업의 대규모 로봇 훈련 시설 [잇슈 SNS]\nhttps://n.news.naver.com/articl",
-     "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.99K",
-     "url": "https://t.me/YeouidoStory2/121592"
     }
    ]
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 6,
+   "count": 2,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 08:12",
    "latest_kst": "2026-12-25 07:00",
@@ -191,7 +81,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "860",
+     "views": "924",
      "url": "https://t.me/davidstocknew/55122"
     },
     {
@@ -201,48 +91,8 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "802",
+     "views": "859",
      "url": "https://t.me/davidstocknew/55120"
-    },
-    {
-     "id": 55119,
-     "kst": "2026-12-24 18:01",
-     "text": "",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.07K",
-     "url": "https://t.me/davidstocknew/55119"
-    },
-    {
-     "id": 55118,
-     "kst": "2026-12-24 16:42",
-     "text": "휴머노이드 로봇 시장 전망 | 2027년 상용화 검증과 산업 재편 본격화\n2026.12.24 기준 | 국내 주요 기사 종합\n•\n2027년은 휴머노이드의 실질적인 상용화 검증이 본격화되는 시기.\n제조·물류 현장 투입 비중이 현재 20% 미만에서 2027년 약 25%로 확대될 전망.\n•\n중국 휴머노이드 업계는 투자 위축과 수익성 부진으로 구조조정 가능성 확대.\n업계 일각에서는 2027년 중국 기업 최대 절반이 파산할 수 있다는 경고도 제기.\n•\n글로벌 휴머노이드 연간 출하량은 2030년 89만~120만 대 수준으로 성장할 전망.\n골드만삭스와 뱅크오브아메리카의 추정치로, 장기 성장 기대는 유지되지만 전망치 간 차이도 존재.\n•\n2027년부터 제조·물류·자동차 산업이 핵심 수요처로 부상할 전망.\n단순 시연을 넘어 작업 정확도, 가동률, 비용 절감 효과가 도입 확대의 관건.\n•\n로봇손·액추에이터·센서 등 정밀부품의 중요성 확대.\n액추에이터가 휴머노이드 제조원가의 약 50~60%를 차지해 부품 성능과 원가 경쟁력이 상용화의 핵심 변수로 부각.\n•\n삼성전자·LG전자·현대차 등 국내 대기업의 휴머노이드 사업 경쟁 가속화 전망.\nCES 2027을 계기로 차세대 제품과 실제 산업현장 적용 전략이 주요 관전 요소.\n•\n금융시장에서는 출하량 확대 기대보다 실제 수주와 수익성에 따른 기업별 차별화가 심화될 가능성.\n로봇 도입 비용 회수 기간과 반복 매출 확보 여부가 주요 평가 기준으로 부상.",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.09K",
-     "url": "https://t.me/davidstocknew/55118"
-    },
-    {
-     "id": 55117,
-     "kst": "2026-12-24 16:41",
-     "text": "미국·중국 휴머노이드 선도기업 | 양산·AI 학습·시장 확장 경쟁\n2026.12.24 기준 | 국내 주요 기사 종합\n•\n미국 테슬라는 휴머노이드 옵티머스의 대량생산에 필요한 핵심부품 제조 역량 내재화에 속도.\n12월 23일 독일 경쟁당국이 정밀 공작기계 업체 EMAG의 일부 자산 인수를 승인했으며, 고정밀 생산설비와 지식재산권, 인력 등을 확보해 로봇 구동부품 제조 역량을 강화할 계획.\n•\n테슬라의 EMAG 인수는 옵티머스 양산 과정에서 정밀 기어와 액추에이터 생산의 병목을 해결하기 위한 전략으로 해석.\n다만 인수 금액과 거래 완료 시점은 공개되지 않았으며, 실제 생산능력 확대와 원가 절감 효과를 확인할 필요.\n•\n미국 피규어AI는 12월 22일 휴머노이드 400대를 활용하는 대규모 실세계 강화학습 시설 '더 루프(The Loop)'를 공개.\n로봇들이 실제 주방 환경에서 식기 정리와 식기세척기 사용을 반복하며 작업 데이터를 축적하는 방식으로, 가정용 휴머노이드 상용화를 위한 학습 인프라를 구축.\n•\n피규어AI는 로봇 400대의 성공·실패 데이터를 약 5분마다 통합하고 개선된 AI 모델을 전체 로봇에 배포하는 집단학습 체계를 도입.\n개별 로봇의 경험을 다른 로봇과 공유함으로써 학습 속도를 높이려는 전략이며, 향후 로봇의 작업 정확도와 범용성 개선 여부가 핵심 평가 기준.\n•\n중국 애지봇은 2026년 3분기 글로벌 휴머노이드 출하량 기준 28.8%의 시장점유율로 선두를 유지.\n유니트리 26.1%, 유비테크 19.8% 등 중국 기업들이 초기 출하 시장을 주도하고 있으며, 미국 기업들이 기술 고도화에 집중하는 동안 중국 기업들은 제품 공급과 사용처 확대에 적극적으로 나서는 모습.\n•\n애지봇은 국내 아이엘그룹과 협력해 2027년 1분기 Q1·T1 플랫폼 기반 소비자용 로봇을 한국에 출시할 계획.\n기존 산업용 휴머노이드 공급과 개념검증(PoC)에서 가정용 제품 판매로 사업영역을 확대하며, 판매망과 서비스센터를 활용해 국내 시장 진입을 추진.",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "973",
-     "url": "https://t.me/davidstocknew/55117"
-    },
-    {
-     "id": 55116,
-     "kst": "2026-12-24 15:39",
-     "text": "\"엔비디아 약세의 수혜자\"…'빅쇼트' 버리, 브로드컴 매수 공개\nhttps://n.news.naver.com/article/421/0009364242\nhttps://t.me/davidstocknew\n주식소리통",
-     "preview": "네이버 뉴스 | \"엔비디아 약세의 수혜자\"…'빅쇼트' 버리, 브로드컴 매수 공개 | 영화 '빅쇼트'의 실제 모델로 알려진 유명 투자자 마이클 버리가 미국 대형 반도체 기업 브로드컴 주식을 매수했다. 버리는 23일(현지시간) 자신의 블로그 '카산드라 언체인드'에서 브로드컴 투자 사실을 공개했다. 그는",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.08K",
-     "url": "https://t.me/davidstocknew/55116"
     }
    ]
   },
@@ -256,85 +106,23 @@
   },
   "triple_stock": {
    "name": "테크밸리 Insight",
-   "count": 1,
+   "count": 0,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-18 11:00",
-   "latest_kst": "2026-12-24 23:18",
-   "posts": [
-    {
-     "id": 17836,
-     "kst": "2026-12-24 23:18",
-     "text": "AI era를 구분하면,\nAI Training era\nAI Inference era\nAI Agentic era\n를 현재 지나오고 있는데, 현재 마켓은 메모리 산업의 실적과 주주환원 vs 데이터센터 민주당 규제, 버블논쟁에만 집중되어 있는 것 같습니다.\n더 중요한 지점은 투자가들이 이 긴 여정에서 다음 AI era가 무엇이 될 것인지에 대해서는 큰 고민을 하지 않는 것으로 보여집니다. 기술주들의 기술 사이클에 대해서는 오히려 논쟁이 없어보입니다. 이 역시 하반기 마켓의 반도체 주식들의 변동성 피로가 시선을 짧게 만들기 때문입니다.\n시간지평을 더 넓혀 향후 AI 산업과 향후 메모리 산업에서 앞으로 이슈가 될 것은 다음 AI era가 무엇인지 생각해보는 일입니다.\nPersistent AI agent era\nContinual AI\nera\n현재 AI산업 핵심 인프라인 메모리, 스토리지 기업들은 지속학습 시대를 미리 준비하고 있습니다. 현재 시장이 가격화하지 않는 것은 \"어떤 시대\"가 다음에 오는지, 새로운 기술주로서 메모리 업체들에게 다음 기술 사이클은 어떻게 이어질지에 대한 토론입니다. 향후, 이에 대해서 투자자들이 관심가지게 될 가능성이 높다고 보입니다.\n기업들은 지속학습 시대를 겨냥합니다. 그리고 이에 맞춘 AI 메모리 아키텍쳐의 변화 (HBF, SCM, CXL, 3D DRAM(zHBM & vHBM), PIM 등) 각 메모리 및 스토리지 업체들이 신제품을 개발하고 있는 상황입니다. 또한, 모든 기업들이 마찬가지지만, SK하이닉스는 가장 노골적으로 Tiered Memory architecture를 이야기하고 있습니다. 그리고 고객들 입장에서 지속가능한 컴퓨팅 자본지출을 위해 필요한 것은 지출금액 대비 토큰 효율성이고, 이에 맞춘 제품들이 위 제시된 아키텍쳐들입니다.\n관련 힌트는 SALP의 주주서한 보고서, 마이크론의 실적발표에서도 나타납니다.\nPersistent AI는 현재 기업들이 신속하게 출시하고 있는, 우리가 임무를 맡긴 Agent들이 상시 24시간 움직이는 것이고, SALP의 주주서한, MU의 어닝콜은 움직이는 컴퓨팅인 (Moving Computing) 로보틱스 다이내믹의 메모리 활용률을 지목했습니다. (SALP 주주서한, 마이크론 실적발표 콜에서 강조한 점)\nAI 투자자들은 지금 무엇을 가격화하고있나요? 기술주식들의 실적과 주주환원 외에 새로운 기술발전과 다음 AI era에 대한 고민이 필요한 지점입니다.\n앞으로 화두가 될 지점이라고 생각합니다.",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.24K",
-     "url": "https://t.me/triple_stock/17836"
-    }
-   ]
+   "latest_kst": null,
+   "posts": []
   },
   "jeilstock": {
    "name": "이지스스트레티지 리서치",
-   "count": 5,
+   "count": 0,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-23 15:17",
-   "latest_kst": "2026-12-24 18:00",
-   "posts": [
-    {
-     "id": 47895,
-     "kst": "2026-12-24 18:00",
-     "text": "✅\n한국증시 업종/섹터별 52주 신고가 종목 리스트\n(2026년 12월 24일 KRX 정규장 마감가 기준)\nhttps://t.me/jeilstock\n🔐\n정보보안\n엔키화이트햇(신규상장), 지니언스, 안랩, 이글루, 윈스테크넷, 파이오링크\n🚗\n자동차/부품\n네오오토\n🧬\nAI바이오/유전체\n엠비디(신규상장)\n🤖\n로봇\n에이엘로봇(신규상장)\n💊\n제약/바이오\nSK디스커버리\n🏢\n지주사\nBGF, 농심홀딩스\n🗳️\n한동훈 정치 테마\n태양금속\n🏗️\n건설/플랜트\nIPARK현대산업개발\n🛢️\n정유/화학\n한국알콜, 원풍\n📌\n기타\n슈프리마, 아이오케이이엔엠, 이엘씨, 방림, 나우IB",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.49K",
-     "url": "https://t.me/jeilstock/47895"
-    },
-    {
-     "id": 47894,
-     "kst": "2026-12-24 18:00",
-     "text": "✅\n한국증시 업종/섹터별 정배열 종목 리스트\n(2026년 12월 24일 KRX 정규장 마감가 기준)\nhttps://t.me/jeilstock\n🔐\n정보보안\n지니언스, 안랩, 라온시큐어, 이글루, 파수AI, 윈스테크넷, 파이오링크, 인스피언\n💻\nAI 인프라/IT서비스\nLG씨엔에스, 삼성에스디에스, 오파스넷, 에스넷\n🚀\n우주항공\n미래에셋벤처투자, AP위성, 에이치브이엠, 컨텍\n🚗\n자동차/부품\n현대글로비스, 네오오토, 알멕\n🤖\n로봇\n한라캐스트, 한국피아이엠, 아진엑스텍\n📡\n통신장비\nRFHIC, LIG아큐버, 오이솔루션, 케이엠더블유\n🧬\nAI바이오/유전체\n지씨지놈, 프로티나, 마크로젠, 큐리오시스\n💾\n반도체\n엑시콘, 케이씨텍, 와이씨, 유니퀘스트\n🏦\n금융/증권\nSV인베스트먼트, 메리츠금융지주, 다올투자증권\n💳\nAI 에이전트/핀테크\nNHN, 카페24\n📱\n스마트폰 부품\n제이앤티씨, 나무가\n🏢\n지주사\n하림지주, 한미사이언스, F&F홀딩스\n💊\n제약/바이오\nSK디스커버리, 나노엔텍, 비보존 제약\n🚚\n운송/물류\nHMM\n🏭\n디스플레이/전자장비\n와이제이링크\n🗳️\n한동훈 정치 테마\n태양금속\n🏗️\n건설/플랜트\nIPARK현대산업개발\n📌\n기타\n씨메스로보틱스, 천일고속, MH머트리얼즈, RF시스템즈, 삼천리, 슈프리마, 덴티움, 일신방직, 한국알콜",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.42K",
-     "url": "https://t.me/jeilstock/47894"
-    },
-    {
-     "id": 47893,
-     "kst": "2026-12-24 16:32",
-     "text": "오늘 미국증시는 성탄절 전야로 조기 폐장(현지 13시, 한국시간 25일 새벽 3시)합니다.\n내일은 한국, 미국, 유럽, 대만, 홍콩 증시가 모두 성탄절로 휴장합니다.\n구독자 여러분 모두 따뜻하고 즐거운 성탄절 연휴 보내세요!\n🎄",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.81K",
-     "url": "https://t.me/jeilstock/47893"
-    },
-    {
-     "id": 47892,
-     "kst": "2026-12-24 16:27",
-     "text": "2026년 주식시장 배당/폐장일, 2027년 개장일 안내\n·12/25(금) 성탄절 휴장\n·12/28(월) 배당 마지막 매수일·대주주 판정 매도 마감 (오후 8시까지)\n·12/29(화) 배당락일\n·12/30(수) 폐장일\n·12/31(목) 연말 휴장\n·1/1(금) 신정 휴장\n·1/4(월) 개장일 (오전 10시 개장)\n※ 배당 날짜는 배당기준일이 12월 말인 기업 기준이며, 기준일을 따로 정하는 기업은 공시 확인 필요\nhttps://hibulls.com/?page_id=101&uid=982&mod=document&pageid=1\nhttps://naver.me/Gfr90MVG",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.55K",
-     "url": "https://t.me/jeilstock/47892"
-    },
-    {
-     "id": 47891,
-     "kst": "2026-12-24 16:26",
-     "text": "[12.24] 증시 마감시황 및 오늘의 특징주\nhttps://hibulls.com/?p=91331\nhttps://naver.me/FqIFnSiC",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.46K",
-     "url": "https://t.me/jeilstock/47891"
-    }
-   ]
+   "latest_kst": null,
+   "posts": []
   },
   "pharmbiohana": {
    "name": "원리버(제약/바이오)",
-   "count": 5,
+   "count": 1,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-22 17:44",
    "latest_kst": "2026-12-25 15:16",
@@ -346,53 +134,15 @@
      "preview": "Businesswire | PeptiDream Announces Expansion of PDPS ® Technology Transfer Partnership with Lilly | Expanded agreement builds on the original 2016 PDPS technology transfer agreement between PeptiDream and Eli Lilly",
      "forwarded_from": "",
      "document": "",
-     "views": "2.83K",
+     "views": "3.23K",
      "url": "https://t.me/pharmbiohana/12441"
-    },
-    {
-     "id": 12440,
-     "kst": "2026-12-24 20:27",
-     "text": "메리 크리스마스!\n🎄",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.25K",
-     "url": "https://t.me/pharmbiohana/12440"
-    },
-    {
-     "id": 12439,
-     "kst": "2026-12-24 17:55",
-     "text": "2026.12.24 17:41:54\n기업명: 리가켐바이오(시가총액: 2조 3,590억) A141080\n보고서명: [기재정정]투자판단관련주요경영사항(임상시험계획승인신청)              (BCMA 항체약물 접합체(ADC) LCB43의 제 1a/1b상 임상시험 계획 승인 신청)\n* 임상명칭 : 재발성/불응성 다발성골수종 환자에서 LCB43의 안전성, 내약성 및 예비 효능을 평가하기 위한 최초 인체 대상, 제 1a/1b상 용량 증량 및 용량 확장 임상시험\n(A First-in-Human Phase 1a/1b, Dose Escalation and Dose Expansion Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of LCB43 in Patients with Relapsed/Refractory Multiple Myeloma)\n* 대상질환 : 재발성/불응성 다발성골수종\n* 임상단계 : 제 1a/1b상 임상시험\n* 승인기관 : - 미국 식품의약국 (FDA)\n- 캐나다 보건부 (Health Canada)\n* 임상국가 : 미국, 캐나다, 브라질 및 유럽(프랑스, 그리스, 노르웨이) (예정)\n* 시험목적 : 제 1a상 (용량 증량 단계)\n- 안전성, 내약성, 약동학(PK), 약력학(PD), 면역원성 및 예비효능을 평가하기 위한 LCB43의 용량 증량 및 backfill 코호트로 구성\n- 1차 목적: 최대내약용량(MTD)을 결정하고 권장 제2상 용량(RP2D)을 선정하며, LCB43 단독요법의 안전성과 내약성을 평가\n제 1b상 (용량 확장 단계)\n- 권장 제2상 용량에서 BCMA 표적치료 전력에 따라 구분된 2개 확장 코호트로 구성\n- 1차 목적: 권장 용량에서의 안전성 및 내약성을 평가하고, IMWG 반응기준에 따른 임상활성(ORR)을 평가\n* 임상방법 : LCB43의 안전성 및 내약성, 약동학적 특성, 및 예비 효능(항종양 활성)을 평가하기 위한 최초 인체 대상, 공개, 다기관, 제 1a/1b상 임상시험으로, 제 1a상 용량 증량 및 backfill 코호트를 통한 권장 제2상 용량(RP2D) 결정과 제 1b상 2개 코호트(BCMA 표적치료 경험군 / 미경험군) 용량 확장으로 구성됨. LCB43은 4주 간격(Q4W) 정맥투여.\n* 기타투자판단 관련사항\n- 상기 신청일 및 사실발생(확인)일은 미국 임상시험계획 승인 신청 기준이며, 사실발생(확인)일은 미국 FDA로부터 임상시험계획서 제출을 확인 받은 날짜임. (한국 시간 기준이며, 미국 동부 시간 기준 제출일은 2026년 12월 18일임)\n- 당사는 2026년 12월 24일(한국 시간 기준) 캐나다 보건부(Health Canada)에 LCB43의 제 1a/1b상 임상시험계획 승인 신청서 제출이 완료되었음을 확인함. (미국 동부 시간 기준 제출일은 2026년 12월 23일임) 임상시험 관련 주요내용은 기공시한 내용과 동일함.\n- 유럽 및 브라질 임상시험계획 승인 신청 시 본 공시를 정정하여 제출 예정.\n- 추후 임상시험계획 승인 시 관련 공시를 즉시 제출 예정.\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900860\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/141080",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.19K",
-     "url": "https://t.me/pharmbiohana/12439"
-    },
-    {
-     "id": 12438,
-     "kst": "2026-12-24 17:53",
-     "text": "2026.12.24 16:39:13\n기업명: 삼천당제약(시가총액: 4조 4,733억) A000250\n보고서명: 주요사항보고서(신주인수권부사채권발행결정)\n발행금액 : 70억(전체대비 : 0.16%)\n발행방법 : 사모\\행사가액 : 191,265원(현재가 : 190,200원)\n최저조정 : -\n표면이율 : 0.0%\n만기이율 : 1.0%\n납입일자 : 2027-01-22\n행사시작 : 2028-01-23\n행사종료 : 2029-12-22\n* 투자자\n㈜메리디안원자산운용\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/000250",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.36K",
-     "url": "https://t.me/pharmbiohana/12438"
-    },
-    {
-     "id": 12437,
-     "kst": "2026-12-24 15:30",
-     "text": "",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.16K",
-     "url": "https://t.me/pharmbiohana/12437"
     }
    ]
   }
  },
  "errors": [
-  "newszzang: 구간 안 글 없음 또는 읽기 실패"
+  "newszzang: 구간 안 글 없음 또는 읽기 실패",
+  "triple_stock: 구간 안 글 없음 또는 읽기 실패",
+  "jeilstock: 구간 안 글 없음 또는 읽기 실패"
  ]
 }
