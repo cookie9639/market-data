@@ -1,7 +1,7 @@
 {
- "generated_at_kst": "2026-12-25 11:42:31",
- "window_start_kst": "2026-12-24 13:42",
- "trigger": "workflow_dispatch",
+ "generated_at_kst": "2026-12-25 11:47:54",
+ "window_start_kst": "2026-12-24 13:47",
+ "trigger": "schedule",
  "nq_futures": {
   "price": 28272.5,
   "prev_close": 28272.5,
@@ -11,7 +11,7 @@
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 16,
+   "count": 15,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 12:45",
    "latest_kst": "2026-12-25 10:04",
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.96K",
+     "views": "4.06K",
      "url": "https://t.me/FastStockNews/129965"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, '산타 랠리' 기대감 속 일제히 상승 마감 | ▲ 크리스마스 이브를 맞은 뉴욕증권거래소 현지시간 24일 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했습니다. 미·중 무역휴전 6개월 연장에 따른 낙관론이 이어진 데다 기술주가 강세를 보이면서 상승세",
      "forwarded_from": "",
      "document": "",
-     "views": "4.09K",
+     "views": "4.19K",
      "url": "https://t.me/FastStockNews/129964"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "Naver | 공공 AI 에이전트 시장 장악 후, 민간 시장 공략 본격화 | 안녕하세요  김과장입니다. 최근 인공지능 산업의 흐름을 살펴보면 단순히 질문에 답변하는 생성형 AI를 넘어 스스로 판단하고 업무를 수행하는 ‘AI 에이전트(AI Agent)’ 시대가 열리고 있습니다. 챗GPT의 등장이 인공지능의 대중화를 이끌었다면, 앞으로는 AI가 기",
      "forwarded_from": "",
      "document": "",
-     "views": "10.1K",
+     "views": "10.2K",
      "url": "https://t.me/FastStockNews/129963"
     },
     {
@@ -63,7 +63,7 @@
      "preview": "디일렉(THE ELEC) | 이녹스리튬, 고순도 수산화리튬 공급…고객사 삼성SDI 유력 - 디일렉(THE ELEC) | 이녹스리튬이 국내 주요 배터리 기업에 고순도 수산화리튬 양산품을 공급한다. 고객사명은 공개하지 않았지만 삼성SDI가 유력하다.이녹스리튬은 고객사로부터 최종 품질",
      "forwarded_from": "",
      "document": "",
-     "views": "12.4K",
+     "views": "12.5K",
      "url": "https://t.me/FastStockNews/129961"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11K",
+     "views": "11.1K",
      "url": "https://t.me/FastStockNews/129958"
     },
     {
@@ -103,7 +103,7 @@
      "preview": "중앙이코노미뉴스 | 삼성전자·SK하이닉스, 빅테크에 예치금까지 받는다…달라진 메모리 공급계약 - 중앙이코노미뉴스 | [중앙이코노미뉴스 윤남웅] 삼성전자와 SK하이닉스가 글로벌 빅테크와 수년 치 메모리 반도체 공급 물량을 미리 확보하고 고객사의 구매 이행을 담보할 예치금까지 계약",
      "forwarded_from": "",
      "document": "",
-     "views": "12.8K",
+     "views": "12.9K",
      "url": "https://t.me/FastStockNews/129957"
     },
     {
@@ -165,16 +165,6 @@
      "document": "",
      "views": "12K",
      "url": "https://t.me/FastStockNews/129951"
-    },
-    {
-     "id": 129950,
-     "kst": "2026-12-24 13:45",
-     "text": "✅\n올루미언트, 다양한 부위 원형탈모 개선\nhttps://www.newsmp.com/news/articleView.html?idxno=260131",
-     "preview": "의약뉴스 | 올루미언트, 다양한 부위 원형탈모 개선 | [의약뉴스] 릴리의 JAK 억제제 올루미언트(성분명 바리시티닙)가 다양한 부위의 원형탈모증에서 전반적으로 효과를 보였다는 연구 결과가 보고됐다.23일, Dermatology and Therapy에는 2023년 8월부터 2025년 3월...",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.5K",
-     "url": "https://t.me/FastStockNews/129950"
     }
    ]
   },
@@ -192,7 +182,7 @@
      "preview": "매일경제 | “다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목 - 매일경제 | “기업 출산 보너스·혼인 증가 덕분”",
      "forwarded_from": "",
      "document": "",
-     "views": "1.81K",
+     "views": "1.83K",
      "url": "https://t.me/YeouidoStory2/121599"
     },
     {
@@ -202,7 +192,7 @@
      "preview": "한국경제 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다, 내수 절벽에…中서 자동차 판매, 12년전으로 후퇴 승용차 판매량, 작년대비 22% 뚝 \"3년 뒤 교체주기 와야 수요 회복\"",
      "forwarded_from": "",
      "document": "",
-     "views": "3.67K",
+     "views": "3.68K",
      "url": "https://t.me/YeouidoStory2/121598"
     },
     {
@@ -212,7 +202,7 @@
      "preview": "여의도뉴스서비스 | 삼천당제약 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.99K",
+     "views": "4K",
      "url": "https://t.me/YeouidoStory2/121597"
     },
     {
@@ -252,7 +242,7 @@
      "preview": "엠투데이 | 애플 2세대 폴더블폰 윤곽⋯후면 디자인·힌지 대폭 개선 전망 - 엠투데이 | [엠투데이 이세민 기자] 애플이 2027년 출시할 것으로 예상되는 2세대 폴더블 스마트폰 ‘아이폰 듀오2’의 디자인을 대폭 변경할 가능성이 제기됐다.23일(현지시",
      "forwarded_from": "",
      "document": "",
-     "views": "3.66K",
+     "views": "3.67K",
      "url": "https://t.me/YeouidoStory2/121590"
     },
     {
@@ -291,7 +281,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "519",
+     "views": "524",
      "url": "https://t.me/davidstocknew/55122"
     },
     {
@@ -301,7 +291,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "493",
+     "views": "498",
      "url": "https://t.me/davidstocknew/55120"
     },
     {
@@ -368,7 +358,7 @@
   },
   "newszzang": {
    "name": "세모뉴",
-   "count": 3,
+   "count": 2,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-22 12:44",
    "latest_kst": "2026-12-24 14:40",
@@ -380,7 +370,7 @@
      "preview": "비즈트리뷴 | [미리 보는 CES 2027 ②] 삼성·LG 휴머노이드 경쟁 예고… 피지컬 AI 생태계 넓어진다 | 인공지능(AI)을 둘러싼 국내 전자업계 경쟁 무대가 가전과 모바일 기기를 넘어 로봇으로 확대되고 있다.삼성전자와 LG전자가 휴머노이드 개발에 속도를 내면서 로봇의 두뇌 역할을 하는 반도체부터 관절을 구성하...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.19K",
+     "views": "1.2K",
      "url": "https://t.me/newszzang/38038"
     },
     {
@@ -392,16 +382,6 @@
      "document": "",
      "views": "1.25K",
      "url": "https://t.me/newszzang/38037"
-    },
-    {
-     "id": 38036,
-     "kst": "2026-12-24 13:45",
-     "text": "https://www.newsmp.com/news/articleView.html?idxno=260131",
-     "preview": "의약뉴스 | 올루미언트, 다양한 부위 원형탈모 개선 | [의약뉴스] 릴리의 JAK 억제제 올루미언트(성분명 바리시티닙)가 다양한 부위의 원형탈모증에서 전반적으로 효과를 보였다는 연구 결과가 보고됐다.23일, Dermatology and Therapy에는 2023년 8월부터 2025년 3월...",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.21K",
-     "url": "https://t.me/newszzang/38036"
     }
    ]
   },
@@ -419,7 +399,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "977",
+     "views": "980",
      "url": "https://t.me/triple_stock/17836"
     }
    ]
@@ -497,7 +477,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.2K",
+     "views": "3.21K",
      "url": "https://t.me/pharmbiohana/12440"
     },
     {
@@ -507,7 +487,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.54K",
+     "views": "3.55K",
      "url": "https://t.me/pharmbiohana/12439"
     },
     {
@@ -517,7 +497,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.91K",
+     "views": "2.92K",
      "url": "https://t.me/pharmbiohana/12438"
     },
     {
@@ -527,7 +507,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.84K",
+     "views": "3.85K",
      "url": "https://t.me/pharmbiohana/12437"
     }
    ]
