@@ -1,7 +1,7 @@
 {
- "generated_at_kst": "2026-12-25 14:42:24",
+ "generated_at_kst": "2026-12-25 17:53:48",
  "window_start_kst": "2026-12-24 15:30",
- "trigger": "workflow_dispatch",
+ "trigger": "schedule",
  "nq_futures": {
   "price": 28272.5,
   "prev_close": 28272.5,
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "6.58K",
+     "views": "8.22K",
      "url": "https://t.me/FastStockNews/129965"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, '산타 랠리' 기대감 속 일제히 상승 마감 | ▲ 크리스마스 이브를 맞은 뉴욕증권거래소 현지시간 24일 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했습니다. 미·중 무역휴전 6개월 연장에 따른 낙관론이 이어진 데다 기술주가 강세를 보이면서 상승세",
      "forwarded_from": "",
      "document": "",
-     "views": "6.73K",
+     "views": "8.42K",
      "url": "https://t.me/FastStockNews/129964"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "Naver | 공공 AI 에이전트 시장 장악 후, 민간 시장 공략 본격화 | 안녕하세요  김과장입니다. 최근 인공지능 산업의 흐름을 살펴보면 단순히 질문에 답변하는 생성형 AI를 넘어 스스로 판단하고 업무를 수행하는 ‘AI 에이전트(AI Agent)’ 시대가 열리고 있습니다. 챗GPT의 등장이 인공지능의 대중화를 이끌었다면, 앞으로는 AI가 기",
      "forwarded_from": "",
      "document": "",
-     "views": "11.2K",
+     "views": "12.1K",
      "url": "https://t.me/FastStockNews/129963"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "13.7K",
+     "views": "14.2K",
      "url": "https://t.me/FastStockNews/129962"
     },
     {
@@ -63,7 +63,7 @@
      "preview": "디일렉(THE ELEC) | 이녹스리튬, 고순도 수산화리튬 공급…고객사 삼성SDI 유력 - 디일렉(THE ELEC) | 이녹스리튬이 국내 주요 배터리 기업에 고순도 수산화리튬 양산품을 공급한다. 고객사명은 공개하지 않았지만 삼성SDI가 유력하다.이녹스리튬은 고객사로부터 최종 품질",
      "forwarded_from": "",
      "document": "",
-     "views": "13K",
+     "views": "13.4K",
      "url": "https://t.me/FastStockNews/129961"
     },
     {
@@ -73,7 +73,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "12.5K",
+     "views": "12.8K",
      "url": "https://t.me/FastStockNews/129960"
     },
     {
@@ -83,7 +83,7 @@
      "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
      "forwarded_from": "",
      "document": "",
-     "views": "11.7K",
+     "views": "12K",
      "url": "https://t.me/FastStockNews/129959"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11.3K",
+     "views": "11.6K",
      "url": "https://t.me/FastStockNews/129958"
     }
    ]
@@ -112,7 +112,7 @@
      "preview": "매일경제 | “다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목 - 매일경제 | “기업 출산 보너스·혼인 증가 덕분”",
      "forwarded_from": "",
      "document": "",
-     "views": "2.48K",
+     "views": "2.94K",
      "url": "https://t.me/YeouidoStory2/121599"
     },
     {
@@ -122,7 +122,7 @@
      "preview": "한국경제 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다, 내수 절벽에…中서 자동차 판매, 12년전으로 후퇴 승용차 판매량, 작년대비 22% 뚝 \"3년 뒤 교체주기 와야 수요 회복\"",
      "forwarded_from": "",
      "document": "",
-     "views": "4.05K",
+     "views": "4.33K",
      "url": "https://t.me/YeouidoStory2/121598"
     },
     {
@@ -132,7 +132,7 @@
      "preview": "여의도뉴스서비스 | 삼천당제약 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.31K",
+     "views": "4.54K",
      "url": "https://t.me/YeouidoStory2/121597"
     },
     {
@@ -142,7 +142,7 @@
      "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
      "forwarded_from": "",
      "document": "",
-     "views": "4.76K",
+     "views": "4.9K",
      "url": "https://t.me/YeouidoStory2/121596"
     },
     {
@@ -152,7 +152,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261224코스닥거래량.pdf",
-     "views": "4.34K",
+     "views": "4.45K",
      "url": "https://t.me/YeouidoStory2/121593"
     },
     {
@@ -162,7 +162,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.77K",
+     "views": "4.89K",
      "url": "https://t.me/YeouidoStory2/121592"
     }
    ]
@@ -181,7 +181,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "676",
+     "views": "780",
      "url": "https://t.me/davidstocknew/55122"
     },
     {
@@ -191,7 +191,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "636",
+     "views": "725",
      "url": "https://t.me/davidstocknew/55120"
     },
     {
@@ -201,7 +201,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "991",
+     "views": "1.03K",
      "url": "https://t.me/davidstocknew/55119"
     },
     {
@@ -211,7 +211,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.05K",
+     "views": "1.07K",
      "url": "https://t.me/davidstocknew/55118"
     },
     {
@@ -221,7 +221,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "936",
+     "views": "953",
      "url": "https://t.me/davidstocknew/55117"
     },
     {
@@ -231,7 +231,7 @@
      "preview": "네이버 뉴스 | \"엔비디아 약세의 수혜자\"…'빅쇼트' 버리, 브로드컴 매수 공개 | 영화 '빅쇼트'의 실제 모델로 알려진 유명 투자자 마이클 버리가 미국 대형 반도체 기업 브로드컴 주식을 매수했다. 버리는 23일(현지시간) 자신의 블로그 '카산드라 언체인드'에서 브로드컴 투자 사실을 공개했다. 그는",
      "forwarded_from": "",
      "document": "",
-     "views": "1.05K",
+     "views": "1.06K",
      "url": "https://t.me/davidstocknew/55116"
     }
    ]
@@ -258,7 +258,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.07K",
+     "views": "1.16K",
      "url": "https://t.me/triple_stock/17836"
     }
    ]
@@ -277,7 +277,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.33K",
+     "views": "1.42K",
      "url": "https://t.me/jeilstock/47895"
     },
     {
@@ -287,7 +287,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.27K",
+     "views": "1.35K",
      "url": "https://t.me/jeilstock/47894"
     },
     {
@@ -297,7 +297,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.71K",
+     "views": "1.76K",
      "url": "https://t.me/jeilstock/47893"
     },
     {
@@ -307,7 +307,7 @@
      "preview": "",
      "forwarded_from": "하이불스(Hi,Bulls) #1",
      "document": "",
-     "views": "1.47K",
+     "views": "1.51K",
      "url": "https://t.me/jeilstock/47892"
     },
     {
@@ -317,18 +317,28 @@
      "preview": "",
      "forwarded_from": "하이불스(Hi,Bulls) #1",
      "document": "",
-     "views": "1.39K",
+     "views": "1.43K",
      "url": "https://t.me/jeilstock/47891"
     }
    ]
   },
   "pharmbiohana": {
    "name": "원리버(제약/바이오)",
-   "count": 4,
+   "count": 5,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-22 15:59",
-   "latest_kst": "2026-12-24 20:27",
+   "oldest_seen_kst": "2026-12-22 17:44",
+   "latest_kst": "2026-12-25 15:16",
    "posts": [
+    {
+     "id": 12441,
+     "kst": "2026-12-25 15:16",
+     "text": "일라이 릴리, 일본 PeptiDream과 펩타이드 신약개발 플랫폼 계약 확대 (선급금 $65M)\n일라이 릴리가 일본 펩타이드 신약개발 기업 PeptiDream과 2016년 체결한 기술이전 계약을 연장 및 확대했습니다.\n• 선급금 $65M(약 1,000억원)\n• 추가 개발 마일스톤 및 상업화 이후 순매출에 따른 로열티 수령 가능\n• 기존 펩타이드 발굴 플랫폼(PDPS)뿐만 아니라 추가 개발된 기술 및 노하우에 대한 접근권 확보\nPDPS는 대규모 펩타이드 라이브러리를 기반으로 특정 타깃에 결합하는 고리형 펩타이드(Macrocyclic peptide)를 발굴하는 플랫폼입니다.\n여기서 중요한 건 릴리가 이미 10년간 활용해 온 플랫폼에 다시 상당한 규모의 선급금을 지급하면서 계약을 확대했다는 점입니다. 단일 파이프라인이 아닌 신약개발 플랫폼 자체의 경쟁력을 보여주는 사례라고 생각합니다.\nhttps://www.businesswire.com/news/home/20261217472323/en\n/⁠",
+     "preview": "Businesswire | PeptiDream Announces Expansion of PDPS ® Technology Transfer Partnership with Lilly | Expanded agreement builds on the original 2016 PDPS technology transfer agreement between PeptiDream and Eli Lilly",
+     "forwarded_from": "",
+     "document": "",
+     "views": "2.03K",
+     "url": "https://t.me/pharmbiohana/12441"
+    },
     {
      "id": 12440,
      "kst": "2026-12-24 20:27",
@@ -336,7 +346,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.39K",
+     "views": "4K",
      "url": "https://t.me/pharmbiohana/12440"
     },
     {
@@ -344,9 +354,9 @@
      "kst": "2026-12-24 17:55",
      "text": "2026.12.24 17:41:54\n기업명: 리가켐바이오(시가총액: 2조 3,590억) A141080\n보고서명: [기재정정]투자판단관련주요경영사항(임상시험계획승인신청)              (BCMA 항체약물 접합체(ADC) LCB43의 제 1a/1b상 임상시험 계획 승인 신청)\n* 임상명칭 : 재발성/불응성 다발성골수종 환자에서 LCB43의 안전성, 내약성 및 예비 효능을 평가하기 위한 최초 인체 대상, 제 1a/1b상 용량 증량 및 용량 확장 임상시험\n(A First-in-Human Phase 1a/1b, Dose Escalation and Dose Expansion Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of LCB43 in Patients with Relapsed/Refractory Multiple Myeloma)\n* 대상질환 : 재발성/불응성 다발성골수종\n* 임상단계 : 제 1a/1b상 임상시험\n* 승인기관 : - 미국 식품의약국 (FDA)\n- 캐나다 보건부 (Health Canada)\n* 임상국가 : 미국, 캐나다, 브라질 및 유럽(프랑스, 그리스, 노르웨이) (예정)\n* 시험목적 : 제 1a상 (용량 증량 단계)\n- 안전성, 내약성, 약동학(PK), 약력학(PD), 면역원성 및 예비효능을 평가하기 위한 LCB43의 용량 증량 및 backfill 코호트로 구성\n- 1차 목적: 최대내약용량(MTD)을 결정하고 권장 제2상 용량(RP2D)을 선정하며, LCB43 단독요법의 안전성과 내약성을 평가\n제 1b상 (용량 확장 단계)\n- 권장 제2상 용량에서 BCMA 표적치료 전력에 따라 구분된 2개 확장 코호트로 구성\n- 1차 목적: 권장 용량에서의 안전성 및 내약성을 평가하고, IMWG 반응기준에 따른 임상활성(ORR)을 평가\n* 임상방법 : LCB43의 안전성 및 내약성, 약동학적 특성, 및 예비 효능(항종양 활성)을 평가하기 위한 최초 인체 대상, 공개, 다기관, 제 1a/1b상 임상시험으로, 제 1a상 용량 증량 및 backfill 코호트를 통한 권장 제2상 용량(RP2D) 결정과 제 1b상 2개 코호트(BCMA 표적치료 경험군 / 미경험군) 용량 확장으로 구성됨. LCB43은 4주 간격(Q4W) 정맥투여.\n* 기타투자판단 관련사항\n- 상기 신청일 및 사실발생(확인)일은 미국 임상시험계획 승인 신청 기준이며, 사실발생(확인)일은 미국 FDA로부터 임상시험계획서 제출을 확인 받은 날짜임. (한국 시간 기준이며, 미국 동부 시간 기준 제출일은 2026년 12월 18일임)\n- 당사는 2026년 12월 24일(한국 시간 기준) 캐나다 보건부(Health Canada)에 LCB43의 제 1a/1b상 임상시험계획 승인 신청서 제출이 완료되었음을 확인함. (미국 동부 시간 기준 제출일은 2026년 12월 23일임) 임상시험 관련 주요내용은 기공시한 내용과 동일함.\n- 유럽 및 브라질 임상시험계획 승인 신청 시 본 공시를 정정하여 제출 예정.\n- 추후 임상시험계획 승인 시 관련 공시를 즉시 제출 예정.\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900860\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/141080",
      "preview": "",
-     "forwarded_from": "AWAKE - 실시간 주식 공시 정리채널",
+     "forwarded_from": "",
      "document": "",
-     "views": "3.68K",
+     "views": "4.03K",
      "url": "https://t.me/pharmbiohana/12439"
     },
     {
@@ -354,9 +364,9 @@
      "kst": "2026-12-24 17:53",
      "text": "2026.12.24 16:39:13\n기업명: 삼천당제약(시가총액: 4조 4,733억) A000250\n보고서명: 주요사항보고서(신주인수권부사채권발행결정)\n발행금액 : 70억(전체대비 : 0.16%)\n발행방법 : 사모\\행사가액 : 191,265원(현재가 : 190,200원)\n최저조정 : -\n표면이율 : 0.0%\n만기이율 : 1.0%\n납입일자 : 2027-01-22\n행사시작 : 2028-01-23\n행사종료 : 2029-12-22\n* 투자자\n㈜메리디안원자산운용\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000530\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/000250",
      "preview": "",
-     "forwarded_from": "AWAKE - 실시간 주식 공시 정리채널",
+     "forwarded_from": "",
      "document": "",
-     "views": "3.03K",
+     "views": "3.25K",
      "url": "https://t.me/pharmbiohana/12438"
     },
     {
@@ -364,9 +374,9 @@
      "kst": "2026-12-24 15:30",
      "text": "",
      "preview": "",
-     "forwarded_from": "한양증권 제약/바이오 오병용",
+     "forwarded_from": "",
      "document": "",
-     "views": "3.93K",
+     "views": "4.07K",
      "url": "https://t.me/pharmbiohana/12437"
     }
    ]
