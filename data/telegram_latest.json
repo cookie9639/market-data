@@ -1,7 +1,7 @@
 {
- "generated_at_kst": "2026-12-25 12:19:40",
- "window_start_kst": "2026-12-24 14:19",
- "trigger": "schedule",
+ "generated_at_kst": "2026-12-25 14:05:49",
+ "window_start_kst": "2026-12-24 15:30",
+ "trigger": "workflow_dispatch",
  "nq_futures": {
   "price": 28272.5,
   "prev_close": 28272.5,
@@ -11,7 +11,7 @@
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 14,
+   "count": 8,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 12:45",
    "latest_kst": "2026-12-25 10:04",
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.65K",
+     "views": "6.17K",
      "url": "https://t.me/FastStockNews/129965"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, '산타 랠리' 기대감 속 일제히 상승 마감 | ▲ 크리스마스 이브를 맞은 뉴욕증권거래소 현지시간 24일 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했습니다. 미·중 무역휴전 6개월 연장에 따른 낙관론이 이어진 데다 기술주가 강세를 보이면서 상승세",
      "forwarded_from": "",
      "document": "",
-     "views": "4.79K",
+     "views": "6.32K",
      "url": "https://t.me/FastStockNews/129964"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "Naver | 공공 AI 에이전트 시장 장악 후, 민간 시장 공략 본격화 | 안녕하세요  김과장입니다. 최근 인공지능 산업의 흐름을 살펴보면 단순히 질문에 답변하는 생성형 AI를 넘어 스스로 판단하고 업무를 수행하는 ‘AI 에이전트(AI Agent)’ 시대가 열리고 있습니다. 챗GPT의 등장이 인공지능의 대중화를 이끌었다면, 앞으로는 AI가 기",
      "forwarded_from": "",
      "document": "",
-     "views": "10.4K",
+     "views": "11K",
      "url": "https://t.me/FastStockNews/129963"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "13.2K",
+     "views": "13.6K",
      "url": "https://t.me/FastStockNews/129962"
     },
     {
@@ -63,7 +63,7 @@
      "preview": "디일렉(THE ELEC) | 이녹스리튬, 고순도 수산화리튬 공급…고객사 삼성SDI 유력 - 디일렉(THE ELEC) | 이녹스리튬이 국내 주요 배터리 기업에 고순도 수산화리튬 양산품을 공급한다. 고객사명은 공개하지 않았지만 삼성SDI가 유력하다.이녹스리튬은 고객사로부터 최종 품질",
      "forwarded_from": "",
      "document": "",
-     "views": "12.6K",
+     "views": "12.9K",
      "url": "https://t.me/FastStockNews/129961"
     },
     {
@@ -73,7 +73,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "12.1K",
+     "views": "12.4K",
      "url": "https://t.me/FastStockNews/129960"
     },
     {
@@ -83,7 +83,7 @@
      "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
      "forwarded_from": "",
      "document": "",
-     "views": "11.5K",
+     "views": "11.7K",
      "url": "https://t.me/FastStockNews/129959"
     },
     {
@@ -93,74 +93,14 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11.1K",
+     "views": "11.3K",
      "url": "https://t.me/FastStockNews/129958"
-    },
-    {
-     "id": 129957,
-     "kst": "2026-12-24 15:15",
-     "text": "✅\n삼성전자·SK하이닉스, 빅테크에 예치금까지 받는다…달라진 메모리 공급계약\nhttps://www.joongangenews.com/news/articleView.html?idxno=573416",
-     "preview": "중앙이코노미뉴스 | 삼성전자·SK하이닉스, 빅테크에 예치금까지 받는다…달라진 메모리 공급계약 - 중앙이코노미뉴스 | [중앙이코노미뉴스 윤남웅] 삼성전자와 SK하이닉스가 글로벌 빅테크와 수년 치 메모리 반도체 공급 물량을 미리 확보하고 고객사의 구매 이행을 담보할 예치금까지 계약",
-     "forwarded_from": "",
-     "document": "",
-     "views": "12.9K",
-     "url": "https://t.me/FastStockNews/129957"
-    },
-    {
-     "id": 129956,
-     "kst": "2026-12-24 14:54",
-     "text": "✅\n그린광학, 핵심 광학소재 국산화…美 방산 공급망 공략\nhttps://markettimes.co.kr/2026/12/24/그린광학-핵심-광학소재-국산화-방산-공급망-공략/",
-     "preview": "마켓타임스 | 그린광학, 핵심 광학소재 국산화…美 방산 공급망 공략 | 美 국방부 사이버보안 레벨1 요건 충족 3분기 누적 매출 45% 증가…2027년 광학소재 생산설비 확대 초정밀 광학 전문기업 그린광학이 핵심 광학소재 국산화를 기반으로 글로벌 방산시장 공략에 나서고 있다. 그린광학은 지난 23일 미국 국방부의 사이버보안 성숙도 모델(CMMC)...",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.8K",
-     "url": "https://t.me/FastStockNews/129956"
-    },
-    {
-     "id": 129955,
-     "kst": "2026-12-24 14:45",
-     "text": "✅\n일선 물러난 김남호 vs. 추격하는 김주원…DB 승계 촉각\nhttps://www.newstopkorea.com/ko-kr/articles/49963",
-     "preview": "뉴스톱 | 일선 물러난 김남호 vs. 추격하는 김주원…DB 승계 촉각 | 김준기 DB그룹 창업회장(1944년 12월생)의 장남 김남호 명예회장(1975년 8월생)이 경영 일선에서 한발 물러난 사이, 장녀 김주원 부회장(1973년 2월생)이 DB Inc. (이하 DB) 지분을 공격적으로 사들이며 남매 간 지분 격차가 0. 05%포인트까지 좁혀졌다.",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.4K",
-     "url": "https://t.me/FastStockNews/129955"
-    },
-    {
-     "id": 129954,
-     "kst": "2026-12-24 14:44",
-     "text": "✅\n애플 2세대 폴더블폰 윤곽⋯후면 디자인·힌지 대폭 개선 전망\nhttps://www.autodaily.co.kr/news/articleView.html?idxno=603227",
-     "preview": "엠투데이 | 애플 2세대 폴더블폰 윤곽⋯후면 디자인·힌지 대폭 개선 전망 - 엠투데이 | [엠투데이 이세민 기자] 애플이 2027년 출시할 것으로 예상되는 2세대 폴더블 스마트폰 ‘아이폰 듀오2’의 디자인을 대폭 변경할 가능성이 제기됐다.23일(현지시",
-     "forwarded_from": "",
-     "document": "",
-     "views": "10.6K",
-     "url": "https://t.me/FastStockNews/129954"
-    },
-    {
-     "id": 129953,
-     "kst": "2026-12-24 14:38",
-     "text": "✅\n‘레켐비’ 이어 ‘키썬라’ 국내 허가…듀켐바이오 등 치매 진단 방사성의약품도 주목\nhttps://www.etoday.co.kr/news/view/2665140?trc=main_list_news&sicode=01",
-     "preview": "이투데이 | ‘레켐비’ 이어 ‘키썬라’ 국내 허가…듀켐바이오 등 치매 진단 방사성의약품도 주목 | ▲듀켐바이오 CI. (사진제공=듀켐바이오)알츠하이머병 치료제 시장이 확대되면서 치매 진단용 방사성의약품 시장에도 변화가 예상된다. 일라이 릴리의",
-     "forwarded_from": "",
-     "document": "",
-     "views": "10.5K",
-     "url": "https://t.me/FastStockNews/129953"
-    },
-    {
-     "id": 129952,
-     "kst": "2026-12-24 14:21",
-     "text": "✅\n김진수 KISIA 회장 \"자국 사이버 영토는 자국 기술로…보안 데이터·인재 결집해야\"\nhttps://www.widedaily.com/news/articleView.html?idxno=306899",
-     "preview": "와이드경제 | 김진수 KISIA 회장 \"자국 사이버 영토는 자국 기술로…보안 데이터·인재 결집해야\" | 인공지능(AI)을 결합한 사이버 공격이 확산하면서 국가 안보의 지형이 빠르게 바뀌고 있다. 반도체와 원자력 등 핵심 기간산업의 보안마저 해외 기술에 의존할 경우 국가 경쟁력과 안보가 동시에 위협받을 수 있다는 우려 속에서, 자국 기술로 사이버 영토를 지켜내는 '소버린 시큐리티(Sove",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.2K",
-     "url": "https://t.me/FastStockNews/129952"
     }
    ]
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 8,
+   "count": 6,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 11:15",
    "latest_kst": "2026-12-25 08:40",
@@ -172,7 +112,7 @@
      "preview": "매일경제 | “다른 선진국들은 못 해낸 일”…WP, 한국 출산율 반등 배경에 주목 - 매일경제 | “기업 출산 보너스·혼인 증가 덕분”",
      "forwarded_from": "",
      "document": "",
-     "views": "1.98K",
+     "views": "2.38K",
      "url": "https://t.me/YeouidoStory2/121599"
     },
     {
@@ -182,7 +122,7 @@
      "preview": "한국경제 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다 | \"집값 떨어지는데 차를 왜 사요\"…결국 12년 전으로 돌아갔다, 내수 절벽에…中서 자동차 판매, 12년전으로 후퇴 승용차 판매량, 작년대비 22% 뚝 \"3년 뒤 교체주기 와야 수요 회복\"",
      "forwarded_from": "",
      "document": "",
-     "views": "3.76K",
+     "views": "3.99K",
      "url": "https://t.me/YeouidoStory2/121598"
     },
     {
@@ -192,7 +132,7 @@
      "preview": "여의도뉴스서비스 | 삼천당제약 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.06K",
+     "views": "4.26K",
      "url": "https://t.me/YeouidoStory2/121597"
     },
     {
@@ -202,7 +142,7 @@
      "preview": "디일렉(THE ELEC) | 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 - 디일렉(THE ELEC) | 삼성전자가 내년 2월 4나노 파운드리 양산 공정에서 에스앤에스텍의 극자외선(EUV) 블랭크마스크를 다시 평가한다. 지난 4월에 이어 두 번째다.업계에선 에스앤에스",
      "forwarded_from": "",
      "document": "",
-     "views": "4.59K",
+     "views": "4.72K",
      "url": "https://t.me/YeouidoStory2/121596"
     },
     {
@@ -212,7 +152,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261224코스닥거래량.pdf",
-     "views": "4.24K",
+     "views": "4.32K",
      "url": "https://t.me/YeouidoStory2/121593"
     },
     {
@@ -222,34 +162,14 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "4.66K",
+     "views": "4.75K",
      "url": "https://t.me/YeouidoStory2/121592"
-    },
-    {
-     "id": 121590,
-     "kst": "2026-12-24 14:46",
-     "text": "https://www.autodaily.co.kr/news/articleView.html?idxno=603227",
-     "preview": "엠투데이 | 애플 2세대 폴더블폰 윤곽⋯후면 디자인·힌지 대폭 개선 전망 - 엠투데이 | [엠투데이 이세민 기자] 애플이 2027년 출시할 것으로 예상되는 2세대 폴더블 스마트폰 ‘아이폰 듀오2’의 디자인을 대폭 변경할 가능성이 제기됐다.23일(현지시",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.67K",
-     "url": "https://t.me/YeouidoStory2/121590"
-    },
-    {
-     "id": 121589,
-     "kst": "2026-12-24 14:29",
-     "text": "https://www.bloter.net/news/articleView.html?idxno=682326",
-     "preview": "블로터 | 대원제약 두 번째 국산 신약 배출 눈앞…‘파도원’ P-CAB 시장 공략 | 대원제약이 식품의약품안전처에 위식도역류질환 치료제 '파도원'(성분명 파도프라잔)의 품목허가를 신청했다. 상업화를 위한 마지막 관문인 식약처의 품목허가를 획득하면 대원제약은 두 번째 국산 신약을 배출하게 된다. 대원제약이 2028년 상반기 상용화를 목표로 개발 중인 파도원을 통해 위식도",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.76K",
-     "url": "https://t.me/YeouidoStory2/121589"
     }
    ]
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 7,
+   "count": 6,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 08:12",
    "latest_kst": "2026-12-25 07:00",
@@ -261,7 +181,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "560",
+     "views": "652",
      "url": "https://t.me/davidstocknew/55122"
     },
     {
@@ -271,7 +191,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "530",
+     "views": "613",
      "url": "https://t.me/davidstocknew/55120"
     },
     {
@@ -281,7 +201,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "954",
+     "views": "985",
      "url": "https://t.me/davidstocknew/55119"
     },
     {
@@ -291,7 +211,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.02K",
+     "views": "1.05K",
      "url": "https://t.me/davidstocknew/55118"
     },
     {
@@ -301,7 +221,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "917",
+     "views": "934",
      "url": "https://t.me/davidstocknew/55117"
     },
     {
@@ -311,39 +231,18 @@
      "preview": "네이버 뉴스 | \"엔비디아 약세의 수혜자\"…'빅쇼트' 버리, 브로드컴 매수 공개 | 영화 '빅쇼트'의 실제 모델로 알려진 유명 투자자 마이클 버리가 미국 대형 반도체 기업 브로드컴 주식을 매수했다. 버리는 23일(현지시간) 자신의 블로그 '카산드라 언체인드'에서 브로드컴 투자 사실을 공개했다. 그는",
      "forwarded_from": "",
      "document": "",
-     "views": "1.03K",
+     "views": "1.05K",
      "url": "https://t.me/davidstocknew/55116"
-    },
-    {
-     "id": 55115,
-     "kst": "2026-12-24 14:47",
-     "text": "🌇\n셰르파K의 마감시황\n,\n잠시후  3시 방송\n‼️\n🎙\n오늘의 방송\n중국 로봇주 무더기 상한가,\n한국 자동차주까지 들썩이는 이유\n바로가기\n👉\nhttps://youtube.com/live/Zl0S_jwYazo?feature=share\n잠시 후에 뵙겠습니다!\n유튜브 '주식제값찾기'\n구독\n❤️\n좋아요\n👍\n알림 설정\n🔔",
-     "preview": "YouTube | 중국 로봇주 무더기 상한가, 한국 자동차주까지 들썩이는 이유 #셰르파K의마감시황 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.17K",
-     "url": "https://t.me/davidstocknew/55115"
     }
    ]
   },
   "newszzang": {
    "name": "세모뉴",
-   "count": 1,
+   "count": 0,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-22 12:44",
-   "latest_kst": "2026-12-24 14:40",
-   "posts": [
-    {
-     "id": 38038,
-     "kst": "2026-12-24 14:40",
-     "text": "https://www.biztribune.co.kr/news/articleView.html?idxno=365069",
-     "preview": "비즈트리뷴 | [미리 보는 CES 2027 ②] 삼성·LG 휴머노이드 경쟁 예고… 피지컬 AI 생태계 넓어진다 | 인공지능(AI)을 둘러싼 국내 전자업계 경쟁 무대가 가전과 모바일 기기를 넘어 로봇으로 확대되고 있다.삼성전자와 LG전자가 휴머노이드 개발에 속도를 내면서 로봇의 두뇌 역할을 하는 반도체부터 관절을 구성하...",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.2K",
-     "url": "https://t.me/newszzang/38038"
-    }
-   ]
+   "latest_kst": null,
+   "posts": []
   },
   "triple_stock": {
    "name": "테크밸리 Insight",
@@ -357,9 +256,9 @@
      "kst": "2026-12-24 23:18",
      "text": "AI era를 구분하면,\nAI Training era\nAI Inference era\nAI Agentic era\n를 현재 지나오고 있는데, 현재 마켓은 메모리 산업의 실적과 주주환원 vs 데이터센터 민주당 규제, 버블논쟁에만 집중되어 있는 것 같습니다.\n더 중요한 지점은 투자가들이 이 긴 여정에서 다음 AI era가 무엇이 될 것인지에 대해서는 큰 고민을 하지 않는 것으로 보여집니다. 기술주들의 기술 사이클에 대해서는 오히려 논쟁이 없어보입니다. 이 역시 하반기 마켓의 반도체 주식들의 변동성 피로가 시선을 짧게 만들기 때문입니다.\n시간지평을 더 넓혀 향후 AI 산업과 향후 메모리 산업에서 앞으로 이슈가 될 것은 다음 AI era가 무엇인지 생각해보는 일입니다.\nPersistent AI agent era\nContinual AI\nera\n현재 AI산업 핵심 인프라인 메모리, 스토리지 기업들은 지속학습 시대를 미리 준비하고 있습니다. 현재 시장이 가격화하지 않는 것은 \"어떤 시대\"가 다음에 오는지, 새로운 기술주로서 메모리 업체들에게 다음 기술 사이클은 어떻게 이어질지에 대한 토론입니다. 향후, 이에 대해서 투자자들이 관심가지게 될 가능성이 높다고 보입니다.\n기업들은 지속학습 시대를 겨냥합니다. 그리고 이에 맞춘 AI 메모리 아키텍쳐의 변화 (HBF, SCM, CXL, 3D DRAM(zHBM & vHBM), PIM 등) 각 메모리 및 스토리지 업체들이 신제품을 개발하고 있는 상황입니다. 또한, 모든 기업들이 마찬가지지만, SK하이닉스는 가장 노골적으로 Tiered Memory architecture를 이야기하고 있습니다. 그리고 고객들 입장에서 지속가능한 컴퓨팅 자본지출을 위해 필요한 것은 지출금액 대비 토큰 효율성이고, 이에 맞춘 제품들이 위 제시된 아키텍쳐들입니다.\n관련 힌트는 SALP의 주주서한 보고서, 마이크론의 실적발표에서도 나타납니다.\nPersistent AI는 현재 기업들이 신속하게 출시하고 있는, 우리가 임무를 맡긴 Agent들이 상시 24시간 움직이는 것이고, SALP의 주주서한, MU의 어닝콜은 움직이는 컴퓨팅인 (Moving Computing) 로보틱스 다이내믹의 메모리 활용률을 지목했습니다. (SALP 주주서한, 마이크론 실적발표 콜에서 강조한 점)\nAI 투자자들은 지금 무엇을 가격화하고있나요? 기술주식들의 실적과 주주환원 외에 새로운 기술발전과 다음 AI era에 대한 고민이 필요한 지점입니다.\n앞으로 화두가 될 지점이라고 생각합니다.",
      "preview": "",
-     "forwarded_from": "Macro Jungle | micro lens",
+     "forwarded_from": "",
      "document": "",
-     "views": "998",
+     "views": "1.05K",
      "url": "https://t.me/triple_stock/17836"
     }
    ]
@@ -378,7 +277,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.29K",
+     "views": "1.32K",
      "url": "https://t.me/jeilstock/47895"
     },
     {
@@ -388,7 +287,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.23K",
+     "views": "1.26K",
      "url": "https://t.me/jeilstock/47894"
     },
     {
@@ -398,7 +297,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.68K",
+     "views": "1.7K",
      "url": "https://t.me/jeilstock/47893"
     },
     {
@@ -408,7 +307,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.45K",
+     "views": "1.46K",
      "url": "https://t.me/jeilstock/47892"
     },
     {
@@ -418,7 +317,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.38K",
+     "views": "1.39K",
      "url": "https://t.me/jeilstock/47891"
     }
    ]
@@ -437,7 +336,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.25K",
+     "views": "3.35K",
      "url": "https://t.me/pharmbiohana/12440"
     },
     {
@@ -447,7 +346,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.58K",
+     "views": "3.65K",
      "url": "https://t.me/pharmbiohana/12439"
     },
     {
@@ -457,7 +356,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.94K",
+     "views": "3.01K",
      "url": "https://t.me/pharmbiohana/12438"
     },
     {
@@ -467,11 +366,13 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.87K",
+     "views": "3.92K",
      "url": "https://t.me/pharmbiohana/12437"
     }
    ]
   }
  },
- "errors": []
+ "errors": [
+  "newszzang: 구간 안 글 없음 또는 읽기 실패"
+ ]
 }
