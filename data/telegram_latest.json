@@ -1,21 +1,31 @@
 {
- "generated_at_kst": "2026-12-28 08:20:30",
+ "generated_at_kst": "2026-12-28 08:35:37",
  "window_start_kst": "2026-12-25 15:30",
  "trigger": "workflow_dispatch",
  "nq_futures": {
-  "price": 28186.75,
+  "price": 28155.75,
   "prev_close": 28272.5,
-  "change_pct": -0.3,
-  "time_kst": "2026-12-28 08:10"
+  "change_pct": -0.41,
+  "time_kst": "2026-12-28 08:25"
  },
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 16,
+   "count": 17,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-25 10:03",
-   "latest_kst": "2026-12-28 08:18",
+   "oldest_seen_kst": "2026-12-25 10:04",
+   "latest_kst": "2026-12-28 08:28",
    "posts": [
+    {
+     "id": 129984,
+     "kst": "2026-12-28 08:28",
+     "text": "✅\n루닛, 이집트 ‘국가 유방암 검진사업’ 수주…중동·북아프리카 B2G 영토 확장\nhttps://biz.heraldcorp.com/article/10981114",
+     "preview": "헤럴드경제 | 루닛, 이집트 ‘국가 유방암 검진사업’ 수주…중동·북아프리카 B2G 영토 확장 | [헤럴드경제=최은지 기자] 의료 인공지능(AI) 기업 루닛이 약 3년간의 검증을 거쳐 이집트 정부가 주도하는 국가 유방암 검진 사업의 AI 설루션 공급사로 선정됐다. 검진",
+     "forwarded_from": "",
+     "document": "",
+     "views": "3.02K",
+     "url": "https://t.me/FastStockNews/129984"
+    },
     {
      "id": 129983,
      "kst": "2026-12-28 08:18",
@@ -23,7 +33,7 @@
      "preview": "동아일보 | 희토류 이어 光송수신기… 中, 새 반격카드 가능성 | 도널드 트럼프 미국 대통령이 대중(對中) 인공지능(AI) 반도체 수출 통제 강화 법안에 서명하겠다고 밝힌 가운데, 희토류에 이어 AI 데이터센터의 핵심 부품인 광트랜시버(광송수신기)가 중국의 새로운 반격 카드가 될 수 있단 분석이 나왔다. 시장 조사업체 카운터포인트리…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.51K",
+     "views": "5.44K",
      "url": "https://t.me/FastStockNews/129983"
     },
     {
@@ -33,7 +43,7 @@
      "preview": "연합뉴스 | 중국 정부, 내년 태양광·리튬배터리 생산능력 조정 방침 | 연합뉴스 | (상하이=연합뉴스) 차병섭 특파원 = 중국 정부가 '제살 깎기'식 경쟁이 벌어진 태양광·리튬배터리 분야와 관련, 내년에 생산능력 조정을 진행하기...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.32K",
+     "views": "6.05K",
      "url": "https://t.me/FastStockNews/129982"
     },
     {
@@ -43,7 +53,7 @@
      "preview": "CoinReaders | 중국 희토류 ‘전면 금지’ 검토…반도체법 보복 카드 | 중국 상무부가 25일 미국 반도체 수출통제법(S.6088)에 ‘확실하고 단호한 대응’을 예고한 가운데, 그 첫 후보로 희토류가 떠올랐다. 로이터는 23일(현지",
      "forwarded_from": "",
      "document": "",
-     "views": "3.92K",
+     "views": "6.04K",
      "url": "https://t.me/FastStockNews/129981"
     },
     {
@@ -53,7 +63,7 @@
      "preview": "Beautiful Virgin Islands | Zelensky and Trump to Meet in Florida as Ukraine Peace Plan Nears Completion - Beautiful Virgin Islands | Ukrainian president says a U.S.-backed 20-point peace framework is ‘about 90 per cent ready’ ahead of high-stakes talks on security guarantees and territorial disputes",
      "forwarded_from": "",
      "document": "",
-     "views": "4.68K",
+     "views": "6.49K",
      "url": "https://t.me/FastStockNews/129980"
     },
     {
@@ -63,7 +73,7 @@
      "preview": "네이버 뉴스 | 삼성 로봇 美 안보장벽 넘었다…레인보우 'RB-Y1' 수출 재개 청신호 | 삼성전자의 로봇 자회사 레인보우로보틱스가 미국의 첨단 로봇 안보 규제에 가로막혔던 수출길을 다시 열었다. 주력 휴머노이드 로봇 'RB-Y1'이 미 국방부의 조건부 승인을 받으면서다. 24일 중국 경제매체 시나파이낸스",
      "forwarded_from": "",
      "document": "",
-     "views": "5.44K",
+     "views": "6.96K",
      "url": "https://t.me/FastStockNews/129979"
     },
     {
@@ -73,7 +83,7 @@
      "preview": "이투데이 | 하나증권 “로보티즈, 휴머노이드 양산 시대 최대 수혜 기대…시총 10.7조 가능” | ▲로보티즈 분기 실적 (자료제공=하나증권)하나증권은 28일 로보티즈가 글로벌 휴머노이드 양산 확대와 에이전틱 로보틱스(Agentic Robotics) 기술 발",
      "forwarded_from": "",
      "document": "",
-     "views": "5.53K",
+     "views": "7.04K",
      "url": "https://t.me/FastStockNews/129978"
     },
     {
@@ -83,7 +93,7 @@
      "preview": "네이버 뉴스 | 세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 | 몸체만 허용, 소프트웨어는 금지 中 의존하던 각국, 기술개발 타격 3줄 요약 ㆍ중국, 29일부터 로봇 핵심 기술 수출 통제 ㆍ휴머노이드 출하량 97% 장악, SW·핵심 기술 14종 허가 대상 ㆍ한국 대학·연구실 중국",
      "forwarded_from": "",
      "document": "",
-     "views": "7.4K",
+     "views": "8.31K",
      "url": "https://t.me/FastStockNews/129977"
     },
     {
@@ -93,7 +103,7 @@
      "preview": "네이버 뉴스 | [단독] 삼성전자도 뚫렸다, 개인정보 1625건 유출…반도체 협력사 ‘해킹’ 여파 | 삼성전자 반도체 사업을 맡는 디바이스솔루션(DS) 부문의 외부 협력사가 해킹 당해 삼성전자가 사용하는 업무용 클라우드에 있던 임직원 개인정보 1600여건이 유출된 것으로 확인됐다. 해커는 협력사에서 훔친 접속 인증서",
      "forwarded_from": "",
      "document": "",
-     "views": "8.76K",
+     "views": "10.3K",
      "url": "https://t.me/FastStockNews/129976"
     },
     {
@@ -103,7 +113,7 @@
      "preview": "네이버 뉴스 | [속보] 트럼프 “대중 반도체 수출통제법 거부 않겠지만 서명도 않겠다”…법 발효 | “불필요한 법…미중관계 심각한 타격·美농민 피해” 대통령이 서명 않더라도 거부권 행사 않으면 법 발효 도널드 트럼프 미국 대통령이 대(對)중국 반도체 수출통제 강화법에 서명하지 않겠지만, 법안의 효력은 유지하겠다고",
      "forwarded_from": "",
      "document": "",
-     "views": "8.85K",
+     "views": "9.76K",
      "url": "https://t.me/FastStockNews/129975"
     },
     {
@@ -113,7 +123,7 @@
      "preview": "네이버 뉴스 | '과잠' 이어 '교복' 행진, 다음 주도 대학 총회 줄이어 | ◀ 앵커 ▶ 대법원장 탄핵소추를 규탄하며 학과 점퍼를 입고 행진을 벌인 대학생들에 이어 오늘은 중고등학생들이 교복을 입고 국회 앞에 모였습니다. 주말 사이 대학 학생 총회도 계속돼, 탄핵소추 규탄 결의안을 채택한 대",
      "forwarded_from": "",
      "document": "",
-     "views": "14.3K",
+     "views": "14.6K",
      "url": "https://t.me/FastStockNews/129974"
     },
     {
@@ -133,7 +143,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "13K",
+     "views": "13.3K",
      "url": "https://t.me/FastStockNews/129972"
     },
     {
@@ -143,7 +153,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "15.2K",
+     "views": "15.5K",
      "url": "https://t.me/FastStockNews/129969"
     },
     {
@@ -153,7 +163,7 @@
      "preview": "네이버 뉴스 | [속보] 중·고교생들도 27일 ‘조희대 탄핵 반대’ 집회 국회 앞서 연다 | 더불어민주당 등 범여권의 ‘조희대 대법원장 탄핵소추’에 반대하는 중·고교생 주도의 ‘12·27 청소년 교복행진’이 오는 27일 국회 앞에서 열린다. 26일 ‘12·27 청소년 교복행진’ 운영위원회에 따르면 전국에서",
      "forwarded_from": "",
      "document": "",
-     "views": "17.1K",
+     "views": "17.4K",
      "url": "https://t.me/FastStockNews/129968"
     },
     {
@@ -163,7 +173,7 @@
      "preview": "네이버 뉴스 | 월 1조달러 오가는 ‘무기한 선물’…서클도 시장 선점 나섰다 [크립토360] | 주식·원자재 등 전통 금융자산 기반 무기한 선물(Perpetual Futures·퍼프)의 월간 거래대금이 1조달러를 웃돌면서 글로벌 디지털자산 기업은 물론 해외 금융당국의 움직임도 분주해졌다. 미국이 개별 주식 기반",
      "forwarded_from": "",
      "document": "",
-     "views": "17.8K",
+     "views": "18.1K",
      "url": "https://t.me/FastStockNews/129967"
     },
     {
@@ -180,11 +190,51 @@
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 21,
+   "count": 25,
    "pages_read": 2,
-   "oldest_seen_kst": "2026-12-24 11:22",
-   "latest_kst": "2026-12-28 08:16",
+   "oldest_seen_kst": "2026-12-24 11:54",
+   "latest_kst": "2026-12-28 08:29",
    "posts": [
+    {
+     "id": 121626,
+     "kst": "2026-12-28 08:29",
+     "text": "중국 희토류 ‘전면 금지’ 검토…반도체법 보복 카드:코인리더스\nhttps://coinreaders.com/281417",
+     "preview": "CoinReaders | 중국 희토류 ‘전면 금지’ 검토…반도체법 보복 카드 | 중국 상무부가 25일 미국 반도체 수출통제법(S.6088)에 ‘확실하고 단호한 대응’을 예고한 가운데, 그 첫 후보로 희토류가 떠올랐다. 로이터는 23일(현지",
+     "forwarded_from": "",
+     "document": "",
+     "views": "935",
+     "url": "https://t.me/YeouidoStory2/121626"
+    },
+    {
+     "id": 121625,
+     "kst": "2026-12-28 08:28",
+     "text": "희토류 이어 光송수신기… 中, 새 반격카드 가능성|동아일보\nhttps://www.donga.com/news/Inter/article/all/20261228/135273293/2",
+     "preview": "동아일보 | 희토류 이어 光송수신기… 中, 새 반격카드 가능성 | 도널드 트럼프 미국 대통령이 대중(對中) 인공지능(AI) 반도체 수출 통제 강화 법안에 서명하겠다고 밝힌 가운데, 희토류에 이어 AI 데이터센터의 핵심 부품인 광트랜시버(광송수신기)가 중국의 새로운 반격 카드가 될 수 있단 분석이 나왔다. 시장 조사업체 카운터포인트리…",
+     "forwarded_from": "",
+     "document": "",
+     "views": "967",
+     "url": "https://t.me/YeouidoStory2/121625"
+    },
+    {
+     "id": 121624,
+     "kst": "2026-12-28 08:28",
+     "text": "유진투자\n네이버-두나무, 꼬여버린 승부수\n유진 인터넷/게임/우주 정의훈, 디지털자산 김세희\n👉\n보고서링크\n이번 자료에서는 지난 1년간 달라진 기업결합 환경과 향후 시나리오를 점검하고, 글로벌 산업 변화에 따른 양사의 사업별 시너지를 재검토했습니다.\n공정위의 네 차례의 전원회의에도 최종 발표는 내년으로 미뤄진 상황입니다. 향후 공정위가 조건부로 승인하더라도 금융당국의 인허가와 지분 규제 대응 등으로 거래종결이 장기화되는 시나리오에 무게를 두고 있습니다.\n다만 기업결합이 지연되는 사이 글로벌 디지털자산거래소와 결제사업자 간 사업 영역의 경계는 빠르게 허물어지고 있습니다. 이러한 산업 변화 속에서 양사의 결합이 지향하는 전략적 방향성은 여전히 유효하다고 판단합니다.\n감사합니다.\n[목차]\n1. 더뎌지는 기업 결합\n2. 빨라지는 산업 변화\n본 내용은 당사 컴플라이언스의 승인을 받아 발송되었습니다.",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "877",
+     "url": "https://t.me/YeouidoStory2/121624"
+    },
+    {
+     "id": 121623,
+     "kst": "2026-12-28 08:27",
+     "text": "[신한투자증권 김아람] LIG아큐버\n세 자릿수 이익 체력\n▶️\n스페이스X향 직납 여부 확인이 Key\n. 3년 만에 세 자릿수 이익 체력 회복. 향후 주가재료는 스페이스X에 무선망 최적화, 시험장비, 스몰셀 판매해 외형 성장 이어갈지 여부. 2027년초 스페이스X 미팅 결과에 주목\n▶️\n2026~2027년 확실한 이익 성장\n. 2026년 매출액과 영업이익으로 각각(이하 YoY) 2,680억원(+44%), 183억원(흑전) 전망. ① 빅데이터: LG유플러스 5G SA 전환 투자로 900~1,000억원 수혜 추정. ② Auto: 반도체 수급 차질로 그동안 유통하지 않았던 칩까지 현대모비스에 공급. 평년 대비 매출액 약 250억원 증가\n. 2027년 매출액 2,967억원(+11%), 영업이익 245억원(+34%) 전망. ③ KT향 스몰셀(+50억원), 방산(+120억원) 성과 기대. ④ 스페이스X향은 추정치에 반영하지 않음. 과거 D2D용 무선망 최적화 장비 직납 경험. 이번 지상망 투자로 무선망 최적화, 시험장비, 스몰셀 신규 공급 기회 있을지 지켜볼 필요\n▶️\n1개월 수익률 50%, 펀더멘털은 반영\n. 스페이스X 내러티브로 주가는 11월 저점 대비 2배 이상, 당사 추정치 기준 2027년 PER 21배까지 상승. 5G 업황 개선되거나 스페이스X향 추가 매출 기회 열린다면 실적 추정치와 멀티플 모두 상향 여지\n※ 원문 확인:\nhttp://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355677",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "906",
+     "url": "https://t.me/YeouidoStory2/121623"
+    },
     {
      "id": 121622,
      "kst": "2026-12-28 08:16",
@@ -192,7 +242,7 @@
      "preview": "프라임경제 | 온코닉테라퓨틱스, '자큐보' 국내외 동반 성장 '주목'…\"비만·항암 신약까지 모멘텀 풍부\" | \"자큐보 국내 월 처방 100억원 돌파…네수파립 2상 순항·비만 신약 OCN-501 첫 공개\"",
      "forwarded_from": "",
      "document": "",
-     "views": "514",
+     "views": "1.33K",
      "url": "https://t.me/YeouidoStory2/121622"
     },
     {
@@ -202,7 +252,7 @@
      "preview": "한국정경신문 | 대미 투자 1호 발전소..HD현대일렉트릭 변압기 계약·두산에너빌리티 터빈 조율 | [한국정경신문=정아람 기자] HD현대일렉트릭과 두산에너빌리티가 대미 투자 1호 발전소 사업에 합류한다. 착공 전 13조원대 자금을 먼저 보낸 뒤 나온 첫 국내 기업 성과다.핵심 가스터빈을 미국 GE버노바에 내줘 국내 건설사 시공 참여까지 넓혀야 한다. 28일 전력 업계에 따르면 HD현대일렉트릭은 엔시날 발전소 변압기를 따냈다. 2029년 가동할 1단계 물량으로 계약은 복수 건으로 나뉘어 체결됐다. 두산에너빌리티는 2031년부터 가동할 3·4단계 증기터빈…",
      "forwarded_from": "",
      "document": "",
-     "views": "665",
+     "views": "1.36K",
      "url": "https://t.me/YeouidoStory2/121621"
     },
     {
@@ -212,7 +262,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "876",
+     "views": "1.42K",
      "url": "https://t.me/YeouidoStory2/121620"
     },
     {
@@ -222,7 +272,7 @@
      "preview": "네이버 뉴스 | 삼성 로봇 美 안보장벽 넘었다…레인보우 'RB-Y1' 수출 재개 청신호 | 삼성전자의 로봇 자회사 레인보우로보틱스가 미국의 첨단 로봇 안보 규제에 가로막혔던 수출길을 다시 열었다. 주력 휴머노이드 로봇 'RB-Y1'이 미 국방부의 조건부 승인을 받으면서다. 24일 중국 경제매체 시나파이낸스",
      "forwarded_from": "",
      "document": "",
-     "views": "755",
+     "views": "1.12K",
      "url": "https://t.me/YeouidoStory2/121619"
     },
     {
@@ -232,7 +282,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "875",
+     "views": "1.21K",
      "url": "https://t.me/YeouidoStory2/121618"
     },
     {
@@ -242,7 +292,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "904",
+     "views": "1.18K",
      "url": "https://t.me/YeouidoStory2/121617"
     },
     {
@@ -252,7 +302,7 @@
      "preview": "네이버 뉴스 | 세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 | 몸체만 허용, 소프트웨어는 금지 中 의존하던 각국, 기술개발 타격 3줄 요약 ㆍ중국, 29일부터 로봇 핵심 기술 수출 통제 ㆍ휴머노이드 출하량 97% 장악, SW·핵심 기술 14종 허가 대상 ㆍ한국 대학·연구실 중국",
      "forwarded_from": "",
      "document": "",
-     "views": "934",
+     "views": "1.21K",
      "url": "https://t.me/YeouidoStory2/121616"
     },
     {
@@ -262,7 +312,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "935",
+     "views": "1.18K",
      "url": "https://t.me/YeouidoStory2/121615"
     },
     {
@@ -272,7 +322,7 @@
      "preview": "미래를 보는 창 - 전자신문 | 제조업 경기 전망, 내년 1분기 79로 하락…반도체는 역대 최고 | 새해 1분기 국내 제조업 경기 전망이 전 분기보다 악화된 것으로 나타났다. 내수 부진과 원자재 가격 부담 등이 원인이다. 반도체 업종은 인공지능(AI) 산업 호황에 힘입어 역대 최고치를 경신했다. 대한상공회의소(대한상의)는 전국 제조 기업 2393개사를 대상으로 조사한 '2027년 1분기 제조업 기업경기전망지수(BSI)'가 79로 집계됐다고 27일 밝혔다. 올해 4분기(86)보다 7포인트 하락한 수치다. 업종별로는 반도체 BSI가 151로 전",
      "forwarded_from": "",
      "document": "",
-     "views": "998",
+     "views": "1.24K",
      "url": "https://t.me/YeouidoStory2/121614"
     },
     {
@@ -282,7 +332,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.06K",
+     "views": "1.33K",
      "url": "https://t.me/YeouidoStory2/121613"
     },
     {
@@ -292,7 +342,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.06K",
+     "views": "1.33K",
      "url": "https://t.me/YeouidoStory2/121612"
     },
     {
@@ -302,7 +352,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.18K",
+     "views": "1.45K",
      "url": "https://t.me/YeouidoStory2/121611"
     },
     {
@@ -312,7 +362,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.21K",
+     "views": "1.51K",
      "url": "https://t.me/YeouidoStory2/121610"
     },
     {
@@ -322,7 +372,7 @@
      "preview": "이투데이 | 트럼프 “반도체 규제법에 中 대만 공격 불가피⋯3차 세계대전 가능성도” | 공화당 의원들에 메시지 발송상하원 의원에 긴급 회의 요구 ▲15일(현지시간) 미국 플로리다주 도럴에 위치한 트럼프 내셔널 도럴 마이애미 골프 클럽에",
      "forwarded_from": "",
      "document": "",
-     "views": "1.39K",
+     "views": "1.66K",
      "url": "https://t.me/YeouidoStory2/121607"
     },
     {
@@ -332,7 +382,7 @@
      "preview": "네이버 뉴스 | 트럼프 “對中 반도체 수출통제법 서명 않고 발효 허용” | 서명 방침 밝힌 지 사흘 만에 입장 번복 미중 관계 악화·美 농민 피해 가능성 주장 의회 감독 강화·첨단 반도체 밀반출 방지가 핵심 내용 도널드 트럼프 미국 대통령이 중국에 대한 반도체 수출통제를 강화하는 법안에 서",
      "forwarded_from": "",
      "document": "",
-     "views": "1.72K",
+     "views": "1.93K",
      "url": "https://t.me/YeouidoStory2/121606"
     },
     {
@@ -342,7 +392,7 @@
      "preview": "여의도뉴스서비스 | [오전 브리핑] 12월 28일(월) 07:30 | ■ 미국 증시 (15건) · 월가, 내년 유망주 'AI 하이퍼스케일러' 지목 (관련 기사 2건) — 뉴스1 · LG, 엔비디아·MS 동맹으로...구광모의 AI 승부수 [올해의 CEO] — 한경비즈니스 · [월가프리뷰]격동의 2026년 마무리...연준 의사록·AI 반등…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.82K",
+     "views": "2.06K",
      "url": "https://t.me/YeouidoStory2/121605"
     },
     {
@@ -352,7 +402,7 @@
      "preview": "여의도뉴스서비스 | [끄적끄적] 빵집 하나로 배우는 가치투자 [워런버핏과 찰리멍거] | 워런 버핏과 찰리 멍거의 차이점",
      "forwarded_from": "",
      "document": "",
-     "views": "3K",
+     "views": "3.15K",
      "url": "https://t.me/YeouidoStory2/121604"
     },
     {
@@ -362,7 +412,7 @@
      "preview": "네이버 뉴스 | ‘脫엔비디아’ 움직임 가속화…삼전닉스, 7세대 AI 메모리 패권전 본격화 | 7세대 고대역폭메모리(HBM)인 HBM4E를 둘러싼 주도권 경쟁이 본격화되고 있다. SK하이닉스가 엔비디아 등 고객사의 차기 인공지능(AI) 칩 개발을 지원하기 위해 HBM4E 조기 양산에 나섰고, 먼저 샘플을 출하",
      "forwarded_from": "",
      "document": "",
-     "views": "4.31K",
+     "views": "4.43K",
      "url": "https://t.me/YeouidoStory2/121603"
     },
     {
@@ -372,7 +422,7 @@
      "preview": "네이버 뉴스 | 다시 뛰는 현대차 로봇 기대감…CES서 사업화 밑그림 구체화할까 | 현대자동차그룹이 다음달 미국 라스베이거스에서 열리는 세계 최대 가전·IT(정보기술) 전시회 'CES 2027'에서 로봇 사업 확장 전략을 내놓는다. 올해 초 같은 무대에서 휴머노이드(인간형) 로봇 '아틀라스'로 비전",
      "forwarded_from": "",
      "document": "",
-     "views": "4.43K",
+     "views": "4.49K",
      "url": "https://t.me/YeouidoStory2/121602"
     },
     {
@@ -382,7 +432,7 @@
      "preview": "여의도뉴스서비스 | 동일제강 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "5.25K",
+     "views": "5.31K",
      "url": "https://t.me/YeouidoStory2/121601"
     },
     {
@@ -392,7 +442,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "5.32K",
+     "views": "5.38K",
      "url": "https://t.me/YeouidoStory2/121600"
     }
    ]
@@ -411,7 +461,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "244",
+     "views": "473",
      "url": "https://t.me/davidstocknew/55130"
     },
     {
@@ -421,7 +471,7 @@
      "preview": "서울경제 | 블룸에너지 훈풍에 LS일렉도 뛴다…누적 수주 5억弗 ‘AI 전력 동맹’ | 미국 연료전지 기업 블룸에너지의 주가가 강세를 보일 때마다 LS일렉트릭(LS ELECTRIC(010120)) 주가도 함께 오르고 있다. 블룸에너지로부터 따낸 누적 수주액이 5억 달러(약 6700억 원)를 넘어설 만큼 북미 인공지능(AI) 데이터센터 전력 인프라 시장에서",
      "forwarded_from": "",
      "document": "",
-     "views": "307",
+     "views": "523",
      "url": "https://t.me/davidstocknew/55129"
     },
     {
@@ -431,7 +481,7 @@
      "preview": "서울경제 | 외국인 코스피 비중 8개월來 최저…삼성전자는 17년 만에 최저 | 외국인의 반도체주 매도가 이어지면서 코스피 시가총액에서 차지하는 외국인 보유 비중이 8개월 만에 최저 수준으로 떨어졌다. 삼성전자 외국인 지분율도 글로벌 금융위기 직후 수준으로 낮아졌다. 최근 반도체주 반등과 함께 매도 압력이 완화되고 있지만 수급의 추세 전환을 판단하",
      "forwarded_from": "",
      "document": "",
-     "views": "415",
+     "views": "592",
      "url": "https://t.me/davidstocknew/55128"
     },
     {
@@ -441,7 +491,7 @@
      "preview": "국민일보 | “이제 중국의 대만 공격 불가피”⋯ 트럼프, 칩통제법에 경고 | 도널드 트럼프 미국 대통령이 공화당 의원들에게 대중 반도체 수출 통제법(칩 통제법)은 중국의 대만 공격을 불가피하게 만들 것이라고 경고했다고 미 온라인매체 악시오스가 보도했다. 27일(현지시간) 악시오스가 여러 소식통을 인용한 보도에 따르면 백악관은 성탄절 연휴 기간",
      "forwarded_from": "",
      "document": "",
-     "views": "461",
+     "views": "603",
      "url": "https://t.me/davidstocknew/55127"
     },
     {
@@ -451,7 +501,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "527",
+     "views": "634",
      "url": "https://t.me/davidstocknew/55126"
     },
     {
@@ -461,7 +511,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.29K",
+     "views": "1.34K",
      "url": "https://t.me/davidstocknew/55125"
     },
     {
@@ -471,7 +521,7 @@
      "preview": "YouTube | 반도체 이익추정치 하향 시작, 연말 연시 증시 가장 클 risk 5가지 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.48K",
+     "views": "1.52K",
      "url": "https://t.me/davidstocknew/55124"
     },
     {
@@ -481,7 +531,7 @@
      "preview": "YouTube | 2년 태워 준 후배에게 기름값 5만 원 얘기를 꺼냈더니, 여러분이라면? | 2년 태워 준 후배에게 기름값 5만 원 얘기를 꺼냈더니, 여러분이라면? 마흔여덟, 회사 과장이다. 같은 팀 서른넷 후배가 2년 전 우리 아파트 단지로 이사를 왔다. 회사까지 왕복 50킬로. 어차피 가는 길이니 같이 타자고 내가 먼저 말했다. 그날부터 매일 아침 7시 10분에 지하 주차장에서 태웠다. 기름값에 톨비까지 한 달 20만 원이 넘는다. 2년 동안 돈 얘기는 한 번도 안 했다. 그런데 후배는 커피 한 잔을 안 샀다. 그래서 처음으로 말을 꺼냈다.…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.67K",
+     "views": "1.7K",
      "url": "https://t.me/davidstocknew/55123"
     }
    ]
@@ -508,7 +558,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "10.2K",
+     "views": "10.4K",
      "url": "https://t.me/triple_stock/17838"
     },
     {
@@ -518,7 +568,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.1K",
+     "views": "3.13K",
      "url": "https://t.me/triple_stock/17837"
     }
    ]
@@ -537,7 +587,7 @@
      "preview": "네이버 뉴스 | 해킹 위협 고조에…삼성SDS, 보안 특화 서비스 확대 | 삼성SDS(삼성에스디에스(018260))가 외부 네트워크와 완전히 격리된 클라우드 서비스와 기업 기밀정보 유출 방지 솔루션을 잇달아 선보였다. 인공지능(AI) 활용에 따른 정보 유출 우려가 커지는 가운데 보안 특화",
      "forwarded_from": "",
      "document": "",
-     "views": "953",
+     "views": "1.08K",
      "url": "https://t.me/jeilstock/47900"
     },
     {
@@ -547,7 +597,7 @@
      "preview": "",
      "forwarded_from": "이지스스트레티지 리서치",
      "document": "",
-     "views": "1.12K",
+     "views": "1.22K",
      "url": "https://t.me/jeilstock/47899"
     },
     {
@@ -557,7 +607,7 @@
      "preview": "네이버 뉴스 | 삼성전자도 뚫렸다…협력사 해킹에 임직원 개인정보 유출 | 삼성전자 반도체 사업을 총괄하는 디바이스솔루션(DS) 부문에서 협력사 해킹 여파로 임직원 연락처 등 개인정보가 유출되는 사고가 발생했다. 27일 국회 정무위원회 소속 김형연 조국혁신당 의원이 개인정보보호위원회(개보위",
      "forwarded_from": "",
      "document": "",
-     "views": "1.11K",
+     "views": "1.21K",
      "url": "https://t.me/jeilstock/47898"
     },
     {
@@ -567,7 +617,7 @@
      "preview": "네이버 뉴스 | 코인베이스 성탄절에 해킹당해…1천억원대 유출 추정 | 코인베이스 \"버그 악용해 회사 자금 일부 유출\" 인정 온체인 분석서 1천158억원 추산…\"고객 자금 영향 없어\" 글로벌 가상자산 거래소 코인베이스가 성탄절인 이달 25일(현지시간) 해킹 공격을 받아 회사 자금 일부를",
      "forwarded_from": "",
      "document": "",
-     "views": "2.13K",
+     "views": "2.18K",
      "url": "https://t.me/jeilstock/47897"
     },
     {
@@ -577,7 +627,7 @@
      "preview": "네이버 뉴스 | 관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출 | 국내에 들어오는 입국자가 스마트폰 등으로 휴대품을 신고하는 관세청 여행자 휴대품 세관 신고 웹사이트가 해킹돼 약 86만 명의 이름, 생년월일, 여권번호 일부 등이 대거 유출되는 사건이 발생했다. 관세청은 22일 여행",
      "forwarded_from": "",
      "document": "",
-     "views": "2.35K",
+     "views": "2.4K",
      "url": "https://t.me/jeilstock/47896"
     }
    ]
@@ -596,7 +646,7 @@
      "preview": "더파마뉴스 | 컴패스, 실로시빈 우울증 치료제 'COMP360' FDA 우선심사…내년 7월 결론 | 컴패스 패스웨이즈, 치료저항성 우울증 대상 COMP360 신약허가신청 FDA 우선심사 접수 PDUFA 목표일 2027년 7월 4일…FDA \"조기 결정 계획\" 3상 2건서 6주 MADRS 점수 위약 대비 3.6·3.8점 개선",
      "forwarded_from": "",
      "document": "",
-     "views": "1.27K",
+     "views": "1.54K",
      "url": "https://t.me/pharmbiohana/12448"
     },
     {
@@ -606,7 +656,7 @@
      "preview": "Fierce Biotech | Tighter capital, more selective acquisitions, and fewer megadeals: PwC's '27 look ahead | PwC has shared its MedTech U.S. | PwC has shared its MedTech U.S. deals outlook for 2027, painting a stark picture of how trends might shape the coming year for the industry.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.3K",
+     "views": "1.52K",
      "url": "https://t.me/pharmbiohana/12447"
     },
     {
@@ -616,7 +666,7 @@
      "preview": "데일리팜 | [데일리팜]월가도 참여한 삼천당제약 400억 조달…세 가지가 없다 | 삼천당제약이 미국 월가의 대표적인 퀀트 투자회사 제인스트리트 등으로부터 400억원을 조달한다. 리픽싱과 풋옵션, 콜옵션이 모두 빠졌다. 삼천당제약은 지분 희석과 조기상환 부담을 줄였다. 투자자는 주가 하락에 대비한 안전장치를 포기하는 대신 주가 상승에 따른 수익 기회를 확보했다. 27일 금융감독원 전자공시시스템에 따르면 삼천당제약은 지난 24일 전환사채(CB) 100억원과 신…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.13K",
+     "views": "1.25K",
      "url": "https://t.me/pharmbiohana/12446"
     },
     {
@@ -626,7 +676,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.26K",
+     "views": "1.44K",
      "url": "https://t.me/pharmbiohana/12445"
     },
     {
@@ -636,7 +686,7 @@
      "preview": "Merck.com | Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA ® (pembrolizumab) as Adjuvant Therapy for… | Filing based on landmark Phase 3 INTerpath-001 data, which showed statistically and clinically significant improvement in recurrence-free survival and distant metastasis-free survival with intismeran plus KEYTRUDA versus standard-of-care KEYTRUDA alone for…",
      "forwarded_from": "",
      "document": "",
-     "views": "5.29K",
+     "views": "5.35K",
      "url": "https://t.me/pharmbiohana/12444"
     },
     {
@@ -646,7 +696,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.66K",
+     "views": "3.69K",
      "url": "https://t.me/pharmbiohana/12443"
     },
     {
