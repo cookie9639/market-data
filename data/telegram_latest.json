@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-29 08:35:26",
- "window_start_kst": "2026-12-28 10:35",
+ "generated_at_kst": "2026-12-29 08:42:25",
+ "window_start_kst": "2026-12-28 10:42",
  "trigger": "workflow_dispatch",
  "nq_futures": {
-  "price": 28232.75,
+  "price": 28212.75,
   "prev_close": 28184.75,
-  "change_pct": 0.17,
-  "time_kst": "2026-12-29 08:25"
+  "change_pct": 0.1,
+  "time_kst": "2026-12-29 08:32"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "머니투데이 | 삼성E&A, 안정적 수주와 현금흐름…목표가↑-신한 - 머니투데이 | 신한투자증권은 삼성E&A의 4분기 연결 매출액은 3조2000억원, 영업이익은 4465억원으로 전망했다. 4분기 신규수주는 관계사 공사 중심으로 약 2조6000억원에 이를 것으로 추정했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.52K",
+     "views": "3.34K",
      "url": "https://t.me/FastStockNews/130031"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "딜사이트 | 현대모비스·트랜시스 새 수장, CES서 첫 행보…로봇·전동화 고객 넓힌다 - 딜사이트 | 현대차그룹 주요 계열사 수장들이 내년 1월 미국 라스베이거스에서 열리는 세계 최대 정보기술(IT) 전시회 '국제전자제품박람회 2027(CES 2027)'에 총출동한다. 연말 인사로 수장이 바뀐 현대모비스와 현대트랜시스 대표이사 등이 참석할 것으로 알려졌다. 정의선 현대차그룹 회장도 2년 연속 CES를 찾아 그룹의 미래 사업 방향을 살필 것으로 전망된다.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.16K",
+     "views": "3.67K",
      "url": "https://t.me/FastStockNews/130030"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "메디파나뉴스 | 한미사이언스 투자사, 췌장암 치료기기 세계 첫 허가 - 메디파나뉴스 | 한미사이언스와 폴라리스AI파마가 투자한 이스라엘 바이오기업이 새로운 방사선 치료기술을 기반으로 췌장암 치료 시장에 진입한다. 기존 피부암과 두경부암에서 내부 장기에 발생한 암으로 치료 영역을 확대하는 데 성공하면서 국내 제약기업들의 투자 성과와 삼성서울병원이 추진 중인 임상 연구 협력에도 관심이 모아진다. 이스라엘 알파타우 메디컬(Alpha Tau Medi",
      "forwarded_from": "",
      "document": "",
-     "views": "3.21K",
+     "views": "4.42K",
      "url": "https://t.me/FastStockNews/130029"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "Wallstreetcn | 光模块涨价了？业内反馈：这种物料一直紧缺 - 华尔街见闻 | 光模块行业供需紧张推动现货价格上涨，800G产品已出现涨价，1.6T涨幅达25%至30%。上游缺料是核心原因，其中高端DSP受3nm、5nm先进制程产能限制，成为1.6T出货的关键瓶颈，且供应高度集中于迈威尔和博通。尽管厂商加速布局去DSP方案，但LightCounting认为，2027年前仍难以缓解缺料压力。",
      "forwarded_from": "",
      "document": "",
-     "views": "4.6K",
+     "views": "5.21K",
      "url": "https://t.me/FastStockNews/130028"
     },
     {
@@ -63,7 +63,7 @@
      "preview": "네이버 뉴스 | LS에코에너지 베트남 법인, 호찌민시전력공사 지중케이블 수주 | LS에코에너지의 베트남 생산법인 LS비나가 호찌민시 110kV 쑤언홍 변전소 인출선 신설 사업의 지중케이블 공급 입찰에서 645억1300만동(약 33억3108만원) 규모의 계약을 따냈다. 28일 현지 언론에 따르면",
      "forwarded_from": "",
      "document": "",
-     "views": "6.22K",
+     "views": "6.83K",
      "url": "https://t.me/FastStockNews/130027"
     },
     {
@@ -73,7 +73,7 @@
      "preview": "서울경제 | “미중 휴머노이드 싸움은 한국에 기회...산업 AI로 승부해야” | TDK벤처스는 전 세계적으로 초기 단계 기술 스타트업에 투자하는 벤처캐피털 회사다. 미국의 이족 보행 휴머노이드 로봇(인간 신체와 능력을 닮은 로봇) 기업인 애질리티 로보틱스, 사족 보행 휴머노이드 로봇 기업인 애니바이오틱스의 초기 투자사다. 57개 기업 포트폴리오를",
      "forwarded_from": "",
      "document": "",
-     "views": "7.53K",
+     "views": "7.83K",
      "url": "https://t.me/FastStockNews/130026"
     },
     {
@@ -83,7 +83,7 @@
      "preview": "네이버 뉴스 | [속보] 美전쟁부, CXMT 中군사기업 명단서 제외…법원 판결 근거 | 법원이 中기업 반박에 내린 판결에 따른 조치 전쟁부 “추가 또는 보완 사유 있으면 다시 지정” 美증시 메모리반도체 기업 경쟁 가열 우려로 하락 미국 전쟁부가 중국 최대 D램 업체인 창신메모리테크놀로지(CXMT)를 ‘",
      "forwarded_from": "",
      "document": "",
-     "views": "8.01K",
+     "views": "8.31K",
      "url": "https://t.me/FastStockNews/130025"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "뉴데일리 | 쿠바 때린 트럼프에도 유가는 뒷걸음 … 시장은 이란을 봤다 | 미국의 쿠바 공습에도 28일(현지시각) 국제유가는 하락 마감했다. 쿠바 사태가 원유 공급에 미치는 영향은 제한적이라는 판단이 우세한 가운데, 투자자들은 중동 원유 수급을 좌우할 미국과 이란의 협상 가능성에 더 주목했다.로이터 통신에 따르면 이날 런던 ICE선물거래소에서 브렌트유 2월 인도분은 전 거래일보다 0.72% 내린 배럴당 90.15달러에 거래를 마쳤다. 뉴욕상업거래소의 서부텍사스산원유(WTI) 2월물은 1.29% 하락한 79.89달러를 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "7.98K",
+     "views": "8.28K",
      "url": "https://t.me/FastStockNews/130024"
     },
     {
@@ -103,7 +103,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "8.45K",
+     "views": "8.76K",
      "url": "https://t.me/FastStockNews/130023"
     },
     {
@@ -113,7 +113,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, 미국 쿠바 공습 여파에 하락 마감 | 미국 뉴욕증시 주요 지수가 미국의 쿠바 공습 여파 등으로 하락 마감했습니다. 현지 시각 28일 미국 뉴욕증시에서 다우존스30 산업평균지수는 전 거래일보다 57.23포인트(0.11%) 내린 50,481.92에 마감했습",
      "forwarded_from": "",
      "document": "",
-     "views": "8.41K",
+     "views": "8.71K",
      "url": "https://t.me/FastStockNews/130022"
     },
     {
@@ -240,7 +240,7 @@
      "id": 130008,
      "kst": "2026-12-28 13:56",
      "text": "✅\n아모텍, 희토류 자석 대체 겨냥 ‘페라이트 모터’ 기술…美 특허 2건 동시 확보 (상승 이유)\nhttps://www.market-ink.co.kr/news/articleView.html?idxno=17638",
-     "preview": "",
+     "preview": "마켓잉크 | 아모텍, 희토류 자석 대체 겨냥 ‘페라이트 모터’ 기술…美 특허 2건 동시 확보 - 마켓잉크 | 국제출원 2년 10개월 만에 등록…두 특허 모두 제13항에 페라이트 자석 명시中 희토류 수출통제에 車업계 공급망 불안…전기차 배터리·구동모터 냉각용 워터펌프에 적",
      "forwarded_from": "",
      "document": "",
      "views": "17.4K",
@@ -330,11 +330,21 @@
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 60,
-   "pages_read": 4,
-   "oldest_seen_kst": "2026-12-28 09:54",
-   "latest_kst": "2026-12-29 08:27",
+   "count": 58,
+   "pages_read": 3,
+   "oldest_seen_kst": "2026-12-28 10:38",
+   "latest_kst": "2026-12-29 08:41",
    "posts": [
+    {
+     "id": 121727,
+     "kst": "2026-12-29 08:41",
+     "text": "[흥국 지주/유통/상사 박종렬] 12/29(화)\n동원산업(006040)-실적 개선과 주주환원 확대→재평가\n■4Q26 Preview: OP 1,132억원(+3% YoY), 호실적 전망\n- 4분기 연결기준 매출액 2.4조원(+3.7% YoY), 영업이익 1,132억원(+3.3% YoY)으로 전분기에 이어 비교적 양호한 영업실적을 기록할 전망\n- 2026년 연간 연결기준 매출액 10.3조원(+7.1% YoY), 영업이익 5,602억원(+8.6% YoY)으로 수정 전망\n■2027년: 대내외 불확실성에도 견조한 영업실적 지속 전망\n- 대내외 매크로 변수의 불확실성에도 불구하고, 수산과 식품가공∙유통, 포장, 물류, 건설 등 다양한 사업 포트폴리오에 힘입어 내년 영업실적도 견조한 흐름이 가능할 전망\n- 2027년 연간 연결기준 매출액 10.5조원(+2.4% YoY), 영업이익 6,056억원(+8.1% YoY)으로 전망\n■투자의견 BUY, 목표주가 54,000원 상향\n- 상장사(동원시스템즈)와 비상장사 가치 상승을 반영해 목표주가를 상향 조정\n- 주주환원 확대를 위한 다방면의 노력과 주식시장과의 소통 등이 추가된다면 재평가가 좀 더 빠르게 진행될 것이라 판단\n참조:\nhttps://buly.kr/BIYD6NJ",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "241",
+     "url": "https://t.me/YeouidoStory2/121727"
+    },
     {
      "id": 121726,
      "kst": "2026-12-29 08:27",
@@ -342,7 +352,7 @@
      "preview": "프라임경제 | 루닛, 2027년 빅테크 데이터 니즈 확대 '수혜'…\"AI 진단 기반 임상 성공확률 개선 주도\" | \"지분 매각 악재 딛고 2027년 도약 준비…우호지분 확보 시 기업가치 긍정적\"",
      "forwarded_from": "",
      "document": "",
-     "views": "725",
+     "views": "1.09K",
      "url": "https://t.me/YeouidoStory2/121726"
     },
     {
@@ -352,7 +362,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.06K",
+     "views": "1.36K",
      "url": "https://t.me/YeouidoStory2/121725"
     },
     {
@@ -362,7 +372,7 @@
      "preview": "Wallstreetcn | 光模块涨价了？业内反馈：这种物料一直紧缺 - 华尔街见闻 | 光模块行业供需紧张推动现货价格上涨，800G产品已出现涨价，1.6T涨幅达25%至30%。上游缺料是核心原因，其中高端DSP受3nm、5nm先进制程产能限制，成为1.6T出货的关键瓶颈，且供应高度集中于迈威尔和博通。尽管厂商加速布局去DSP方案，但LightCounting认为，2027年前仍难以缓解缺料压力。",
      "forwarded_from": "",
      "document": "",
-     "views": "1.06K",
+     "views": "1.3K",
      "url": "https://t.me/YeouidoStory2/121724"
     },
     {
@@ -372,7 +382,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.09K",
+     "views": "1.24K",
      "url": "https://t.me/YeouidoStory2/121723"
     },
     {
@@ -382,7 +392,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.21K",
+     "views": "1.33K",
      "url": "https://t.me/YeouidoStory2/121722"
     },
     {
@@ -392,7 +402,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.06K",
+     "views": "1.15K",
      "url": "https://t.me/YeouidoStory2/121721"
     },
     {
@@ -402,7 +412,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.09K",
+     "views": "1.21K",
      "url": "https://t.me/YeouidoStory2/121720"
     },
     {
@@ -412,7 +422,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.27K",
+     "views": "1.36K",
      "url": "https://t.me/YeouidoStory2/121719"
     },
     {
@@ -422,7 +432,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.09K",
+     "views": "1.18K",
      "url": "https://t.me/YeouidoStory2/121718"
     },
     {
@@ -432,7 +442,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.09K",
+     "views": "1.18K",
      "url": "https://t.me/YeouidoStory2/121717"
     },
     {
@@ -442,7 +452,7 @@
      "preview": "미래를 보는 창 - 전자신문 | 美 국방부, 中 CXMT '군사기업' 명단서 제외…K-메모리 견제 변수 부상 | 미국 국방부가 중국 최대 D램 제조사 창신메모리테크놀로지(CXMT)를 '중국 군사기업' 명단에서 제외하기로 했다. 미국의 대중국 첨단 반도체 통제가 강화되는 국면에서 중국 메모리 기업이 사실상 법적 승리를 거두면서 글로벌 메모리 시장의 경쟁 심화 우려가 커지고 있다. 28일(현지시간) 로이터통신에 따르면 미 국방부는 이날 연방관보 공고를 통해 중국군 지원 의혹 기업 명단에서 CXMT를 삭제한다고 밝혔다. 이번 조치는 지난 8월 18일 미 연방항",
      "forwarded_from": "",
      "document": "",
-     "views": "1.35K",
+     "views": "1.44K",
      "url": "https://t.me/YeouidoStory2/121716"
     },
     {
@@ -452,7 +462,7 @@
      "preview": "뉴데일리 | 쿠바 공습에 中 반도체 규제까지 … 뉴욕증시 3대 지수 일제히 하락 | 미국의 쿠바 공습과 대중국 반도체 수출 규제가 겹치면서 뉴욕증시가 일제히 하락했다. 지정학적 긴장과 미중 기술 갈등이 투자심리를 위축시킨 가운데, 연말 거래 부진까지 겹쳤다.로이터 통신과 연합뉴스에 따르면 28일(현지시각) 뉴욕증권거래소에서 다우존스30 산업평균지수는 전 거래일 대비 0.11% 내린 5만481.92에 거래를 마쳤다. 스탠더드앤드푸어스(S&P)500 지수는 0.16% 하락한 7418.97, 기술주 중심의 나스닥 종합...",
      "forwarded_from": "",
      "document": "",
-     "views": "1.87K",
+     "views": "1.96K",
      "url": "https://t.me/YeouidoStory2/121715"
     },
     {
@@ -462,7 +472,7 @@
      "preview": "여의도뉴스서비스 | [오전 브리핑] 12월 29일(화) 07:30 | ■ 핵심 요약 (AI) · 뉴욕증시는 미국의 쿠바 공습 소식과 대중 AI 칩·반도체 규제 부담, 기술주 약세로 일제히 하락 출발하거나 하락세를 보였다. · WTI는 80달러가 붕괴됐고, 미국 11월 상품 무역적자는 AI 설비투자 영향 속에 사상 최대를 기록했다. · …",
      "forwarded_from": "",
      "document": "",
-     "views": "1.93K",
+     "views": "2.02K",
      "url": "https://t.me/YeouidoStory2/121714"
     },
     {
@@ -472,7 +482,7 @@
      "preview": "프라임경제 | 정부, '금융권·가상자산 PQC 전환' 공식화…'수주·상용화 레퍼런스' 보유 기업 '재평가' | \"예산 집행 본격화 시 검증받은 보안 기업 중심의 수주 경쟁이 가속화될 것\"",
      "forwarded_from": "",
      "document": "",
-     "views": "4.41K",
+     "views": "4.44K",
      "url": "https://t.me/YeouidoStory2/121713"
     },
     {
@@ -492,7 +502,7 @@
      "preview": "네이버 뉴스 | 中 지리자동차, 위성 72기로 독자 통신망 구축했다 | 중국 자동차기업 지리자동차가 저궤도 위성 72기로 독자적인 통신망을 구축했다. 이동통신망이 닿지 않는 산간 지역이나 해상에서도 차량과 선박의 위치를 파악하고 긴급 구조를 요청할 수 있는 통신망이다. 28일 씨넷재팬에",
      "forwarded_from": "",
      "document": "",
-     "views": "2.85K",
+     "views": "2.88K",
      "url": "https://t.me/YeouidoStory2/121711"
     },
     {
@@ -502,7 +512,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.23K",
+     "views": "2.26K",
      "url": "https://t.me/YeouidoStory2/121710"
     },
     {
@@ -512,7 +522,7 @@
      "preview": "서울경제 | [속보] 트럼프 “미군, 쿠바 정밀 타격 단행”",
      "forwarded_from": "",
      "document": "",
-     "views": "2.66K",
+     "views": "2.69K",
      "url": "https://t.me/YeouidoStory2/121709"
     },
     {
@@ -542,7 +552,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261228코스닥거래량급증종목.pdf",
-     "views": "3.08K",
+     "views": "3.11K",
      "url": "https://t.me/YeouidoStory2/121705"
     },
     {
@@ -552,7 +562,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.46K",
+     "views": "3.49K",
      "url": "https://t.me/YeouidoStory2/121704"
     },
     {
@@ -572,7 +582,7 @@
      "preview": "파이낸셜뉴스 | 보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매주 회의\" | 현대자동차그룹 로봇 계열사 보스턴다이내믹스가 휴머노이드 로봇 '아틀라스'의 손을 관리할 프로그램 총괄을 뽑는다. 초기 설계부터 양산까지 관리하는 것으로, 한국 공급사와 매주 한 차례 이상 회의할 수 있도록 했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.58K",
+     "views": "3.61K",
      "url": "https://t.me/YeouidoStory2/121702"
     },
     {
@@ -582,7 +592,7 @@
      "preview": "여의도뉴스서비스 | 제주은행 상세 기업분석 — 여의도뉴스서비스 | 홍길동님이 공유한 기업분석 리포트입니다. 여의도뉴스서비스 회원가입(1분) 후 볼 수 있어요.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.41K",
+     "views": "3.44K",
      "url": "https://t.me/YeouidoStory2/121701"
     },
     {
@@ -622,7 +632,7 @@
      "preview": "이투데이 | 가스터빈 2031년 물량까지 예약…두산에너빌리티, 원전 수주 공백 메운다 | 가스·수소 및 복합발전 수주 연간 목표 초과2031년 출하 물량까지 예약받고 있어고수익 사업 비중 확대에 수익성 개선 기대 ▲두산에너빌리티 창원 본사",
      "forwarded_from": "",
      "document": "",
-     "views": "3.26K",
+     "views": "3.29K",
      "url": "https://t.me/YeouidoStory2/121697"
     },
     {
@@ -659,7 +669,7 @@
      "id": 121693,
      "kst": "2026-12-28 13:57",
      "text": "아모텍, 희토류 자석 대체 겨냥 ‘페라이트 모터’ 기술…美 특허 2건 동시 확보\nhttps://www.market-ink.co.kr/news/articleView.html?idxno=17638",
-     "preview": "",
+     "preview": "마켓잉크 | 아모텍, 희토류 자석 대체 겨냥 ‘페라이트 모터’ 기술…美 특허 2건 동시 확보 - 마켓잉크 | 국제출원 2년 10개월 만에 등록…두 특허 모두 제13항에 페라이트 자석 명시中 희토류 수출통제에 車업계 공급망 불안…전기차 배터리·구동모터 냉각용 워터펌프에 적",
      "forwarded_from": "",
      "document": "",
      "views": "3.05K",
@@ -742,7 +752,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.19K",
+     "views": "3.22K",
      "url": "https://t.me/YeouidoStory2/121685"
     },
     {
@@ -802,7 +812,7 @@
      "preview": "이데일리 | 박민우 \"내년은 자율주행 가속의 해\"…엔비디아·자체 AI 실전 경쟁 | 현대자동차그룹이 내년 자율주행 기술 개발에 한층 속도를 낸다. 엔비디아의 자율주행 솔루션과 자체 개발한 인공지능의 성능을 실제 도로에서 비교·검증하고 글로벌 선도 기업과의 기술 격차를 빠르게 좁힌다는 전략이다.  박민우 현대차·기아 첨단차량플랫폼(AVP)본부장 겸 포...",
      "forwarded_from": "",
      "document": "",
-     "views": "3.34K",
+     "views": "3.37K",
      "url": "https://t.me/YeouidoStory2/121679"
     },
     {
@@ -872,7 +882,7 @@
      "preview": "네이버 뉴스 | 국제선 SAF 의무화…2030년 혼합비율 3% 확정 | 정부가 국제선 항공편에 지속가능항공유(SAF) 혼합을 의무화하는 제도의 세부 이행방안을 확정했다. 2027년 1%로 시작하는 SAF 혼합의무비율은 2030년 3%까지 높이기로 했다. 정유업계의 공급 부담과 항공업계의",
      "forwarded_from": "",
      "document": "",
-     "views": "2.47K",
+     "views": "2.5K",
      "url": "https://t.me/YeouidoStory2/121672"
     },
     {
@@ -892,7 +902,7 @@
      "preview": "비즈니스포스트 | 현대차 보스턴다이나믹스 캐나다 육군에 사족보행 로봇 '스팟' 납품, 폭발물 처리에 투입 | 현대차 보스턴다이나믹스 캐나다 육군에 사족보행 로봇 '스팟' 납품, 폭발물 처리에 투입",
      "forwarded_from": "",
      "document": "",
-     "views": "2.83K",
+     "views": "2.86K",
      "url": "https://t.me/YeouidoStory2/121669"
     },
     {
@@ -904,36 +914,6 @@
      "document": "",
      "views": "2.92K",
      "url": "https://t.me/YeouidoStory2/121668"
-    },
-    {
-     "id": 121667,
-     "kst": "2026-12-28 10:38",
-     "text": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-     "preview": "AI타임스 | 젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\" | 젠슨 황 엔비디아 CEO가 자체 언어 모델 '네모트론(Nemotron)'의 성능을 세계 최고 수준에 근접하도록 끌어올리겠다고 밝혔다. 오픈AI나 앤트로픽 등과 범",
-     "forwarded_from": "",
-     "document": "",
-     "views": "2.89K",
-     "url": "https://t.me/YeouidoStory2/121667"
-    },
-    {
-     "id": 121666,
-     "kst": "2026-12-28 10:36",
-     "text": "\"제발 새 전쟁 시작 말라\"…트럼프 쿠바 위협에 공화당도 반기\nhttps://www.edaily.co.kr/News/Read?newsId=02420646645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "2.89K",
-     "url": "https://t.me/YeouidoStory2/121666"
-    },
-    {
-     "id": 121665,
-     "kst": "2026-12-28 10:36",
-     "text": "車 만들듯 로봇 찍어낸다… 완성차 업체들, 내년 휴머노이드 양산 경쟁\nhttps://cbiz.chosun.com/svc/bulletin/bulletin_art.html?contid=2026122800984",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "2.87K",
-     "url": "https://t.me/YeouidoStory2/121665"
     }
    ]
   },
@@ -951,7 +931,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "162",
+     "views": "294",
      "url": "https://t.me/davidstocknew/55148"
     },
     {
@@ -961,7 +941,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "473",
+     "views": "529",
      "url": "https://t.me/davidstocknew/55147"
     },
     {
@@ -971,7 +951,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "703",
+     "views": "748",
      "url": "https://t.me/davidstocknew/55146"
     },
     {
@@ -981,7 +961,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "726",
+     "views": "767",
      "url": "https://t.me/davidstocknew/55145"
     },
     {
@@ -991,7 +971,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "735",
+     "views": "767",
      "url": "https://t.me/davidstocknew/55144"
     },
     {
@@ -1001,7 +981,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "752",
+     "views": "778",
      "url": "https://t.me/davidstocknew/55143"
     },
     {
@@ -1011,7 +991,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "786",
+     "views": "814",
      "url": "https://t.me/davidstocknew/55142"
     },
     {
@@ -1021,7 +1001,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "753",
+     "views": "781",
      "url": "https://t.me/davidstocknew/55141"
     },
     {
@@ -1031,7 +1011,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1K",
+     "views": "1.01K",
      "url": "https://t.me/davidstocknew/55140"
     },
     {
@@ -1041,7 +1021,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "885",
+     "views": "894",
      "url": "https://t.me/davidstocknew/55139"
     },
     {
@@ -1051,7 +1031,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.15K",
+     "views": "1.17K",
      "url": "https://t.me/davidstocknew/55138"
     },
     {
@@ -1061,7 +1041,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "934",
+     "views": "947",
      "url": "https://t.me/davidstocknew/55137"
     },
     {
@@ -1071,7 +1051,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.65K",
+     "views": "1.66K",
      "url": "https://t.me/davidstocknew/55136"
     },
     {
@@ -1081,7 +1061,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.9K",
+     "views": "2.92K",
      "url": "https://t.me/davidstocknew/55135"
     },
     {
@@ -1091,7 +1071,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.49K",
+     "views": "1.5K",
      "url": "https://t.me/davidstocknew/55134"
     },
     {
@@ -1118,7 +1098,7 @@
   },
   "newszzang": {
    "name": "세모뉴",
-   "count": 11,
+   "count": 10,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 13:41",
    "latest_kst": "2026-12-28 17:33",
@@ -1130,7 +1110,7 @@
      "preview": "뉴스토마토 | (단독)'100만원' 미프진 비용 낮아질까…정부, 검사·진찰비 건보 적용 검토 | 원내 투약·경과 관찰 의무…수술비 맞먹는 비용",
      "forwarded_from": "",
      "document": "",
-     "views": "1.31K",
+     "views": "1.32K",
      "url": "https://t.me/newszzang/38054"
     },
     {
@@ -1140,7 +1120,7 @@
      "preview": "네이버 뉴스 | [속보]트럼프 \"쿠바 공습 성공… 아바나 군사시설·조선소 파괴\" | 도널드 트럼프 미국 대통령이 쿠바에 대한 정밀 타격을 단행했다고 밝혔습니다. 트럼프 미국 대통령은 쿠바의 공격용 드론과 미사일 프로그램을 제거하기 위해 미군이 쿠바에 대한 정밀 타격을 단행했다고 28일(현지시간) 밝",
      "forwarded_from": "",
      "document": "",
-     "views": "1.4K",
+     "views": "1.41K",
      "url": "https://t.me/newszzang/38053"
     },
     {
@@ -1150,7 +1130,7 @@
      "preview": "네이버 뉴스 | 이란, 트럼프 쿠바 공습에 \"국제법 노골적 위반…최고강도 규탄\" | 도널드 트럼프 미국 행정부가 쿠바의 공격용 드론·미사일 전력 제거를 명분으로 한 공습 개시를 발표한 가운데, 미국과 전쟁 중인 이란 정부가 미국을 강력 규탄했다. 에스마일 바가이 이란 외무부 대변인은 28일(현지 시",
      "forwarded_from": "",
      "document": "",
-     "views": "1.35K",
+     "views": "1.36K",
      "url": "https://t.me/newszzang/38052"
     },
     {
@@ -1222,16 +1202,6 @@
      "document": "",
      "views": "1.26K",
      "url": "https://t.me/newszzang/38045"
-    },
-    {
-     "id": 38044,
-     "kst": "2026-12-28 10:39",
-     "text": "https://www.impacton.net/news/articleView.html?idxno=31277",
-     "preview": "IMPACT ON(임팩트온) | 중국, 태양광·배터리 ‘저가 경쟁’에 칼 빼들었다… 2027년 생산능력 조정·수출세 혜택 폐지 - IMPACT ON(임팩트온) | 중국 정부가 2027년 태양광과 리튬배터리 산업의 생산능력 조정에 나선다. 내년 1월부터 배터리 제품의 수출 부가가치세 환급 혜택도 폐지한다. 26일(현지시각)",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.23K",
-     "url": "https://t.me/newszzang/38044"
     }
    ]
   },
@@ -1249,7 +1219,7 @@
      "preview": "Daum | 한스경제 | [단독] 미국, CXMT 군사기업 명단 제외…삼성·SK ‘비상’ | | 서울=한스경제 고예인 기자 | 미국 국방부가 중국 최대 D램 제조사 창신메모리테크놀로지(CXMT)를 '중국 군사기업 명단(1260H)'에서 제외하기로 결정했다. 삼성전자와 SK하이닉스를 추격 중인 중국 대표 메모리 기업의 대외 규제 장벽이 일부 낮아지면서 글로벌 메모리 시장이 요동치고 있다. 28일(현지시간) 미국 연방관보와 외신 등에 따르면 미국 국방",
      "forwarded_from": "",
      "document": "",
-     "views": "1.1K",
+     "views": "1.12K",
      "url": "https://t.me/triple_stock/17850"
     },
     {
@@ -1259,7 +1229,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.07K",
+     "views": "2.09K",
      "url": "https://t.me/triple_stock/17849"
     },
     {
@@ -1269,7 +1239,7 @@
      "preview": "네이버 뉴스 | 美, 중국 D램 기업 CXMT '군사기업 명단'서 제외 | 미국이 중국 최대 D램 제조사인 창신메모리테크놀로지(CXMT)를 중국 군사기업 명단에서 제외하기로 했다. 미국의 첨단 반도체 수출통제 강화법을 둘러싸고 미중 갈등이 다시 고조되는 가운데 나온 조치여서 주목된다. 美",
      "forwarded_from": "",
      "document": "",
-     "views": "2.71K",
+     "views": "2.74K",
      "url": "https://t.me/triple_stock/17848"
     },
     {
@@ -1298,7 +1268,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "610",
+     "views": "687",
      "url": "https://t.me/jeilstock/47916"
     },
     {
@@ -1308,7 +1278,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.05K",
+     "views": "1.09K",
      "url": "https://t.me/jeilstock/47915"
     },
     {
@@ -1318,7 +1288,7 @@
      "preview": "네이버 뉴스 | 뉴욕증시, 美 반도체 수출통제 강화·쿠바 공격 여파에 하락 마감 | 미국 뉴욕증시의 3대 주요 지수가 28일(현지 시각) 일제히 하락했다. 미국의 대중(對中) 반도체 수출통제 강화법 발효 가능성에 반도체주를 비롯한 주요 기술주가 약세를 보인 데다 미국의 쿠바 군사작전으로 지정학적 긴",
      "forwarded_from": "",
      "document": "",
-     "views": "958",
+     "views": "998",
      "url": "https://t.me/jeilstock/47914"
     },
     {
@@ -1328,7 +1298,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.82K",
+     "views": "1.84K",
      "url": "https://t.me/jeilstock/47913"
     },
     {
@@ -1338,7 +1308,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.77K",
+     "views": "1.79K",
      "url": "https://t.me/jeilstock/47912"
     },
     {
@@ -1348,7 +1318,7 @@
      "preview": "네이버 뉴스 | 쿠바 대통령 \"공격 무기 없어...확전 피하기 위해 모든 노력할 것\" | 미겔 디아스카넬 쿠바 대통령은 미국의 공습과 관련해 \"미국이 내세운 구실은 거짓\"이라며 \"쿠바는 미국을 타격하기 위한 공격용 무기를 구매하거나 개발한 적이 없으며, 앞으로도 그럴 일은 없을 것\"이라고 밝혔습니다. 디",
      "forwarded_from": "",
      "document": "",
-     "views": "1.58K",
+     "views": "1.59K",
      "url": "https://t.me/jeilstock/47911"
     },
     {
@@ -1358,7 +1328,7 @@
      "preview": "네이버 뉴스 | 이란전과 다른 쿠바 공습…글로벌 경제 충격 제한적인 이유는 | 미국의 쿠바 공습이 글로벌 경제에 미치는 영향은 제한적일 것이라는 분석이 나온다. 쿠바가 주요 에너지 생산국이 아닌 데다 미국의 장기 경제제재로 글로벌 교역망에서 차지하는 비중도 작기 때문이다. 다만 군사적 긴장이",
      "forwarded_from": "",
      "document": "",
-     "views": "1.52K",
+     "views": "1.54K",
      "url": "https://t.me/jeilstock/47910"
     },
     {
@@ -1368,7 +1338,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.88K",
+     "views": "1.89K",
      "url": "https://t.me/jeilstock/47909"
     },
     {
@@ -1378,7 +1348,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.03K",
+     "views": "2.04K",
      "url": "https://t.me/jeilstock/47908"
     },
     {
@@ -1388,7 +1358,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2K",
+     "views": "2.01K",
      "url": "https://t.me/jeilstock/47907"
     },
     {
@@ -1398,7 +1368,7 @@
      "preview": "네이버 뉴스 | 금융당국, 양자컴퓨터發 보안 위협 대응…전 금융권 PQC 전환 추진 | 금융당국이 양자기술 시대에 대비해 금융권의 양자내성암호(PQC) 전환을 추진한다. 기존 암호체계가 양자컴퓨터와 인공지능(AI) 기술 발전으로 해킹 위협에 노출될 수 있다는 우려가 커지면서 금융시스템 전반의 보안 체계",
      "forwarded_from": "",
      "document": "",
-     "views": "2.08K",
+     "views": "2.09K",
      "url": "https://t.me/jeilstock/47906"
     }
    ]
@@ -1417,7 +1387,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.02K",
+     "views": "1.12K",
      "url": "https://t.me/pharmbiohana/12459"
     },
     {
@@ -1427,7 +1397,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.95K",
+     "views": "3.98K",
      "url": "https://t.me/pharmbiohana/12458"
     },
     {
@@ -1437,7 +1407,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.06K",
+     "views": "3.08K",
      "url": "https://t.me/pharmbiohana/12456"
     },
     {
@@ -1447,7 +1417,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "6.75K",
+     "views": "6.78K",
      "url": "https://t.me/pharmbiohana/12455"
     },
     {
@@ -1457,7 +1427,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.08K",
+     "views": "4.1K",
      "url": "https://t.me/pharmbiohana/12454"
     },
     {
@@ -1467,7 +1437,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.82K",
+     "views": "4.83K",
      "url": "https://t.me/pharmbiohana/12453"
     },
     {
@@ -1477,7 +1447,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "5.03K",
+     "views": "5.04K",
      "url": "https://t.me/pharmbiohana/12452"
     },
     {
@@ -1487,7 +1457,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "5.89K",
+     "views": "5.9K",
      "url": "https://t.me/pharmbiohana/12451"
     },
     {
@@ -1497,7 +1467,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.55K",
+     "views": "4.56K",
      "url": "https://t.me/pharmbiohana/12450"
     }
    ]
