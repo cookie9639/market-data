@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-29 05:44:09",
- "window_start_kst": "2026-12-28 07:44",
+ "generated_at_kst": "2026-12-29 05:49:00",
+ "window_start_kst": "2026-12-28 07:49",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 28171.25,
+  "price": 28177.5,
   "prev_close": 28272.5,
-  "change_pct": -0.36,
-  "time_kst": "2026-12-29 05:34"
+  "change_pct": -0.34,
+  "time_kst": "2026-12-29 05:38"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "Naver | 폭증하는 AI 트래픽, 차세대 통신 인프라 DAS가 답이다! | 안녕하세요  김과장입니다. 최근 AI 산업의 흐름을 살펴보면 반도체와 데이터센터에 대한 관심이 상당히 높습니다. 하지만 AI 산업이 발전할수록 함께 성장할 수 있는 분야가 있습니다. 바로 통신 인프라입니다. 앞으로 AI 에이전트, AI 글라스, 자율주행 등 다양한 AI",
      "forwarded_from": "",
      "document": "",
-     "views": "8.99K",
+     "views": "9.02K",
      "url": "https://t.me/FastStockNews/130021"
     },
     {
@@ -353,7 +353,7 @@
      "preview": "www.popcornnews.net | 삼기에너지솔루션즈, ESS 냉각 부품으로 사업 확대…美 AI 데이터센터 시장 겨냥 - 팝콘뉴스 | (팝콘뉴스=백청운 기자) 삼기에너지솔루션즈가 에너지저장장치(ESS)용 전력변환장치(PCS) 냉각 부품 시장에 진출한다. 배터리 부품 분야에서 쌓아온 설계·제조 기술을 활용해 인공지능(AI) 데이터센터 확산에 따...",
      "forwarded_from": "",
      "document": "",
-     "views": "12.2K",
+     "views": "12.3K",
      "url": "https://t.me/FastStockNews/129987"
     },
     {
@@ -482,7 +482,7 @@
      "preview": "네이버 뉴스 | 中 희토류 의존도 낮춰라…K기업, '美 특허 선점' 경쟁 | 중국에 편중된 희토류 공급망을 둘러싸고 글로벌 자원 패권 경쟁이 격화되면서 국내 기업들이 희토류 대체 기술의 미국 특허 확보에 속도를 내고 있다. 전기차·가전·로봇 등 전동화 산업 전반에서 희토류 의존도를 낮추려는",
      "forwarded_from": "",
      "document": "",
-     "views": "4.08K",
+     "views": "4.09K",
      "url": "https://t.me/YeouidoStory2/121712"
     },
     {
@@ -532,7 +532,7 @@
      "preview": "여의도뉴스서비스 | [장마감 브리핑] 12월 28일(월) 16:00 | ■ 핵심 요약 (AI) · 코스피는 미국 반도체 수출법 불확실성 속에 107.34포인트(2.05%) 내린 5139.09로 마감했다. · 코스닥은 0.47포인트(0.06%) 오른 737.70으로 강보합 마감했다. · 코스피는 개인 순매도 영향이 언급되며 2%대 하락 마…",
      "forwarded_from": "",
      "document": "",
-     "views": "2.78K",
+     "views": "2.79K",
      "url": "https://t.me/YeouidoStory2/121707"
     },
     {
@@ -562,7 +562,7 @@
      "preview": "YTN | 정부, 내년부터 금융권 '양자내성암호 전환' 로드맵 추진 | 양자컴퓨터의 발전으로 기존 암호체계가 무력화될 가능성에 대비해 정부가 금융권의 양자내성암호 전환 로드맵을 마련하고 단계적으로 추진하기로 했습니다. 금융위원회는 오늘(28일) 신진창 부위원장 주재로 금융감독원과 금융결제원 등 유관기관과 금융업권 관계자들이 모인 가운데 금융권 양자내성암호 전환 간담회를 개최했습니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.41K",
+     "views": "3.42K",
      "url": "https://t.me/YeouidoStory2/121703"
     },
     {
@@ -572,7 +572,7 @@
      "preview": "파이낸셜뉴스 | 보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매주 회의\" | 현대자동차그룹 로봇 계열사 보스턴다이내믹스가 휴머노이드 로봇 '아틀라스'의 손을 관리할 프로그램 총괄을 뽑는다. 초기 설계부터 양산까지 관리하는 것으로, 한국 공급사와 매주 한 차례 이상 회의할 수 있도록 했다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.29K",
+     "views": "3.3K",
      "url": "https://t.me/YeouidoStory2/121702"
     },
     {
@@ -612,7 +612,7 @@
      "preview": "네이버 뉴스 | 100조 잠수함 시장, K-조선 새 성장 축 되나 | HD현대중공업과 한화오션이 잠수함을 앞세워 해양방산 수출 확대에 속도를 내고 있다. 상선 부문에서 두둑한 일감을 확보했지만 향후 선박 발주 둔화에 대비해 새로운 성장 축을 키우려는 것이다. HD현대중공업의 페루 잠수",
      "forwarded_from": "",
      "document": "",
-     "views": "3.22K",
+     "views": "3.23K",
      "url": "https://t.me/YeouidoStory2/121698"
     },
     {
@@ -1481,7 +1481,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "21",
+     "views": "38",
      "url": "https://t.me/davidstocknew/55144"
     },
     {
@@ -1491,7 +1491,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "165",
+     "views": "176",
      "url": "https://t.me/davidstocknew/55143"
     },
     {
@@ -1501,7 +1501,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "237",
+     "views": "247",
      "url": "https://t.me/davidstocknew/55142"
     },
     {
@@ -1511,7 +1511,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "244",
+     "views": "253",
      "url": "https://t.me/davidstocknew/55141"
     },
     {
@@ -1521,7 +1521,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "710",
+     "views": "717",
      "url": "https://t.me/davidstocknew/55140"
     },
     {
@@ -1531,7 +1531,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "667",
+     "views": "674",
      "url": "https://t.me/davidstocknew/55139"
     },
     {
@@ -1541,7 +1541,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "846",
+     "views": "852",
      "url": "https://t.me/davidstocknew/55138"
     },
     {
@@ -1551,7 +1551,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "711",
+     "views": "716",
      "url": "https://t.me/davidstocknew/55137"
     },
     {
@@ -1670,7 +1670,7 @@
      "preview": "뉴스토마토 | (단독)'100만원' 미프진 비용 낮아질까…정부, 검사·진찰비 건보 적용 검토 | 원내 투약·경과 관찰 의무…수술비 맞먹는 비용",
      "forwarded_from": "",
      "document": "",
-     "views": "1.12K",
+     "views": "1.13K",
      "url": "https://t.me/newszzang/38054"
     },
     {
@@ -1839,7 +1839,7 @@
      "preview": "Daum | 한스경제 | [단독] 미국, CXMT 군사기업 명단 제외…삼성·SK ‘비상’ | | 서울=한스경제 고예인 기자 | 미국 국방부가 중국 최대 D램 제조사 창신메모리테크놀로지(CXMT)를 '중국 군사기업 명단(1260H)'에서 제외하기로 결정했다. 삼성전자와 SK하이닉스를 추격 중인 중국 대표 메모리 기업의 대외 규제 장벽이 일부 낮아지면서 글로벌 메모리 시장이 요동치고 있다. 28일(현지시간) 미국 연방관보와 외신 등에 따르면 미국 국방",
      "forwarded_from": "",
      "document": "",
-     "views": "536",
+     "views": "549",
      "url": "https://t.me/triple_stock/17850"
     },
     {
@@ -1849,7 +1849,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.45K",
+     "views": "1.47K",
      "url": "https://t.me/triple_stock/17849"
     },
     {
@@ -1859,7 +1859,7 @@
      "preview": "네이버 뉴스 | 美, 중국 D램 기업 CXMT '군사기업 명단'서 제외 | 미국이 중국 최대 D램 제조사인 창신메모리테크놀로지(CXMT)를 중국 군사기업 명단에서 제외하기로 했다. 미국의 첨단 반도체 수출통제 강화법을 둘러싸고 미중 갈등이 다시 고조되는 가운데 나온 조치여서 주목된다. 美",
      "forwarded_from": "",
      "document": "",
-     "views": "1.89K",
+     "views": "1.92K",
      "url": "https://t.me/triple_stock/17848"
     },
     {
@@ -2035,7 +2035,7 @@
   },
   "pharmbiohana": {
    "name": "원리버(제약/바이오)",
-   "count": 10,
+   "count": 9,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-24 17:53",
    "latest_kst": "2026-12-28 21:02",
@@ -2129,16 +2129,6 @@
      "document": "",
      "views": "3.4K",
      "url": "https://t.me/pharmbiohana/12449"
-    },
-    {
-     "id": 12448,
-     "kst": "2026-12-28 07:46",
-     "text": "컴패스 패스웨이즈가 COMP360의 FDA 우선심사를 받으며 목표 결정일이 2027년 7월 4일로 정해졌습니다.\n컴패스 패스웨이즈는 실로시빈 기반 치료제 COMP360의 치료저항성 우울증 신약허가신청이 우선심사 대상으로 접수됐다고 23일(현지시간) 밝혔습니다. FDA는 목표일보다 일찍 결정할 계획이며, 현재 심사 쟁점은 확인되지 않았고 자문위원회도 열지 않을 예정입니다.\n신청은 1,000명 이상이 참여한 임상 3건을 근거로 했습니다. 3상 COMP005에서 25㎎ 1회 투여군은 6주 시점 MADRS 점수가 위약군보다 3.6점 낮았고, COMP006에서는 25㎎을 3주 간격으로 두 번 투여한 군이 1㎎ 대조군보다 3.8점 더 개선돼 두 시험 모두 1차 평가변수를 충족했습니다.\nCOMP360이 승인되면 FDA가 허가한 첫 고전적 환각제 계열 우울증 치료제가 됩니다. 실로시빈은 미국에서 마약류 1급으로 분류돼 있어, 회사는 출시를 위해 승인 후 DEA의 등급 재분류 절차도 거쳐야 합니다.\n더파마뉴스에서 보기\nhttps://thepharmanews.net/article/compass-comp360-psilocybin-priority-review-060e6725?utm_source=telegram&utm_medium=social\n더파마뉴스 텔레그램\nhttps://t.me/BBAinsights",
-     "preview": "더파마뉴스 | 컴패스, 실로시빈 우울증 치료제 'COMP360' FDA 우선심사…내년 7월 결론 | 컴패스 패스웨이즈, 치료저항성 우울증 대상 COMP360 신약허가신청 FDA 우선심사 접수 PDUFA 목표일 2027년 7월 4일…FDA \"조기 결정 계획\" 3상 2건서 6주 MADRS 점수 위약 대비 3.6·3.8점 개선",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.61K",
-     "url": "https://t.me/pharmbiohana/12448"
     }
    ]
   }
