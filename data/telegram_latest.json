@@ -1,12 +1,12 @@
 {
- "generated_at_kst": "2026-12-31 08:05:32",
- "window_start_kst": "2026-12-30 10:05",
+ "generated_at_kst": "2026-12-31 08:20:56",
+ "window_start_kst": "2026-12-30 10:20",
  "trigger": "workflow_dispatch",
  "nq_futures": {
-  "price": 27801.5,
+  "price": 27807.25,
   "prev_close": 28020.75,
-  "change_pct": -0.78,
-  "time_kst": "2026-12-31 06:59"
+  "change_pct": -0.76,
+  "time_kst": "2026-12-31 08:04"
  },
  "channels": {
   "FastStockNews": {
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "10.3K",
+     "views": "10.5K",
      "url": "https://t.me/FastStockNews/130131"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "www.mediatoday.co.kr | [속보] 윤석열 정부 YTN 민영화 의결 직권취소 - 미디어오늘 | 유진이엔티에 YTN을 넘긴 민영화 안건 의결이 무효가 됐다. 후속조치가 이뤄지면 유진이엔티의 대주주 자격이 상실될 전망이다. 유진이엔티가 YTN 최대주주가 된 지 2년11개월 만이다.방송미디어통신위원회(방미...",
      "forwarded_from": "",
      "document": "",
-     "views": "12.8K",
+     "views": "13K",
      "url": "https://t.me/FastStockNews/130130"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "Daum | 한국경제 | '요즈마 투자' 알파타우, 이스라엘서 '알파다트' 췌장암 치료용 판매 허가 | 요즈마그룹코리아는 자사가 투자한 이스라엘 의료기기 기업 알파타우 메디컬(이하 알파타우)이 이스라엘에서 '알파다트'(Alpha DaRT)의 췌장암 치료용 판매 허가를 받았다고 30일 밝혔다. 알파다트를 췌장암 치료용으로 허가한 국가는 전 세계에서 이스라엘이 처음이다. 알파타우는 28일(현지시간) 이스라엘 보건부 의료기기 담당 부서(AMAR)가 국소 진행성",
      "forwarded_from": "",
      "document": "",
-     "views": "12.7K",
+     "views": "12.8K",
      "url": "https://t.me/FastStockNews/130129"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11.6K",
+     "views": "11.8K",
      "url": "https://t.me/FastStockNews/130128"
     },
     {
@@ -63,7 +63,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11K",
+     "views": "11.1K",
      "url": "https://t.me/FastStockNews/130127"
     },
     {
@@ -83,7 +83,7 @@
      "preview": "FETV | [단독] 파두, 하이퍼스케일러 세번째 고객사 '아마존' - FETV | [FETV=정일주 기자] 반도체 설계(팹리스) 기업 파두가 아마존을 신규 고객사로 확보했다. 올해 서버 고객사와 완제품 관련 매출을 키운 가운데 내년 매출 성장세",
      "forwarded_from": "",
      "document": "",
-     "views": "20.1K",
+     "views": "20.2K",
      "url": "https://t.me/FastStockNews/130125"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "10.4K",
+     "views": "10.5K",
      "url": "https://t.me/FastStockNews/130124"
     },
     {
@@ -103,7 +103,7 @@
      "preview": "디일렉(THE ELEC) | 동진쎄미켐, PR 원료 핵심 공급사 삼양엔씨켐서 켐트로스로 - 디일렉(THE ELEC) | 동진쎄미켐이 포토레지스트(PR) 원료 신규 물량을 삼양엔씨켐 대신 켐트로스에 배정했다. 기존 핵심 공급사였던 삼양엔씨켐과 공급 가격 등을 둘러싸고 불협화음이 발생",
      "forwarded_from": "",
      "document": "",
-     "views": "9.57K",
+     "views": "9.6K",
      "url": "https://t.me/FastStockNews/130123"
     },
     {
@@ -113,7 +113,7 @@
      "preview": "DIGITIMES | Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI | Hyundai Motor Group is accelerating its push into advanced autonomous driving, with plans to consolidate research and development (R&D) resources across Hyundai Motor, Kia, and its automotive software subsidiary 42dot to establish a dedicated Level 4 autonomous…",
      "forwarded_from": "",
      "document": "",
-     "views": "9.7K",
+     "views": "9.76K",
      "url": "https://t.me/FastStockNews/130122"
     },
     {
@@ -123,7 +123,7 @@
      "preview": "뉴시스 | 미중 기술패권 경쟁, 희토류로 확산… 美·日 관련주 들썩 | [서울=뉴시스]문은주 기자 = 미국과 중국의 기술 패권 경쟁이 희토류 공급망으로 번지면서 희토류 분야 글로벌 기업들의 희비가 엇갈리는 모습이다. 중국의 희토류 수출 규제 강화 가능성이 제기되자 미국과 일본 기업에는 대체 공급망 구축에 따른 수혜 기대가 반영된 반면, 중국 기업에는 수출 감소 우려가 커지고 있다. 30일 니혼게이자이신문에 따르면 미국의 희토류..",
      "forwarded_from": "",
      "document": "",
-     "views": "9.39K",
+     "views": "9.45K",
      "url": "https://t.me/FastStockNews/130121"
     },
     {
@@ -133,7 +133,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "7.96K",
+     "views": "7.99K",
      "url": "https://t.me/FastStockNews/130120"
     },
     {
@@ -143,7 +143,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "9.57K",
+     "views": "9.6K",
      "url": "https://t.me/FastStockNews/130119"
     },
     {
@@ -153,7 +153,7 @@
      "preview": "생생비즈플러스 | 자동차 제작사 사이버보안, 인증 받아도 매년 심사...해킹 사고 대응 미흡 땐 매출 3% 과징금 - 생생비즈플러스 | 자동차 제작사가 사이버보안 관리체계 인증을 받은 뒤에도 매년 사후 심사를 받도록 하는 법 개정이 추진된다. 해킹 등 사이버 공격 사고에 제대로 대응하지 않으면 매",
      "forwarded_from": "",
      "document": "",
-     "views": "9.76K",
+     "views": "9.79K",
      "url": "https://t.me/FastStockNews/130118"
     },
     {
@@ -173,7 +173,7 @@
      "preview": "네이버 뉴스 | [속보] 홍준표, 대학가 움직임에 “4·19혁명 다시 일어나지 말란 보장 있나?” | 홍준표 전 대구시장이 조희대 대법원장 탄핵소추에 반발하는 대학생들의 집회와 지역갈등 해소 움직임을 두고 “나는 또한번 대한민국의 희망을 보았다”며 “이러다가 4.19혁명이 다시 일어나지 말라는 보장이 있나?”라고 정",
      "forwarded_from": "",
      "document": "",
-     "views": "12K",
+     "views": "12.1K",
      "url": "https://t.me/FastStockNews/130116"
     },
     {
@@ -193,7 +193,7 @@
      "preview": "내외경제TV | 성호전자, 최대주주 52억원 지분 매입…120억원 규모 CB 회수도 추진 - 내외경제TV | | 내외경제TV=주현웅 기자 | 코스닥 상장사 성호전자의 최대주주 서룡전자가 약 52억원을 투입해 성호전자 주식 26만7523주를 추가 취득했다. 지난 9월 20",
      "forwarded_from": "",
      "document": "",
-     "views": "17.2K",
+     "views": "17.3K",
      "url": "https://t.me/FastStockNews/130114"
     },
     {
@@ -243,7 +243,7 @@
      "preview": "네이버 뉴스 | 네이버, 두나무 지분교환 사실상 중단...교환비율 삭제하고 재협의 예고 | 네이버가 30일 자회사 네이버파이낸셜과 두나무의 주식교환 결정 공시를 정정했다. 정정 사유는 같은 날 발표된 공정거래위원회의 기업결합 불승인 결정이다. 지난해 11월 26일 처음 제시됐던 교환비율 2.5422618과",
      "forwarded_from": "",
      "document": "",
-     "views": "10.7K",
+     "views": "10.8K",
      "url": "https://t.me/FastStockNews/130109"
     },
     {
@@ -253,7 +253,7 @@
      "preview": "The Guru | 삼성전자, '美 FDA 승인' 보청기 기능 갤럭시 버즈에 추가 | [더구루=홍성일 기자] 삼성전자가 미국에서 갤럭시 버즈에 보청기 기능을 추가하며 청각 건강 관리 역량을 강화했다. 미국을 시작으로 내년 초 한국 출시도 예고되면서 국내 이용자들의 관심이 커질 전망이다. 삼성전자 미국법인은 29일(현지시간) 갤럭시 버즈4 프로와 갤럭시 버즈3 프로 이용자를 대상으로 보청기(Hearing Aid), 청력검사(Hearing Te",
      "forwarded_from": "",
      "document": "",
-     "views": "10.7K",
+     "views": "10.8K",
      "url": "https://t.me/FastStockNews/130108"
     },
     {
@@ -283,7 +283,7 @@
      "preview": "글로벌에픽 | 동부건설, SK하이닉스 용인 반도체 클러스터 단독 수주 | 동부건설이 3213억원 규모의 SK하이닉스 용인 반도체 클러스터 공사를 단독으로 따냈다. 이번 수주로 동부건설의 올해 반도체 산업시설 수주액은 1조원을 넘어섰다.용인 2기 팹 생산부속시설과 변전소 단독 시공동부건설은 SK하이닉스와 '용인 Y2 생산부속시설 및 345kV 변전소 건설공사'",
      "forwarded_from": "",
      "document": "",
-     "views": "11.4K",
+     "views": "11.5K",
      "url": "https://t.me/FastStockNews/130105"
     },
     {
@@ -383,7 +383,7 @@
      "preview": "네이버 뉴스 | 중동전쟁에 주사기 수급비상…생성형AI 첫 허가[식약처 결산③] | 올해는 중동전쟁 여파가 국내 병·의원에서 사용하는 주사기에까지 확산된 해였다. 주사기를 구하지 못하는 일부 의료기관이 생기면서 식품의약품안전처가 매일 주사기 생산량을 공개하고 정부는 매점매석 금지 조치까지 꺼내 들었",
      "forwarded_from": "",
      "document": "",
-     "views": "11.9K",
+     "views": "12K",
      "url": "https://t.me/FastStockNews/130095"
     },
     {
@@ -440,7 +440,7 @@
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 38,
+   "count": 37,
    "pages_read": 2,
    "oldest_seen_kst": "2026-12-30 10:05",
    "latest_kst": "2026-12-30 23:42",
@@ -452,7 +452,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.45K",
+     "views": "2.59K",
      "url": "https://t.me/YeouidoStory2/121890"
     },
     {
@@ -462,7 +462,7 @@
      "preview": "www.journalist.or.kr | [속보] 방미통위, 유진 'YTN 최대주주' 자격 취소 - 한국기자협회 | 유진그룹의 YTN 최다액출자자 자격이 취소됐다. 방송미디어통신위원회가 전신인 방송통신위원회 시절 의결했던 최다액출자자 변경승인 처분을 직권취소한 결과다. 30일 방미통위는 전체회의를 열어 비공개로 사업자 의견청취를 진행한 뒤 위원 과반수 의견으로 유진이..",
      "forwarded_from": "",
      "document": "",
-     "views": "3.65K",
+     "views": "3.74K",
      "url": "https://t.me/YeouidoStory2/121889"
     },
     {
@@ -472,7 +472,7 @@
      "preview": "헤럴드경제 | 정부, 10조원 들여 ‘프론티어AI’ 개발…“내년 7월 기업 출범 목표” | 정부가 민간과 함께 2030년까지 약 10조원을 투자해 글로벌 최상위 수준의 인공지능(AI) 모델 개발에 나서며 내년 7월 프론티어AI 기업 출범을 목표로 민간 컨소시엄 선정",
      "forwarded_from": "",
      "document": "",
-     "views": "3.93K",
+     "views": "4K",
      "url": "https://t.me/YeouidoStory2/121888"
     },
     {
@@ -482,7 +482,7 @@
      "preview": "디일렉(THE ELEC) | 동진쎄미켐, PR 원료 핵심 공급사 삼양엔씨켐서 켐트로스로 - 디일렉(THE ELEC) | 동진쎄미켐이 포토레지스트(PR) 원료 신규 물량을 삼양엔씨켐 대신 켐트로스에 배정했다. 기존 핵심 공급사였던 삼양엔씨켐과 공급 가격 등을 둘러싸고 불협화음이 발생",
      "forwarded_from": "",
      "document": "",
-     "views": "3.71K",
+     "views": "3.77K",
      "url": "https://t.me/YeouidoStory2/121887"
     },
     {
@@ -492,7 +492,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.15K",
+     "views": "4.19K",
      "url": "https://t.me/YeouidoStory2/121886"
     },
     {
@@ -502,7 +502,7 @@
      "preview": "프라임경제 | 마음AI, '美 NIST 표준' PQC 자체 개발 완료…차세대 보안 '로봇 디지털 ID' 실증 나선다 | PoC 완료 후 천안시 실증사업 사족보행 로봇에 기능 탑재…\"글로벌 로봇 보안 선도\"",
      "forwarded_from": "",
      "document": "",
-     "views": "3.62K",
+     "views": "3.66K",
      "url": "https://t.me/YeouidoStory2/121885"
     },
     {
@@ -512,7 +512,7 @@
      "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.24K",
+     "views": "2.26K",
      "url": "https://t.me/YeouidoStory2/121884"
     },
     {
@@ -522,7 +522,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261230코스피거래량급증종목.pdf",
-     "views": "2.5K",
+     "views": "2.52K",
      "url": "https://t.me/YeouidoStory2/121881"
     },
     {
@@ -532,7 +532,7 @@
      "preview": "AI타임스 | 엔비디아, 여러 로봇이 '두뇌' 공유...협업 성공률 37.7%→86.8% | 여러 로봇이 하나의 AI 두뇌를 공유하면서도 각자 독립적으로 움직이는 협업 기술이 개발됐다. 로봇들이 공동으로 작업의 미래 상황을 예측하는 방식으로, 시뮬레이션에",
      "forwarded_from": "",
      "document": "",
-     "views": "3.07K",
+     "views": "3.08K",
      "url": "https://t.me/YeouidoStory2/121880"
     },
     {
@@ -542,7 +542,7 @@
      "preview": "The Guru | 美테크크런치 \"소형모듈원전, 경제성 확보 위해 점차 대형화 추세\" | [더구루=홍성환 기자] 주요 소형모듈원전(SMR) 개발사들이 경제성을 확보하기 위해 원자로 대형화에 나서고 있다. 원전은 규모가 클수록 건설비와 운영비를 줄일 수 있다는 특성 때문에 SMR 기업들이 전략을 수정한 것으로 풀이된다. 미국 IT 전문매체 테크크런치는 30일 \"개별 SMR은 운영 측면에서 경제성이 떨어지기 때문에 발전 용량을 확대하거나",
      "forwarded_from": "",
      "document": "",
-     "views": "3.04K",
+     "views": "3.05K",
      "url": "https://t.me/YeouidoStory2/121879"
     },
     {
@@ -552,7 +552,7 @@
      "preview": "The Guru | EU, 양자컴퓨팅 판 키운다…공급망·상용화 총망라 '양자법' 승부수 | [더구루=홍성일 기자] 유럽연합(EU)이 양자컴퓨팅을 비롯한 양자기술 산업 경쟁력 확보를 위해 법적 기반 마련에 나섰다. 연구개발(R&D) 지원부터 산업 인프라 구축, 상용화, 공급망 안보까지 아우르는 법안을 추진해 미국과 중국이 주도하는 글로벌 양자기술 분야에서 경쟁력을 강화한다는 구상이다. 30일 EU에 따르면 집행위원회는 최근 '양자법(Quan",
      "forwarded_from": "",
      "document": "",
-     "views": "2.77K",
+     "views": "2.78K",
      "url": "https://t.me/YeouidoStory2/121878"
     },
     {
@@ -562,7 +562,7 @@
      "preview": "네이버 뉴스 | 로봇 관절 만드는 車 부품사, 휴머노이드 얼굴 만드는 디스플레이 업체… CES 2027 달구는 ‘피지컬 AI’ 수주전 | 내년 1월 6일 美 라스베이거스서 개막… 첨단 제조 전시관 확대 AI·로보틱스 동시 등록 업체 499곳… 올해보다 49.4% 증가 사람과 눈 맞추는 로봇… 승객 이름 띄우는 로보택시 유리창 전시 휴머노이드(인간형 로",
      "forwarded_from": "",
      "document": "",
-     "views": "3.09K",
+     "views": "3.1K",
      "url": "https://t.me/YeouidoStory2/121877"
     },
     {
@@ -572,7 +572,7 @@
      "preview": "네이버 뉴스 | 이제 순찰도 전투도 로봇이…中 군사용 로봇 개발 가속 | 中, 로봇 병사 공개 민간 기술 군사 활용 美 칩 규제가 걸림돌 세계 산업용 로봇 시장을 이끄는 중국이 군사용 로봇 개발에도 속도를 내고 있다. 미국 월스트리트저널(WSJ)은 28일(현지시간) 중국군이 바닷속과 땅",
      "forwarded_from": "",
      "document": "",
-     "views": "3.03K",
+     "views": "3.04K",
      "url": "https://t.me/YeouidoStory2/121876"
     },
     {
@@ -592,7 +592,7 @@
      "preview": "더바이오 | 美 바이오시밀러 규제완화 3법 시행…개발·시장 진입 장벽 낮아진다 | [더바이오 유수인 기자] 미국에서 바이오시밀러의 상호교환성 자동 부여와 임상시험 요건 완화, 오리지널 의약품 개발사의 후속 의약품 승인 지연 행위 제한 등을 골자로 한 바이오시밀러 규제완화 3법이 시행된다.30일 한국바이오협회 바이오경제연구센터에 따르면, 도널드 트럼프 미국 대통령은",
      "forwarded_from": "",
      "document": "",
-     "views": "3.11K",
+     "views": "3.12K",
      "url": "https://t.me/YeouidoStory2/121874"
     },
     {
@@ -642,7 +642,7 @@
      "preview": "프라임경제 | 벡트로보틱스·슈퍼매틱스, 美 빅테크 N사와 NDA 체결…\"초전도·AI 소재 고도화 협력\" | \"N사 연구 관계자가 기술 미팅 선제안\"…美 실리콘밸리 서밋 대표 발표기업 5개사 선정",
      "forwarded_from": "",
      "document": "",
-     "views": "2.57K",
+     "views": "2.58K",
      "url": "https://t.me/YeouidoStory2/121868"
     },
     {
@@ -692,7 +692,7 @@
      "preview": "이데일리 | 파로스아이바이오·디앤디·지놈앤컴퍼니, JP모건 헬스케어서 ‘빅딜’ 나올까 | 이 기사는 2026년12월30일 06시00분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다.(그래픽= 챗 GPT) 올해 국내 제약·바이오 기업의 기술수출 계약 규모가 23조원을 넘어선 가운데 내년 1월 JP모건 헬스케어 콘퍼런스(JPMHC)를 전후로 추가 성과가 나올...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.93K",
+     "views": "2.94K",
      "url": "https://t.me/YeouidoStory2/121863"
     },
     {
@@ -732,7 +732,7 @@
      "preview": "Yahoo News | Trump Signs Bill Giving Pharmacists Medicare Pay To ‘Test And Treat’ | President Trump has signed legislation that expands the role of pharmacists to provide more healthcare services and be paid by Medicare to ‘test and treat’ older adults.",
      "forwarded_from": "",
      "document": "",
-     "views": "2.46K",
+     "views": "2.47K",
      "url": "https://t.me/YeouidoStory2/121859"
     },
     {
@@ -742,7 +742,7 @@
      "preview": "데일리안 | [단독] SK하이닉스 차세대 메모리 개발, 日키옥시아 한국법인도 뛰었다 | 일본 키옥시아의 한국법인이 메모리 제품 판매뿐 아니라 SK하이닉스와의 차세대 메모리 M램(MRAM·자기저항메모리) 공동개발에도 참여해 온 것으로 확인됐다. 한국법인 연구진은 관련 국제학회·학술지 논문에 잇따라 제1저자로 이름을 올렸고, 이달 미국에서 공개된 양사 공동 특허출원의 발명자 명단에도 포함됐다. 한국법인은 일본 본사의 연구개발 용역으로 2년 연속",
      "forwarded_from": "",
      "document": "",
-     "views": "2.86K",
+     "views": "2.88K",
      "url": "https://t.me/YeouidoStory2/121858"
     },
     {
@@ -782,7 +782,7 @@
      "preview": "네이버 뉴스 | [ET특징주] 노루홀딩스, 발행주식 22% 규모 자사주 소각 결정… 주가 9%↑ | 노루홀딩스가 발행주식 22%에 달하는 대규모 자사주 소각 결정을 발표하면서 주가가 강세다. 30일 오전 10시 39분 기준 노루홀딩스(000320) 주가는 전 거래일 대비 9.29% 상승한 1만 6940원에 거래되고",
      "forwarded_from": "",
      "document": "",
-     "views": "3.07K",
+     "views": "3.08K",
      "url": "https://t.me/YeouidoStory2/121854"
     },
     {
@@ -792,7 +792,7 @@
      "preview": "네이버 뉴스 | 아우토크립트 \"암호 교체만으론 부족…업데이트 경로부터 바꿔야\" | 피지컬 AI 보안 전문기업 아우토크립트가 차량 소프트웨어 업데이트에 사용하는 암호화된 경로에 양자내성암호(PQC)를 적용한다. 보안 부팅, 차량·서버 간 통신 등으로 PQC 적용을 확대한다. 회사는 내년 1월6~9일",
      "forwarded_from": "",
      "document": "",
-     "views": "2.84K",
+     "views": "2.85K",
      "url": "https://t.me/YeouidoStory2/121853"
     },
     {
@@ -814,16 +814,6 @@
      "document": "",
      "views": "2.96K",
      "url": "https://t.me/YeouidoStory2/121850"
-    },
-    {
-     "id": 121849,
-     "kst": "2026-12-30 10:15",
-     "text": "https://m.biospectator.com/view/news_view.php?varAtcId=30854",
-     "preview": "바이오스펙테이터 | 유한양행, AI 신약개발 플랫폼 \"내년 상반기까지 구축\" | 유한양행(Yuhan)은 인공지능(AI)을 활용한 자체 신약개발 플랫폼 ‘유니버스(Yu-NIVUS)’ 구축이 계획된 일정에 따라 순조롭게 진행되고 있다고 30일 밝",
-     "forwarded_from": "",
-     "document": "",
-     "views": "5.53K",
-     "url": "https://t.me/YeouidoStory2/121849"
     }
    ]
   },
@@ -841,7 +831,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "418",
+     "views": "449",
      "url": "https://t.me/davidstocknew/55164"
     },
     {
@@ -851,7 +841,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "575",
+     "views": "603",
      "url": "https://t.me/davidstocknew/55163"
     },
     {
@@ -861,7 +851,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "666",
+     "views": "692",
      "url": "https://t.me/davidstocknew/55162"
     },
     {
@@ -871,7 +861,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "886",
+     "views": "900",
      "url": "https://t.me/davidstocknew/55161"
     },
     {
@@ -881,7 +871,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.17K",
+     "views": "1.18K",
      "url": "https://t.me/davidstocknew/55160"
     },
     {
@@ -891,7 +881,7 @@
      "preview": "YouTube | 셰르파K의 연말인사 Happy New Year 2027 🐑 🐑 🐑 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
      "forwarded_from": "",
      "document": "",
-     "views": "1.23K",
+     "views": "1.24K",
      "url": "https://t.me/davidstocknew/55159"
     },
     {
@@ -920,7 +910,7 @@
      "preview": "뉴시스 | 방미통위, 尹정부 YTN 민영화 결정 뒤집었다…2년10개월 만(종합) | [과천=뉴시스]윤현성 기자 = 방송미디어통신위원회가 윤석열 정부 당시 이뤄진 YTN 민영화 결정을 2년10개월 만에 뒤집었다. 유진그룹의 YTN 인수를 승인하는 과정에 절차적·실체적 위법성이 있었다고 판단했다. 다만 직권취소에 반대하거나 보류를 요구한 위원 2명이 회의 도중 퇴장하는 등 내부에서도 극심한 갈등이 빚어졌다.방미통위는 30일 정부과천청사에서 제..",
      "forwarded_from": "",
      "document": "",
-     "views": "909",
+     "views": "920",
      "url": "https://t.me/newszzang/38068"
     },
     {
@@ -999,7 +989,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "355",
+     "views": "404",
      "url": "https://t.me/triple_stock/17858"
     },
     {
@@ -1009,7 +999,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.64K",
+     "views": "2.87K",
      "url": "https://t.me/triple_stock/17857"
     },
     {
@@ -1019,7 +1009,7 @@
      "preview": "Nytimes | How Elon Musk Copied Anthropic’s A.I. and Got Caught | Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
      "forwarded_from": "",
      "document": "",
-     "views": "810",
+     "views": "834",
      "url": "https://t.me/triple_stock/17856"
     },
     {
@@ -1029,7 +1019,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.63K",
+     "views": "2.66K",
      "url": "https://t.me/triple_stock/17855"
     },
     {
@@ -1039,14 +1029,14 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.24K",
+     "views": "4.28K",
      "url": "https://t.me/triple_stock/17853"
     }
    ]
   },
   "jeilstock": {
    "name": "이지스스트레티지 리서치",
-   "count": 15,
+   "count": 14,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-30 08:29",
    "latest_kst": "2026-12-30 18:00",
@@ -1058,7 +1048,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.26K",
+     "views": "1.28K",
      "url": "https://t.me/jeilstock/47961"
     },
     {
@@ -1068,7 +1058,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.07K",
+     "views": "1.08K",
      "url": "https://t.me/jeilstock/47960"
     },
     {
@@ -1078,7 +1068,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.17K",
+     "views": "1.18K",
      "url": "https://t.me/jeilstock/47959"
     },
     {
@@ -1088,7 +1078,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.12K",
+     "views": "1.13K",
      "url": "https://t.me/jeilstock/47958"
     },
     {
@@ -1098,7 +1088,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.17K",
+     "views": "1.18K",
      "url": "https://t.me/jeilstock/47957"
     },
     {
@@ -1108,7 +1098,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.17K",
+     "views": "1.18K",
      "url": "https://t.me/jeilstock/47956"
     },
     {
@@ -1128,7 +1118,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.35K",
+     "views": "1.36K",
      "url": "https://t.me/jeilstock/47954"
     },
     {
@@ -1138,7 +1128,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.51K",
+     "views": "1.52K",
      "url": "https://t.me/jeilstock/47953"
     },
     {
@@ -1158,7 +1148,7 @@
      "preview": "",
      "forwarded_from": "이지스스트레티지 리서치",
      "document": "",
-     "views": "1.85K",
+     "views": "1.86K",
      "url": "https://t.me/jeilstock/47951"
     },
     {
@@ -1190,16 +1180,6 @@
      "document": "",
      "views": "1.94K",
      "url": "https://t.me/jeilstock/47948"
-    },
-    {
-     "id": 47946,
-     "kst": "2026-12-30 10:09",
-     "text": "지엔씨에너지 단일판매ㆍ공급계약체결\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230900114",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "2.25K",
-     "url": "https://t.me/jeilstock/47946"
     }
    ]
   },
@@ -1215,9 +1195,9 @@
      "kst": "2026-12-30 14:29",
      "text": "[리브스메드 주주 안내문]\n수술 로봇 ‘STARK’ 국내 품목허가 심사 결과 및 향후 계획\n주주 여러분, 안녕하십니까. 리브스메드 대표이사 이정주입니다.\n당사는 12월 29일 식품의약품안전처(이하 식약처)로부터 수술 로봇 ‘STARK(스타크)’의 국내 품목허가 신청에 대해 임상시험에 관한 자료 미제출 등을 사유로 반려 통지를 받았습니다.\n연내 허가를 기다려 주신 주주 여러분께 실망을 드려 죄송합니다.\n당사는 STARK 임상시험계획 승인을 다시 신청하기 위해 현재 의료기관 및 임상시험수탁기관(CRO)과 구체적으로 협의하고 있습니다.\n재신청 준비에는 2025년 12월에 제출한 임상시험계획서와 이에 대한 식약처의 검토 의견을 활용하겠습니다. 또한, 전체 인허가 기간을 단축하기 위해 이번 품목허가 심사에서 검토된 자료의 활용 범위와 병렬 심사 가능성을 식약처와 협의하겠습니다.\n당사는 필요한 준비가 완료되는 대로 품목허가를 다시 신청하겠습니다. 지난 12월 23일 안내드린 2027년 중 국내 품목허가 획득 목표를 유지하고 있으며, 아울러 STARK 사업화 조직을 중심으로 허가 이후 신속한 시장 진입을 위한 생산, 의료진 교육 및 현장 지원 체계 구축도 지속하겠습니다.\n향후 임상시험계획 승인 신청 등 주요 인허가 진행 상황은 적시에 주주 여러분께 알려드리겠습니다.\n저를 비롯한 리브스메드 임직원 모두는 STARK의 성공적인 상용화에 모든 역량을 집중하겠습니다.\n2026년 12월 30일\n주식회사 리브스메드 대표이사 이정주\nhttps://livsmed.com/kor/sub04/menu_03.html",
      "preview": "Livsmed | LIVSMED Inc | LIVSMED is a global medical device company. We contribute to life extension of mankind by creating innovative laparoscopic instruments to treat diseases.",
-     "forwarded_from": "",
+     "forwarded_from": "다올 의료기기/화장품 박종현",
      "document": "",
-     "views": "3.28K",
+     "views": "3.29K",
      "url": "https://t.me/pharmbiohana/12474"
     },
     {
@@ -1225,9 +1205,9 @@
      "kst": "2026-12-30 14:00",
      "text": "주주님께\nㅤ\n안녕하세요.\nㅤ\n지아이이노베이션 IR/PR팀입니다.\nㅤ\n2026년 마지막 주주레터인 12월호\n가 발송되었습니다.\nㅤ\n올 한 해 지아이이노베이션을 믿고 함께해 주신 주주 여러분께 깊이 감사드립니다.\nㅤ\n다가오는 2027년에도 주주 여러분께 드린 약속을 하나씩 실현해 나가며, 의미 있는 성과와 소식으로 보답할 수 있도록 최선을 다하겠습니다.\nㅤ\n새해에도 주주 여러분의 가정에 건강과 행복이 가득하시기를 기원합니다.\nㅤ\n▶️\n지아이이노베이션 주주레터 12월호 바로가기\nㅤ\n감사합니다.\nㅤ\n지아이이노베이션 IR/PR팀 올림\nㅤ\n━━━━━━━━━━━━━━━━━━\nㅤ\n📌\n텔레그램 채널\nhttps://t.me/GIInnovation\nㅤ\n📺\nYouTube 채널\nhttps://www.youtube.com/@giinnovation6643\nㅤ\n📩\n주주 문의\nGijuju@gi-innovation.com",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "지아이이노베이션 공식 IR",
      "document": "",
-     "views": "2.98K",
+     "views": "3K",
      "url": "https://t.me/pharmbiohana/12473"
     },
     {
@@ -1235,9 +1215,9 @@
      "kst": "2026-12-30 14:00",
      "text": "제602조는 품목 허가 시 필수였던 비교 임상 유효성 평가(CES)와 약력학(PD) 시험을 기본 의무 요건에서 제외하고 약동학(PK)과 면역원성 평가 중심으로 심사하도록 명문화했다. FDA가 추가 임상을 요구하려면 허가 신청 가능일 이전에 과학적 근거를 담은 서면 사유서를 사전 통지해야 한다.\n제603조는 오리지널 제약사가 바이오시밀러·제네릭 출시를 지연시킬 목적으로 제출하는 시민청원을 근거 인지일로부터 60일 이내로 제한하고, 기한 초과나 반복적 청원은 FDA가 즉각 기각하도록 했다. 후속 의약품 승인을 다투는 민사소송 전에 60일 내 FDA 시민청원 절차를 반드시 거치도록 의무화해 출시 직전 소송을 통한 시장 진입 지연도 차단했다.\nhttps://www.biobookmedia.com/articles/11028",
      "preview": "Biobookmedia | 트럼프, 바이오시밀러 규제 완화 3법 서명…국내 기업 '3중 호재'",
-     "forwarded_from": "",
+     "forwarded_from": "부자고양이",
      "document": "",
-     "views": "2.56K",
+     "views": "2.57K",
      "url": "https://t.me/pharmbiohana/12472"
     },
     {
@@ -1245,9 +1225,9 @@
      "kst": "2026-12-30 13:59",
      "text": "#바이오\n/헬스케어\n[+26.6%] 소마젠\n[+24.3%] 바이넥스\n[+18.0%] 알지노믹스\n[+13.7%] 삼천당제약\n[+12.2%] 드림씨아이에스\n[+12.0%] 토마토시스템\n[+11.2%] 퓨쳐켐\n.....\n2026-12-30 12:30\n🔍\n실시간 주도주 확인",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "AWAKE - 마켓 브리핑",
      "document": "",
-     "views": "2.95K",
+     "views": "2.96K",
      "url": "https://t.me/pharmbiohana/12471"
     }
    ]
