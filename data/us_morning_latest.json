@@ -1,8 +1,43 @@
 {
- "generated_at_kst": "2026-12-29 12:56",
- "us_session_date": "2026-12-28",
- "krx_compare_date": "2026-12-28",
- "stale_tickers": [],
+ "generated_at_kst": "2026-12-30 10:53",
+ "us_session_date": "2026-12-29",
+ "krx_compare_date": "2026-12-29",
+ "stale_tickers": [
+  "EWY",
+  "SKHY",
+  "MU",
+  "NVDA",
+  "AMD",
+  "AVGO",
+  "AMAT",
+  "TSM",
+  "SNDK",
+  "GEV",
+  "ETN",
+  "VRT",
+  "CEG",
+  "VST",
+  "TSLA",
+  "ALB",
+  "SQM",
+  "LAC",
+  "FLNC",
+  "EOSE",
+  "QS",
+  "SLDP",
+  "ENPH",
+  "XLK",
+  "XLC",
+  "XLY",
+  "XLP",
+  "XLF",
+  "XLV",
+  "XLI",
+  "XLE",
+  "XLB",
+  "XLU",
+  "XLRE"
+ ],
  "failed_tickers": [
   "2YY=F"
  ],
@@ -68,169 +103,169 @@
   "adr_date": "2026-12-28",
   "adr_close_usd": 121.48,
   "adr_change_pct": -2.37,
-  "usdkrw": 1334.32,
+  "usdkrw": 1336.33,
   "usdkrw_source": "야후 KRW=X(실행 시각의 역외 시세, NDF 최종호가와 다를 수 있음)",
-  "adr_krw_value": 1620932,
-  "krx_date": "2026-12-28",
-  "krx_close": 1134000.0,
-  "premium_pct": 42.94,
+  "adr_krw_value": 1623374,
+  "krx_date": "2026-12-29",
+  "krx_close": 1157000.0,
+  "premium_pct": 40.31,
   "mu_change_pct": -1.83,
-  "sox_change_pct": 0.84
+  "sox_change_pct": -1.94
  },
  "items": {
   "^DJI": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 50481.9219,
-   "prev_close": 50539.1484,
-   "high": 50549.6406,
-   "low": 50309.7305,
-   "change_pct": -0.11,
-   "change_5d_pct": 1.83,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 50455.9414,
+   "prev_close": 50481.9219,
+   "high": 50584.9883,
+   "low": 50344.0391,
+   "change_pct": -0.05,
+   "change_5d_pct": 1.32,
    "name": "다우",
    "group": "지수"
   },
   "^GSPC": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 7418.9702,
-   "prev_close": 7430.9302,
-   "high": 7422.5498,
-   "low": 7379.1001,
-   "change_pct": -0.16,
-   "change_5d_pct": 1.61,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 7393.3999,
+   "prev_close": 7418.9702,
+   "high": 7418.0298,
+   "low": 7376.7402,
+   "change_pct": -0.34,
+   "change_5d_pct": 0.6,
    "name": "S&P500",
    "group": "지수"
   },
   "^IXIC": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 25090.6309,
-   "prev_close": 25187.1504,
-   "high": 25107.0781,
-   "low": 24879.4004,
-   "change_pct": -0.38,
-   "change_5d_pct": 0.81,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 24936.332,
+   "prev_close": 25090.6309,
+   "high": 25114.6484,
+   "low": 24882.1738,
+   "change_pct": -0.61,
+   "change_5d_pct": -0.32,
    "name": "나스닥",
    "group": "지수"
   },
   "^RUT": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 2692.1924,
-   "prev_close": 2701.3999,
-   "high": 2701.6055,
-   "low": 2686.8,
-   "change_pct": -0.34,
-   "change_5d_pct": 0.19,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 2686.3296,
+   "prev_close": 2692.1899,
+   "high": 2697.4438,
+   "low": 2678.425,
+   "change_pct": -0.22,
+   "change_5d_pct": -0.35,
    "name": "러셀2000",
    "group": "지수"
   },
   "^SOX": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 9825.0742,
-   "prev_close": 9743.25,
-   "high": 9866.0312,
-   "low": 9571.5947,
-   "change_pct": 0.84,
-   "change_5d_pct": -3.62,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 9634.7969,
+   "prev_close": 9825.0703,
+   "high": 9789.4893,
+   "low": 9600.1836,
+   "change_pct": -1.94,
+   "change_5d_pct": -4.85,
    "name": "필라델피아 반도체(SOX)",
    "group": "지수"
   },
   "^VIX": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 15.43,
-   "prev_close": 14.82,
-   "high": 17.29,
-   "low": 15.42,
-   "change_pct": 4.12,
-   "change_5d_pct": -11.27,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 15.55,
+   "prev_close": 15.43,
+   "high": 16.06,
+   "low": 15.41,
+   "change_pct": 0.78,
+   "change_5d_pct": -8.53,
    "name": "VIX",
    "group": "지수"
   },
   "DX-Y.NYB": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 106.463,
-   "prev_close": 106.06,
-   "high": 106.479,
-   "low": 106.336,
-   "change_pct": 0.38,
-   "change_5d_pct": 0.16,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 106.813,
+   "prev_close": 106.4,
+   "high": 106.827,
+   "low": 106.732,
+   "change_pct": 0.39,
+   "change_5d_pct": 0.62,
    "name": "달러인덱스(DXY)",
    "group": "환율"
   },
   "KRW=X": {
    "ok": true,
-   "date": "2026-12-29",
-   "prev_date": "2026-12-28",
-   "close": 1334.3199,
-   "prev_close": 1333.25,
-   "high": 1338.8101,
-   "low": 1331.62,
-   "change_pct": 0.08,
-   "change_5d_pct": -0.6,
+   "date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 1336.33,
+   "prev_close": 1337.14,
+   "high": 1337.1801,
+   "low": 1330.1801,
+   "change_pct": -0.06,
+   "change_5d_pct": 0.36,
    "name": "원/달러(야후, 역외 시세)",
    "group": "환율"
   },
   "JPY=X": {
    "ok": true,
-   "date": "2026-12-29",
-   "prev_date": "2026-12-28",
-   "close": 162.73,
-   "prev_close": 161.907,
-   "high": 162.757,
-   "low": 162.545,
-   "change_pct": 0.51,
+   "date": "2026-12-30",
+   "prev_date": "2026-12-29",
+   "close": 162.725,
+   "prev_close": 162.583,
+   "high": 162.775,
+   "low": 162.635,
+   "change_pct": 0.09,
    "change_5d_pct": 0.64,
    "name": "엔/달러",
    "group": "환율"
   },
   "CL=F": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 80.8,
-   "prev_close": 80.93,
-   "high": 80.9,
-   "low": 79.91,
-   "change_pct": -0.16,
-   "change_5d_pct": -0.55,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 78.55,
+   "prev_close": 79.89,
+   "high": 78.85,
+   "low": 78.31,
+   "change_pct": -1.68,
+   "change_5d_pct": -4.14,
    "name": "WTI",
    "group": "유가"
   },
   "BZ=F": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 88.95,
-   "prev_close": 90.8,
-   "high": 89.0,
-   "low": 87.94,
-   "change_pct": -2.04,
-   "change_5d_pct": -1.19,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 86.69,
+   "prev_close": 90.15,
+   "high": 87.14,
+   "low": 86.42,
+   "change_pct": -3.84,
+   "change_5d_pct": -4.33,
    "name": "브렌트",
    "group": "유가"
   },
   "^TNX": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 5.036,
-   "prev_close": 5.028,
-   "high": 5.05,
-   "low": 5.009,
-   "change_bp": 0.8,
-   "change_5d_pct": 1.14,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 5.064,
+   "prev_close": 5.036,
+   "high": 5.076,
+   "low": 5.054,
+   "change_bp": 2.8,
+   "change_5d_pct": 1.08,
    "name": "미 10년물 수익률",
    "group": "금리"
   },
@@ -251,7 +286,8 @@
    "change_pct": -1.37,
    "change_5d_pct": -0.33,
    "name": "EWY(MSCI 한국 ETF)",
-   "group": "한국연동"
+   "group": "한국연동",
+   "stale": true
   },
   "SKHY": {
    "ok": true,
@@ -264,7 +300,8 @@
    "change_pct": -2.37,
    "change_5d_pct": -8.15,
    "name": "SK하이닉스 ADR",
-   "group": "한국연동"
+   "group": "한국연동",
+   "stale": true
   },
   "^KS11": {
    "ok": true,
@@ -281,40 +318,40 @@
   },
   "000660.KS": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 1134000.0,
-   "prev_close": 1178000.0,
-   "high": 1165000.0,
-   "low": 1125000.0,
-   "change_pct": -3.74,
-   "change_5d_pct": -7.43,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 1157000.0,
+   "prev_close": 1134000.0,
+   "high": 1183000.0,
+   "low": 1151000.0,
+   "change_pct": 2.03,
+   "change_5d_pct": -7.22,
    "name": "SK하이닉스 본주(전 거래일)",
    "group": "한국연동"
   },
   "005930.KS": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 178700.0,
-   "prev_close": 183700.0,
-   "high": 182600.0,
-   "low": 178700.0,
-   "change_pct": -2.72,
-   "change_5d_pct": 0.34,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 181100.0,
+   "prev_close": 178700.0,
+   "high": 181800.0,
+   "low": 178300.0,
+   "change_pct": 1.34,
+   "change_5d_pct": -2.42,
    "name": "삼성전자(전 거래일)",
    "group": "한국연동"
   },
   "006400.KS": {
    "ok": true,
-   "date": "2026-12-28",
-   "prev_date": "2026-12-24",
-   "close": 420500.0,
-   "prev_close": 427500.0,
-   "high": 435500.0,
-   "low": 414000.0,
-   "change_pct": -1.64,
-   "change_5d_pct": -10.53,
+   "date": "2026-12-29",
+   "prev_date": "2026-12-28",
+   "close": 470500.0,
+   "prev_close": 420500.0,
+   "high": 471000.0,
+   "low": 428000.0,
+   "change_pct": 11.89,
+   "change_5d_pct": 0.11,
    "name": "삼성SDI(전 거래일)",
    "group": "한국연동"
   },
@@ -329,7 +366,8 @@
    "change_pct": -1.83,
    "change_5d_pct": -7.45,
    "name": "마이크론",
-   "group": "반도체"
+   "group": "반도체",
+   "stale": true
   },
   "NVDA": {
    "ok": true,
@@ -342,7 +380,8 @@
    "change_pct": 0.01,
    "change_5d_pct": 0.45,
    "name": "엔비디아",
-   "group": "반도체"
+   "group": "반도체",
+   "stale": true
   },
   "AMD": {
    "ok": true,
@@ -355,7 +394,8 @@
    "change_pct": 0.63,
    "change_5d_pct": -5.6,
    "name": "AMD",
-   "group": "반도체"
+   "group": "반도체",
+   "stale": true
   },
   "AVGO": {
    "ok": true,
@@ -368,7 +408,8 @@
    "change_pct": 1.44,
    "change_5d_pct": 3.34,
    "name": "브로드컴",
-   "group": "반도체"
+   "group": "반도체",
+   "stale": true
   },
   "AMAT": {
    "ok": true,
@@ -381,7 +422,8 @@
    "change_pct": 2.17,
    "change_5d_pct": -7.39,
    "name": "어플라이드머티리얼즈",
-   "group": "반도체"
+   "group": "반도체",
+   "stale": true
   },
   "TSM": {
    "ok": true,
@@ -394,7 +436,8 @@
    "change_pct": -0.02,
    "change_5d_pct": -1.98,
    "name": "TSMC ADR",
-   "group": "반도체"
+   "group": "반도체",
+   "stale": true
   },
   "SNDK": {
    "ok": true,
@@ -407,7 +450,8 @@
    "change_pct": 0.27,
    "change_5d_pct": -5.0,
    "name": "샌디스크",
-   "group": "반도체"
+   "group": "반도체",
+   "stale": true
   },
   "GEV": {
    "ok": true,
@@ -420,7 +464,8 @@
    "change_pct": 0.29,
    "change_5d_pct": -0.19,
    "name": "GE버노바",
-   "group": "전력"
+   "group": "전력",
+   "stale": true
   },
   "ETN": {
    "ok": true,
@@ -433,7 +478,8 @@
    "change_pct": 0.24,
    "change_5d_pct": 0.22,
    "name": "이튼",
-   "group": "전력"
+   "group": "전력",
+   "stale": true
   },
   "VRT": {
    "ok": true,
@@ -446,7 +492,8 @@
    "change_pct": 1.09,
    "change_5d_pct": -2.21,
    "name": "버티브",
-   "group": "전력"
+   "group": "전력",
+   "stale": true
   },
   "CEG": {
    "ok": true,
@@ -459,7 +506,8 @@
    "change_pct": -1.99,
    "change_5d_pct": 0.51,
    "name": "컨스텔레이션에너지",
-   "group": "전력"
+   "group": "전력",
+   "stale": true
   },
   "VST": {
    "ok": true,
@@ -472,7 +520,8 @@
    "change_pct": -0.5,
    "change_5d_pct": 5.81,
    "name": "비스트라",
-   "group": "전력"
+   "group": "전력",
+   "stale": true
   },
   "TSLA": {
    "ok": true,
@@ -485,7 +534,8 @@
    "change_pct": -1.95,
    "change_5d_pct": -1.91,
    "name": "테슬라",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "ALB": {
    "ok": true,
@@ -498,7 +548,8 @@
    "change_pct": -0.12,
    "change_5d_pct": 1.64,
    "name": "앨버말",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "SQM": {
    "ok": true,
@@ -511,7 +562,8 @@
    "change_pct": -0.96,
    "change_5d_pct": 0.5,
    "name": "SQM",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "LAC": {
    "ok": true,
@@ -524,7 +576,8 @@
    "change_pct": -1.63,
    "change_5d_pct": 14.15,
    "name": "리튬아메리카스",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "FLNC": {
    "ok": true,
@@ -537,7 +590,8 @@
    "change_pct": -1.86,
    "change_5d_pct": -3.43,
    "name": "플루언스",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "EOSE": {
    "ok": true,
@@ -550,7 +604,8 @@
    "change_pct": 5.23,
    "change_5d_pct": 22.3,
    "name": "이오스에너지",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "QS": {
    "ok": true,
@@ -563,7 +618,8 @@
    "change_pct": 1.55,
    "change_5d_pct": -7.42,
    "name": "퀀텀스케이프",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "SLDP": {
    "ok": true,
@@ -576,7 +632,8 @@
    "change_pct": 0.71,
    "change_5d_pct": -2.76,
    "name": "솔리드파워",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "ENPH": {
    "ok": true,
@@ -589,7 +646,8 @@
    "change_pct": 3.17,
    "change_5d_pct": 2.28,
    "name": "엔페이즈",
-   "group": "2차전지"
+   "group": "2차전지",
+   "stale": true
   },
   "XLK": {
    "ok": true,
@@ -602,7 +660,8 @@
    "change_pct": -0.13,
    "change_5d_pct": -0.55,
    "name": "기술",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLC": {
    "ok": true,
@@ -615,7 +674,8 @@
    "change_pct": -0.87,
    "change_5d_pct": 2.64,
    "name": "커뮤니케이션",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLY": {
    "ok": true,
@@ -628,7 +688,8 @@
    "change_pct": -0.42,
    "change_5d_pct": 0.71,
    "name": "임의소비재",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLP": {
    "ok": true,
@@ -641,7 +702,8 @@
    "change_pct": 0.31,
    "change_5d_pct": 0.17,
    "name": "필수소비재",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLF": {
    "ok": true,
@@ -654,7 +716,8 @@
    "change_pct": -0.21,
    "change_5d_pct": 1.95,
    "name": "금융",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLV": {
    "ok": true,
@@ -667,7 +730,8 @@
    "change_pct": -0.07,
    "change_5d_pct": 1.86,
    "name": "헬스케어",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLI": {
    "ok": true,
@@ -680,7 +744,8 @@
    "change_pct": 0.0,
    "change_5d_pct": 2.22,
    "name": "산업재",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLE": {
    "ok": true,
@@ -693,7 +758,8 @@
    "change_pct": 0.35,
    "change_5d_pct": 3.75,
    "name": "에너지",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLB": {
    "ok": true,
@@ -706,7 +772,8 @@
    "change_pct": 0.28,
    "change_5d_pct": 1.86,
    "name": "소재",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLU": {
    "ok": true,
@@ -719,7 +786,8 @@
    "change_pct": -0.14,
    "change_5d_pct": 1.54,
    "name": "유틸리티",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   },
   "XLRE": {
    "ok": true,
@@ -732,7 +800,8 @@
    "change_pct": 0.02,
    "change_5d_pct": 1.99,
    "name": "부동산",
-   "group": "섹터"
+   "group": "섹터",
+   "stale": true
   }
  },
  "notes": [
