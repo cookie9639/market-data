@@ -1,17 +1,17 @@
 {
- "generated_at_kst": "2026-12-31 22:29:21",
- "window_start_kst": "2026-12-30 15:30",
+ "generated_at_kst": "2027-01-01 02:31:50",
+ "window_start_kst": "2026-12-31 04:31",
  "trigger": "schedule",
  "nq_futures": {
-  "price": 27601.5,
+  "price": 27394.0,
   "prev_close": 27819.25,
-  "change_pct": -0.78,
-  "time_kst": "2026-12-31 22:04"
+  "change_pct": -1.53,
+  "time_kst": "2027-01-01 02:04"
  },
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 18,
+   "count": 3,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-30 14:58",
    "latest_kst": "2026-12-31 19:37",
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.74K",
+     "views": "6.57K",
      "url": "https://t.me/FastStockNews/130134"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11.3K",
+     "views": "12.4K",
      "url": "https://t.me/FastStockNews/130133"
     },
     {
@@ -43,168 +43,28 @@
      "preview": "글로벌경제신문 | 뉴욕증시, 연준 추가금리인상 '확실시'ㆍ기술주 약세에 사흘 연속 하락 | 뉴욕증시가 30일(현지시간) 3거래일 연속 내림세를 지속했다.인공지능(AI) 반도체를 중심으로 하는 기술주 약세와 미국의 중앙은행격인 연방준비제도(Fed·연준)",
      "forwarded_from": "",
      "document": "",
-     "views": "11.2K",
+     "views": "12.2K",
      "url": "https://t.me/FastStockNews/130132"
-    },
-    {
-     "id": 130131,
-     "kst": "2026-12-30 19:17",
-     "text": "✅\n아리바이오랩 3자 배정 유상증자 공시 (상승 이유)\n- 1년간 보호예수 예정",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "16.6K",
-     "url": "https://t.me/FastStockNews/130131"
-    },
-    {
-     "id": 130130,
-     "kst": "2026-12-30 17:48",
-     "text": "✅\n[속보] 윤석열 정부 YTN 민영화 의결 직권취소\nhttps://www.mediatoday.co.kr/news/articleView.html?idxno=339462",
-     "preview": "www.mediatoday.co.kr | [속보] 윤석열 정부 YTN 민영화 의결 직권취소 - 미디어오늘 | 유진이엔티에 YTN을 넘긴 민영화 안건 의결이 무효가 됐다. 후속조치가 이뤄지면 유진이엔티의 대주주 자격이 상실될 전망이다. 유진이엔티가 YTN 최대주주가 된 지 2년11개월 만이다.방송미디어통신위원회(방미...",
-     "forwarded_from": "",
-     "document": "",
-     "views": "17.3K",
-     "url": "https://t.me/FastStockNews/130130"
-    },
-    {
-     "id": 130129,
-     "kst": "2026-12-30 17:30",
-     "text": "✅\n'요즈마 투자' 알파타우, 이스라엘서 '알파다트' 췌장암 치료용 판매 허가\nhttps://v.daum.net/v/20261230172634170",
-     "preview": "Daum | 한국경제 | '요즈마 투자' 알파타우, 이스라엘서 '알파다트' 췌장암 치료용 판매 허가 | 요즈마그룹코리아는 자사가 투자한 이스라엘 의료기기 기업 알파타우 메디컬(이하 알파타우)이 이스라엘에서 '알파다트'(Alpha DaRT)의 췌장암 치료용 판매 허가를 받았다고 30일 밝혔다. 알파다트를 췌장암 치료용으로 허가한 국가는 전 세계에서 이스라엘이 처음이다. 알파타우는 28일(현지시간) 이스라엘 보건부 의료기기 담당 부서(AMAR)가 국소 진행성",
-     "forwarded_from": "",
-     "document": "",
-     "views": "16.5K",
-     "url": "https://t.me/FastStockNews/130129"
-    },
-    {
-     "id": 130128,
-     "kst": "2026-12-30 17:25",
-     "text": "2026.12.30 17:03:40\n기업명: 지니언스(시가총액: 8,453억) A263860\n보고서명: 주식등의대량보유상황보고서(약식)\n대표보고 : 제이.피. 모건 시큐리티즈피엘씨/United Kingdom\n보유목적 : 단순투자\n보고전 : -%\n보고후 : 5.76%\n보고사유 : 신규보고의무 발생\n* J.P. MorganSecurities PLC\n2026-12-23/신규보고(+)/보통주/ 335,964주/기존 보유주식\n2026-12-24/장내매수(+)/보통주/ 184,297주/-\n2026-12-24/기타(+)/보통주/ 2,595주/On-Lend\n공시링크:\nhttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000960\n종목공시 :\nhttps://www.awakeplus.co.kr/disclosure/263860",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "14.5K",
-     "url": "https://t.me/FastStockNews/130128"
-    },
-    {
-     "id": 130127,
-     "kst": "2026-12-30 17:25",
-     "text": "HD현대일렉트릭(267260)\n단일판매ㆍ공급계약체결\n📌\n규모\n매출대비 : 5.45 %\n계약총액 : 2,225 억원\n📌\n내용\n계약상대 : 신영덕풍력발전 (경상북도 영덕군)\n계약내용 : 영덕남부풍력발전 EPC\n계약조건 : 공급계약 진행에 따른 청구 및 지급\n📌\n일정\n시작일 : 2026-12-30\n종료일 : -\n※ 시총 : 20.62 조원\n※ 현재가 : 572,000 원\n※ 2026-12-30 17:21:55\n공시 원문 보기",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "13.3K",
-     "url": "https://t.me/FastStockNews/130127"
-    },
-    {
-     "id": 130126,
-     "kst": "2026-12-30 16:59",
-     "text": "✅\n[단독] 한전, 바레인 대형 가스복합·담수화 사업 우선협상대상자 선정\nhttps://www.fnnews.com/news/202612301430243658",
-     "preview": "파이낸셜뉴스 | [단독] 한전, 바레인 대형 가스복합·담수화 사업 우선협상대상자 선정 | 한국전력이 바레인에서 1400~1500MW급 가스복합발전·해수담수화 사업의 우선협상대상자로 선정됐다. 발전소 건설에 그치지 않고 직접 투자해 장기간 전력과 용수를 공급하는 투자개발형 사업이다.",
-     "forwarded_from": "",
-     "document": "",
-     "views": "12.7K",
-     "url": "https://t.me/FastStockNews/130126"
-    },
-    {
-     "id": 130125,
-     "kst": "2026-12-30 16:32",
-     "text": "✅\n[단독] 파두, 하이퍼스케일러 세번째 고객사 '아마존'\nhttps://www.fetv.co.kr/news/articleView.html?idxno=316218",
-     "preview": "FETV | [단독] 파두, 하이퍼스케일러 세번째 고객사 '아마존' - FETV | [FETV=정일주 기자] 반도체 설계(팹리스) 기업 파두가 아마존을 신규 고객사로 확보했다. 올해 서버 고객사와 완제품 관련 매출을 키운 가운데 내년 매출 성장세",
-     "forwarded_from": "",
-     "document": "",
-     "views": "23.1K",
-     "url": "https://t.me/FastStockNews/130125"
-    },
-    {
-     "id": 130124,
-     "kst": "2026-12-30 16:26",
-     "text": "원(205500)\n최대주주변경\n📌\n변경전\n최대주주 : (주)링크드 외 4인\n소유주식 : 2,211 만주\n소유비율 : 25.41 %\n📌\n변경후\n최대주주 : 장현국 외 2인\n소유주식 : 1,414 만주\n소유비율 : 16.26 %\n📌\n변동\n주식수 변동 : -797 만주\n지분율 변동 : -9.15 %p\n지배력 변화 : (주)링크드 외 4인 → 장현국 외 2인\n📌\n사유·목적\n변경사유 : 주식양수도에 따른 최대주주 변경\n인수목적 : 목적사업 수행 등 경영상 목적 달성\n📌\n세부변경내역(1명)\n링크드(변경전 최대주주): 1,353 만주 → 812 만주 (-541 만주)\n📌\n변경일 : 2026-12-30\n※ 관련공시\n2026-12-29 최대주주 변경을 수반하는 주식양수도 계약 체결\n※ 시총 : 1,158 억원\n※ 현재가 : 1,331 원\n※ 2026-12-30 16:26:05\n공시 원문 보기",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.9K",
-     "url": "https://t.me/FastStockNews/130124"
-    },
-    {
-     "id": 130123,
-     "kst": "2026-12-30 16:25",
-     "text": "✅\n동진쎄미켐, PR 원료 핵심 공급사 삼양엔씨켐서 켐트로스로\n켐트로스에 삼성 차세대 낸드용 신규 물량 배정\n올해 동진쎄미켐향 매출만 300억원 전망\nhttps://www.thelec.kr/news/articleView.html?idxno=67608",
-     "preview": "디일렉(THE ELEC) | 동진쎄미켐, PR 원료 핵심 공급사 삼양엔씨켐서 켐트로스로 - 디일렉(THE ELEC) | 동진쎄미켐이 포토레지스트(PR) 원료 신규 물량을 삼양엔씨켐 대신 켐트로스에 배정했다. 기존 핵심 공급사였던 삼양엔씨켐과 공급 가격 등을 둘러싸고 불협화음이 발생",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11K",
-     "url": "https://t.me/FastStockNews/130123"
-    },
-    {
-     "id": 130122,
-     "kst": "2026-12-30 16:17",
-     "text": "✅\n현대차, 엔비디아 및 자체 AI로 레벨 4 자율주행 추진력을 실리콘밸리로 확대\nhttps://www.digitimes.com/news/a20261230PD219/hyundai-autonomous-driving-nvidia-development-silicon-valley.html",
-     "preview": "DIGITIMES | Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI | Hyundai Motor Group is accelerating its push into advanced autonomous driving, with plans to consolidate research and development (R&D) resources across Hyundai Motor, Kia, and its automotive software subsidiary 42dot to establish a dedicated Level 4 autonomous…",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.5K",
-     "url": "https://t.me/FastStockNews/130122"
-    },
-    {
-     "id": 130121,
-     "kst": "2026-12-30 16:12",
-     "text": "✅\n미중 기술패권 경쟁, 희토류로 확산… 美·日 관련주 들썩\nhttps://www.newsis.com/view/NISX20261230_0003929435",
-     "preview": "뉴시스 | 미중 기술패권 경쟁, 희토류로 확산… 美·日 관련주 들썩 | [서울=뉴시스]문은주 기자 = 미국과 중국의 기술 패권 경쟁이 희토류 공급망으로 번지면서 희토류 분야 글로벌 기업들의 희비가 엇갈리는 모습이다. 중국의 희토류 수출 규제 강화 가능성이 제기되자 미국과 일본 기업에는 대체 공급망 구축에 따른 수혜 기대가 반영된 반면, 중국 기업에는 수출 감소 우려가 커지고 있다. 30일 니혼게이자이신문에 따르면 미국의 희토류..",
-     "forwarded_from": "",
-     "document": "",
-     "views": "10.7K",
-     "url": "https://t.me/FastStockNews/130121"
-    },
-    {
-     "id": 130120,
-     "kst": "2026-12-30 16:09",
-     "text": "[보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망]\n: 현대자동차그룹의 로봇 계열사 보스턴다이내믹스가 2028년 휴머노이드 ’아틀라스‘ 양산을 위한 연구개발 및 생산시설 투자 자금 확보를 위해 내년 초 1조 원 규모의 유상증자를 추진\n: 구글과 엔비디아 등 외부 빅테크 투자 유치도 검토\n============================\nhttps://www.hankyung.com/article/202612301460i",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "9.8K",
-     "url": "https://t.me/FastStockNews/130120"
-    },
-    {
-     "id": 130119,
-     "kst": "2026-12-30 16:06",
-     "text": "✅\n자동차 제작사 사이버보안, 인증 받아도 매년 심사...해킹 사고 대응 미흡 땐 매출 3% 과징금  https://www.livebiz.today/news/articleView.html?idxno=208241",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.2K",
-     "url": "https://t.me/FastStockNews/130119"
-    },
-    {
-     "id": 130118,
-     "kst": "2026-12-30 16:05",
-     "text": "✅\n자동차 제작사 사이버보안, 인증 받아도 매년 심사...해킹 사고 대응 미흡 땐 매출 3% 과징금\nhttps://www.livebiz.today/news/articleView.html?idxno=208241",
-     "preview": "생생비즈플러스 | 자동차 제작사 사이버보안, 인증 받아도 매년 심사...해킹 사고 대응 미흡 땐 매출 3% 과징금 - 생생비즈플러스 | 자동차 제작사가 사이버보안 관리체계 인증을 받은 뒤에도 매년 사후 심사를 받도록 하는 법 개정이 추진된다. 해킹 등 사이버 공격 사고에 제대로 대응하지 않으면 매",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.1K",
-     "url": "https://t.me/FastStockNews/130118"
-    },
-    {
-     "id": 130117,
-     "kst": "2026-12-30 15:55",
-     "text": "공유는 맘껏~자유롭게~~\n링크도 지인분들께 같이 공유해주시면 감사\n❤️\n✅\n링크:\nt.me/faststocknews",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "11.6K",
-     "url": "https://t.me/FastStockNews/130117"
     }
    ]
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 15,
+   "count": 8,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-30 14:32",
-   "latest_kst": "2026-12-31 18:10",
+   "oldest_seen_kst": "2026-12-30 14:43",
+   "latest_kst": "2027-01-01 00:31",
    "posts": [
+    {
+     "id": 121898,
+     "kst": "2027-01-01 00:31",
+     "text": "스텔란티스가 인디애나 배터리 합작사 지분 49%를 삼성SDI에 매각하기로 했습니다. 삼성SDI가 미국 공장을 단독 운영하게 되며, ESS 전환이 핵심입니다.\nhttps://www.nikkei.com/article/DGXZQOGN302YW0Q6A231C2000000/",
+     "preview": "日本経済新聞 | ステランティス、米電池工場の株式をサムスンに売却　コスト削減急ぐ | 【ニューヨーク=川上梓】欧州ステランティスは30日、米中西部インディアナ州の電池工場の株式の49%を合弁相手の韓国の電池大手サムスンSDIに売却することで合意したと発表した。電気自動車（EV）需要の伸び悩みを受け、資金負担の軽減を急ぐ。株式を売却するのはサムスンSDIと共同出資する電池生産会社「スタープラス・エナジー」。サムスンSDIの発表によるとステランティスが保有する49%の株式を約8億1",
+     "forwarded_from": "",
+     "document": "",
+     "views": "755",
+     "url": "https://t.me/YeouidoStory2/121898"
+    },
     {
      "id": 121897,
      "kst": "2026-12-31 18:10",
@@ -212,7 +72,7 @@
      "preview": "뉴시스 | 美 AI칩 수출통제법 새해 첫날 법제화…中 희토류 보복 우려 | [서울=뉴시스]박미선 기자 = 중국 등 미국의 경쟁국에 대한 첨단 인공지능(AI) 반도체 수출을 금지하는 법안이 도널드 트럼프 미국 대통령의 서명 없이 내년 1월 2일(현지 시간) 법률로 확정된다. 엔비디아 실적에 미칠 영향은 제한적일 것으로 예상되지만 중국이 희토류 수출규제 강화로 맞대응할 수 있다는 우려가 나온다.30일 CBS뉴스에 따르면 '수출통제 현..",
      "forwarded_from": "",
      "document": "",
-     "views": "2.04K",
+     "views": "2.72K",
      "url": "https://t.me/YeouidoStory2/121897"
     },
     {
@@ -222,7 +82,7 @@
      "preview": "MorningStar | Asia's Tech-Heavy Markets Brace for More Turbulence in 2027 | By Sherry Qin",
      "forwarded_from": "",
      "document": "",
-     "views": "1.88K",
+     "views": "2.47K",
      "url": "https://t.me/YeouidoStory2/121896"
     },
     {
@@ -232,7 +92,7 @@
      "preview": "네이버 뉴스 | SK하이닉스, 9.3조 규모 DUV 노광 장비 도입 | 내후년 말까지 DUV 순차 도입 2029년까지 D램·HBM 사실상 완판 “내년 투자 규모 올해보다 커질 것” SK하이닉스가 네덜란드 ASML로부터 9조원어치 노광 장비를 도입하기로 했다. 지난 3월 12조원 규모 극",
      "forwarded_from": "",
      "document": "",
-     "views": "2.58K",
+     "views": "3K",
      "url": "https://t.me/YeouidoStory2/121895"
     },
     {
@@ -242,7 +102,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.56K",
+     "views": "3.84K",
      "url": "https://t.me/YeouidoStory2/121894"
     },
     {
@@ -252,7 +112,7 @@
      "preview": "네이버 뉴스 | “병 주고 약 주고”…비트코인 쥐락펴락하는 앤트로픽 | AI발 암호 공포에 급락했던 비트코인 앤트로픽, 이번엔 양자 방어 연구 공개 비트코인 7% 반등…지캐시는 30%↑ 인공지능(AI) 기업 앤트로픽이 디지털자산(코인) 시장을 쥐락펴락하고 있다. 12월 초 AI가 기존",
      "forwarded_from": "",
      "document": "",
-     "views": "3.81K",
+     "views": "4.04K",
      "url": "https://t.me/YeouidoStory2/121893"
     },
     {
@@ -262,7 +122,7 @@
      "preview": "DigitalToday | 구글 자체 AI 칩, 2027년 생산량 엔비디아 근접 전망…메타도 TPU 확보 | [디지털투데이 홍진주 기자] 구글이 2027년 자체 설계한 인공지능(AI) 칩의 위탁생산 물량이 엔비디아와 비슷한 수준에 이를 것으로 예상하는 것으로 알려졌다. 자사 데이터센터 밖의 고객에게도 칩을 보급하기 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "4.35K",
+     "views": "4.57K",
      "url": "https://t.me/YeouidoStory2/121892"
     },
     {
@@ -272,182 +132,41 @@
      "preview": "네이버 뉴스 | 결국 '5만선' 무너진 다우…뉴욕증시 '3대 지수' 사흘째 하락 | 미국 연방준비제도(Fed·연준)의 통화 긴축 기조에 대한 경계감과 인공지능(AI) 투자 지속성에 대한 우려가 맞물리면서 뉴욕증시 3대 지수가 사흘 연속 하락했다. 다우지수는 5만선 아래로 밀려났다. 30일(현지시간)",
      "forwarded_from": "",
      "document": "",
-     "views": "3.99K",
+     "views": "4.15K",
      "url": "https://t.me/YeouidoStory2/121891"
-    },
-    {
-     "id": 121890,
-     "kst": "2026-12-30 23:42",
-     "text": "술먹다가 구독자분 만남.\n컨텐츠가 없다 하시는데..설명했음.\n컨텐츠 만들고 추천하면 자본시장법 위반 소지가 있어서...탐방 가보시라고만 함.\n판단은 본인이 해야지.\n스피어 탐방가보라고 했을때 시총 680억 이었음.\n탐방가볼때 많음. 탐방가보라고 하면 가보세요.\n주식쟁이 보는거 똑같음.",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.72K",
-     "url": "https://t.me/YeouidoStory2/121890"
-    },
-    {
-     "id": 121889,
-     "kst": "2026-12-30 18:28",
-     "text": "https://www.journalist.or.kr/news/article.html?no=62418",
-     "preview": "www.journalist.or.kr | [속보] 방미통위, 유진 'YTN 최대주주' 자격 취소 - 한국기자협회 | 유진그룹의 YTN 최다액출자자 자격이 취소됐다. 방송미디어통신위원회가 전신인 방송통신위원회 시절 의결했던 최다액출자자 변경승인 처분을 직권취소한 결과다. 30일 방미통위는 전체회의를 열어 비공개로 사업자 의견청취를 진행한 뒤 위원 과반수 의견으로 유진이..",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.94K",
-     "url": "https://t.me/YeouidoStory2/121889"
-    },
-    {
-     "id": 121888,
-     "kst": "2026-12-30 17:34",
-     "text": "https://mbiz.heraldcorp.com/article/10984384",
-     "preview": "헤럴드경제 | 정부, 10조원 들여 ‘프론티어AI’ 개발…“내년 7월 기업 출범 목표” | 정부가 민간과 함께 2030년까지 약 10조원을 투자해 글로벌 최상위 수준의 인공지능(AI) 모델 개발에 나서며 내년 7월 프론티어AI 기업 출범을 목표로 민간 컨소시엄 선정",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.97K",
-     "url": "https://t.me/YeouidoStory2/121888"
-    },
-    {
-     "id": 121887,
-     "kst": "2026-12-30 17:33",
-     "text": "https://www.thelec.kr/news/articleView.html?idxno=67608",
-     "preview": "디일렉(THE ELEC) | 동진쎄미켐, PR 원료 핵심 공급사 삼양엔씨켐서 켐트로스로 - 디일렉(THE ELEC) | 동진쎄미켐이 포토레지스트(PR) 원료 신규 물량을 삼양엔씨켐 대신 켐트로스에 배정했다. 기존 핵심 공급사였던 삼양엔씨켐과 공급 가격 등을 둘러싸고 불협화음이 발생",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.63K",
-     "url": "https://t.me/YeouidoStory2/121887"
-    },
-    {
-     "id": 121886,
-     "kst": "2026-12-30 16:02",
-     "text": "26년 졸라 스팩터클한 한해 였네요. 새해에는 쯤 원금 회복좀 했으면 좋겠고요...\n그리고 꼰대분들 시위에 나선 학생들에게 틀렸다고 하지 마시고 나와 다른것은 틀린게 아니고 다른 것이라는 것을...그 행동에 박수를 보낸다고 말씀해 주세요.\n그렇게 행동했던  젊음이 이 나라를 만들어 왔습니다.\n한해 모두 개고생 하셨습니다.",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.75K",
-     "url": "https://t.me/YeouidoStory2/121886"
-    },
-    {
-     "id": 121885,
-     "kst": "2026-12-30 16:01",
-     "text": "com/mnews/article/030/0003502222\n마음AI, ‘美 NIST 표준’ PQC 자체 개발 완료…차세대 보안 ‘로봇 디지털 ID’ 실증 나선다\nhttp://www.newsprime.co.kr/news/article.html?no=761267\n삼성전자 개미들 소리 지를 ‘초대박’ 전망…“2028년까지 HBM 수요 35배 폭증”\nhttps://m.sedaily.com/article/20132530\n[단독] SK하이닉스 차세대 메모리 개발, 日키옥시아 한국법인도 뛰었다\nhttps://www.dailian.co.kr/news/view/1733740/?sc=Naver\n트럼프 대통령, 약사에게 검사 및 치료에 대한 메디케어 수당 지급하는 법안에 서명\nhttps://www.yahoo.com/news/politics/articles/trump-signs-bill-giving-pharmacists-232509150.html\n[단독] ‘셀바스그룹 주축’ 의료AI 프로젝트, 美 트럼프家 ‘러브콜’…도미나리, 전략적 투자 ‘급물살’\nhttps://www.newsprime.co.kr/news/article/?no=715674\n공정위, 네이버·두나무 합병 불허…시장 독과점 우려\nhttps://www.yna.co.kr/view/AKR20261230081500002\n파로스아이바이오·디앤디·지놈앤컴퍼니, JP모건 헬스케어서 ‘빅딜’ 나올까\nhttps://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03178326645683768\n[단독] 대동·대동모빌리티 이어 판매 대리점도 회생 신청…판매망 비상\nhttps://n.news.naver.com/mnews/article/366/0001214872?sid=001\n보스턴다이나믹스, 美 물류 로봇 특허 3건 공개…상업화 속도\nhttps://zdnet.co.kr/view/?no=20261230120306\n삼성전자, ‘美 FDA 승인’ 보청기 기능 갤럭시 버즈에 추가\nhttps://www.theguru.co.kr/news/article.html?no=111700\n금융권 AI 에이전트 시대 열린다…내년 1분기부터 금융거래 실증\nhttps://m.asiatoday.co.kr/kn/view.php?key=20261230010011898\n벡트로보틱스·슈퍼매틱스, 美 빅테크 N사와 NDA 체결…“초전도·AI 소재 고도화 협력”\nhttps://www.newsprime.co.kr/news/article/?no=761283\n로보티즈, CES 2027서 첫 단독 부스…휴머노이드 설계·코드 공개\nhttps://zdnet.co.kr/view/?no=20261230134013\n“철 넣었더니 수명 확 늘었다”…차세대 ‘리튬-황 전지’ 상용화 청신호\nhttps://n.news.naver.com/mnews/article/016/0002743441?sid=105\n이제 순찰도 전투도 로봇이…中 군사용 로봇 개발 가속\nhttps://n.news.naver.com/mnews/article/024/0000110692?sid=101\n정부석 이와이엘 대표 “모든 칩에 양자 심을 것”\nhttps://n.news.naver.com/mnews/article/092/0002451440\n美 바이오시밀러 규제완화 3법 시행…개발·시장 진입 장벽 낮아진다\nhttps://www.thebionews.net/news/articleView.html?idxno=31911\n노타, 삼성과 AI 공급계약…엑시노스 2700 공급 가능성\nhttps://n.news.naver.com/mnews/article/092/0002451443?sid=105\nEU, 양자컴퓨팅 판 키운다…공급망·상용화 총망라 ‘양자법’ 승부수\nhttps://www.theguru.co.kr/news/article.html?no=111703\n美테크크런치 “소형모듈원전, 경제성 확보 위해 점차 대형화 추세”\nhttps://www.theguru.co.kr/news/article.html?no=111696\n엔비디아, 여러 로봇이 하나의 ‘두뇌’ 공유…협업 성공률 37.7%→86.8%\nhttps://www.aitimes.com/news/articleView.html?idxno=219009\n▶️\n특징주\n[특징주] 의료AI주, 건강보험 정식 등재 기대감에 동반 급등…뷰노 상한가\n[특징주] 구글 제미나이 코드 탈취에 보안주 급등…파라택시스이더리움 상한가\n[특징주] 유니켐, 美 촉각센서 업체 인수·휴머노이드 시장 진출 기대에 21%대 급등\n[특징주] 에코프로머티, 中 배터리 공급과잉 완화 기대에 이틀째 급등\n[특징주] 아크릴, 국가암AI데이터센터 수주 부각에 15%대 급등\n[특징주] 딥노이드, 의료AI 강세·생성형 AI 허가 이력 부각에 급등\n[특징주] 삼성SDS, 로봇·사이버보안 사업 기대에 5%대 강세\n[특징주] 아이컴포넌트, 페로브스카이트 태양전지용 배리어필름 매출 기대에 급등\n[특징주] 노루홀딩스, 발행주식 22% 규모 자사주 소각 결정에 강세\n[특징주] 제논, 코스닥 상장 후 4거래일 연속 급등…공모가 대비 526%↑\n[특징주] ",
-     "preview": "프라임경제 | 마음AI, '美 NIST 표준' PQC 자체 개발 완료…차세대 보안 '로봇 디지털 ID' 실증 나선다 | PoC 완료 후 천안시 실증사업 사족보행 로봇에 기능 탑재…\"글로벌 로봇 보안 선도\"",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.14K",
-     "url": "https://t.me/YeouidoStory2/121885"
-    },
-    {
-     "id": 121884,
-     "kst": "2026-12-30 16:01",
-     "text": "▶️\n광고. 제휴문의\nhttps://yeouidonews.com/contact/\n▶️\n전문가를 위한 기업분석서비스\nhttps://yeouidonews.com/\n<12월 30일 보고서‧기사‧특징주>\n▶️\n보고서\n피씨디렉트 : 상세 기업분석(여의도뉴스서비스)\nhttps://yeouidonews.com/s/bort9qdkGcFdodb1ZOAHIA\n신재생에너지 : 국내 전력망 제약 완화로 태양광 설치 확대 기대(교보)\nhttps://www.iprovest.com/upload/research/report/idxnews/20261230/20261230_B10_20250099_69.pdf\n티엘비 : 메모리 기판, 새로운 업사이클의 주인공(메리츠)\nhttps://buly.kr/CWxWK4n\n이마트 : 반등의 실마리가 보인다(키움)\nhttps://bbn.kiwoom.com/rfCR12532\n카카오페이 : 탄탄한 본업 위에 판은 더 커진다(현대차)\nhttps://buly.kr/6ikVxlU\n대주전자재료 : 상세 기업분석(여의도뉴스서비스)\nhttps://yeouidonews.com/s/0wQbZ2_ZQYk6OyehjxUbGQ\n로보틱스 : Post-CES, 대형주로의 Shift(NH)\nhttps://m.nhsec.com/c/czvl7\n▶️\n기사\n엔비디아 AI 패권 동요…구글, 내년 AI 칩 생산량 엔비디아와 대등할 전망\nhttps://wallstreetcn.com/articles/3789165#from=ios\n200달러 드론으로 美 본토 위협?⋯ “국민 바보 취급하는 것”\nhttps://www.kmib.co.kr/article/20261229501803\n구글, 해커에 뚫렸다…제미나이 2종 코드 탈취당해\nhttps://n.news.naver.com/article/003/0014413662?sid=104\n中 로봇 수출통제 시작…韓 연구실은 비용 걱정, 산업계는 기회 기대\nhttps://www.hankookilbo.com/news/article/A2026122916040000435\nFDA, 삼성바이오에피스 키트루다 바이오시밀러 본심사 착수\nhttps://www.yakup.com/news/index.html?mode=view&nid=337218\n뉴욕증시 ‘데드크로스’ 출현…AI·반도체주 약세에 산타랠리 흔들\nhttps://www.m-economynews.com/news/article.html?no=74936\n美, 中 창신메모리 군사기업 명단서 제외…마이크론 4.5% 급락\nhttps://it.chosun.com/news/articleView.html?idxno=3000000004420\n‘아마존이 선택한’ 케이엔알시스템, 기존 휴머노이드 10배 넘는 가반하중…300kg 악력·3톤 지탱 기술력 입증\nhttps://www.financialpost.co.kr/news/articleView.html?idxno=309407\n[단독] 루닛, 미군 진출한다…“의료AI 야전병원 공급”\nhttps://www.newsis.com/view/NISX20261229_0003928072\n“美中 ‘로봇 냉전’ 중…최대 5년간 韓 부품 비중 커질 것”\nhttps://naver.me/FAAeYGdy\n구글 AI칩 생산량, 내년 엔비디아 맞먹는다…빅테크 ‘탈엔비디아’ 가속\nhttps://naver.me/5746YKka\n제이에스링크, ‘비중국 희토류 광산’ 라이너스 협력에 북미·독일 진출까지…“의심 완벽 해소”\nhttps://www.newsprime.co.kr/news/article/?no=761209\n중국, 전기차 구매 보조금 확대\nhttps://driveteslacanada.ca/news/china-ev-purchase-subsidy-2027/\n배선 만들던 기업, 로봇부품으로…28곳 사업재편 승인\nhttps://n.news.naver.com/article/003/0014413721\n중국의 대미 반격 ‘히든카드’는…中전문가 “약품 원료·변압기”\nhttps://n.news.naver.com/mnews/article/001/0016526947?sid=104\n프레스티지바이오파마, 아바스틴 바이오시밀러 미국 FDA 허가 신청\nhttps://www.yakup.com/news/index.html?mode=view&nid=337225\n스페이스X, 달-지구 잇는 ‘루나링크’ 추진…위성 605기 띄운다\nhttps://www.ytn.co.kr/_ln/0104_202612300845237469\n“테슬라 1270만원? 우린 공짜”…車업계 뒤흔든 ‘파격 선언’\nhttps://n.news.naver.com/mnews/article/015/0005371230\nAI가 밀고 수주잔고가 받치고…새해에도 웃는 반도체·조선·전력기기\nhttps://n.news.naver.com/mnews/article/018/0006432474\n‘해킹 포비아’ 삼성·한컴 PQC 개발 속도\nhttps://www.shinailbo.co.kr/news/articleView.html?idxno=5100064\n美 AI 전력수요에 원전 4배 확대…韓 탈석탄 시대 전력 대안은\nhttps://n.news.naver.com/",
-     "preview": "Yeouidonews | 기업홍보 · 공시대행 · 광고 · 제휴 문의 | 여의도뉴스서비스 | 기업홍보(IR·PR 대행), 공시대행, 광고, 제휴 문의를 받습니다. 회사소개서 등 파일을 첨부해 보내 주세요.",
-     "forwarded_from": "",
-     "document": "",
-     "views": "2.87K",
-     "url": "https://t.me/YeouidoStory2/121884"
-    },
-    {
-     "id": 121881,
-     "kst": "2026-12-30 15:45",
-     "text": "",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "20261230코스피거래량급증종목.pdf",
-     "views": "3.07K",
-     "url": "https://t.me/YeouidoStory2/121881"
     }
    ]
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 6,
+   "count": 1,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-29 05:50",
-   "latest_kst": "2026-12-31 03:10",
+   "oldest_seen_kst": "2026-12-29 06:40",
+   "latest_kst": "2026-12-31 22:30",
    "posts": [
     {
-     "id": 55164,
-     "kst": "2026-12-31 03:10",
-     "text": "📊\n경제지표 속보\n12.31 03:00\n⭐\n⭐\n🇺🇸\n베이커휴즈 원유 시추기 수 (U.S. Baker Hughes Oil Rig Count)\n실제\n477\n(이전 477)\n⭐\n⭐\n🇺🇸\n베이커휴즈 전체 시추기 수 (U.S. Baker Hughes Total Rig Count)\n실제\n614\n(이전 614)\n📌\nBilanx Research\n📎\n주식소리통 NEO",
+     "id": 55165,
+     "kst": "2026-12-31 22:30",
+     "text": "📊\n경제지표 속보\n12.31 22:30\n⭐\n⭐\n⭐\n🇺🇸\n신규 실업수당청구건수 (Initial Jobless Claims)\n실제\n188K\n예상\n188K\n⚪\n예상 부합\n(이전 182K)\n⭐\n⭐\n🇺🇸\n연속 실업수당청구건수 (Continuing Jobless Claims)\n실제\n1,637K\n(이전 1,638K)\n📌\nBilanx Research\n📎\n주식소리통 NEO",
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.1K",
-     "url": "https://t.me/davidstocknew/55164"
-    },
-    {
-     "id": 55163,
-     "kst": "2026-12-31 00:30",
-     "text": "📊\n경제지표 속보\n12.31 00:30\n⭐\n⭐\n⭐\n🇺🇸\n원유재고 (Crude Oil Inventories)\n실제\n4.960M\n예상\n0.500M\n🔺\n예상 상회 (+892.0%)\n(이전 0.828M)\n⭐\n⭐\n🇺🇸\n쿠싱 원유재고 (Cushing Crude Oil Inventories)\n실제\n-0.039M\n(이전 1.218M)\n📌\nBilanx Research\n📎\n주식소리통 NEO",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.18K",
-     "url": "https://t.me/davidstocknew/55163"
-    },
-    {
-     "id": 55162,
-     "kst": "2026-12-30 23:50",
-     "text": "📊\n경제지표 속보\n12.30 23:45\n⭐\n⭐\n⭐\n🇺🇸\n시카고 PMI (Chicago PMI  (Dec))\n실제\n53.9\n예상\n56.2\n🔽\n예상 하회 (-4.1%)\n(이전 57.4)\n📌\nBilanx Research\n📎\n주식소리통 NEO",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.2K",
-     "url": "https://t.me/davidstocknew/55162"
-    },
-    {
-     "id": 55161,
-     "kst": "2026-12-30 18:36",
-     "text": "🎧\n1일 1종목 서치해라 \"해성디에스\"\n👉\nhttps://youtu.be/EhGjF2FBkcM\nDDR5부터 AI 전력반도체까지…2027년 이익 성장의 핵심은?\n자세한 사항은 영상에서 확인하세요~\n#해성디에스\n#DDR5\n#반도체기판\n#리드프레임\n#AI데이터센터\n#전력반도체\n#1일1종목\n유튜브 '서치해라'\n구독\n❤️\n좋아요\n👍\n알림 설정\n🔔",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.18K",
-     "url": "https://t.me/davidstocknew/55161"
-    },
-    {
-     "id": 55160,
-     "kst": "2026-12-30 17:04",
-     "text": "",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.38K",
-     "url": "https://t.me/davidstocknew/55160"
-    },
-    {
-     "id": 55159,
-     "kst": "2026-12-30 16:08",
-     "text": "셰르파K의 연말 인사 \"HAPPY NEW YEAR 2027\"\n📌\nhttps://youtu.be/YrO3HARyDFM\n올 한 해 함께해 주신 모든 분께 감사의 마음을 담아 연말 인사를 전합니다.\n2027년에도 건강과 행복이 가득하시길 바랍니다.\n✨\n유튜브 '주식제값찾기'\n구독\n❤️\n좋아요\n👍\n알림 설정\n🔔",
-     "preview": "YouTube | 셰르파K의 연말인사 Happy New Year 2027 🐑 🐑 🐑 | 📊 펀더멘털 & 뉴메리컬 분석으로 엄선한 기업 세미나, 15체어스 https://www.bi-lanx.com/site/bi-lanx/classes ⭐ 2026 하반기 주도주클럽 체험 신청 https://www.bi-lanx.com/site/bi-lanx/classes/73862?type=introduction 🌎 어려운 매크로 이슈, 핵심만 콕 찝어 주는 MACRO OK (매크로케이) https://www.youtube.com/channel/UCrNq…",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.41K",
-     "url": "https://t.me/davidstocknew/55159"
+     "views": "454",
+     "url": "https://t.me/davidstocknew/55165"
     }
    ]
   },
   "newszzang": {
    "name": "세모뉴",
-   "count": 1,
+   "count": 0,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-28 13:03",
-   "latest_kst": "2026-12-30 18:23",
-   "posts": [
-    {
-     "id": 38068,
-     "kst": "2026-12-30 18:23",
-     "text": "https://newsis.com/view/NISX20261230_0003930120",
-     "preview": "뉴시스 | 방미통위, 尹정부 YTN 민영화 결정 뒤집었다…2년10개월 만(종합) | [과천=뉴시스]윤현성 기자 = 방송미디어통신위원회가 윤석열 정부 당시 이뤄진 YTN 민영화 결정을 2년10개월 만에 뒤집었다. 유진그룹의 YTN 인수를 승인하는 과정에 절차적·실체적 위법성이 있었다고 판단했다. 다만 직권취소에 반대하거나 보류를 요구한 위원 2명이 회의 도중 퇴장하는 등 내부에서도 극심한 갈등이 빚어졌다.방미통위는 30일 정부과천청사에서 제..",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.18K",
-     "url": "https://t.me/newszzang/38068"
-    }
-   ]
+   "latest_kst": null,
+   "posts": []
   },
   "triple_stock": {
    "name": "테크밸리 Insight",
-   "count": 8,
+   "count": 5,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-28 09:29",
    "latest_kst": "2026-12-31 21:24",
@@ -459,7 +178,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "548",
+     "views": "892",
      "url": "https://t.me/triple_stock/17861"
     },
     {
@@ -469,7 +188,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "656",
+     "views": "977",
      "url": "https://t.me/triple_stock/17860"
     },
     {
@@ -479,7 +198,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "350",
+     "views": "508",
      "url": "https://t.me/triple_stock/17859"
     },
     {
@@ -489,7 +208,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.33K",
+     "views": "1.4K",
      "url": "https://t.me/triple_stock/17858"
     },
     {
@@ -499,44 +218,14 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "12.7K",
+     "views": "13.2K",
      "url": "https://t.me/triple_stock/17857"
-    },
-    {
-     "id": 17856,
-     "kst": "2026-12-31 01:52",
-     "text": "뉴욕타임스에 따르면 SpaceX와 Tesla가 Anthropic의 AI 모델에 대한 접근이 차단됨  SpaceX와 Tesla는 업무 및 프로그래밍 지원을 위해 Claude를 활용해 왔음  https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-     "preview": "Nytimes | How Elon Musk Copied Anthropic’s A.I. and Got Caught | Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.33K",
-     "url": "https://t.me/triple_stock/17856"
-    },
-    {
-     "id": 17855,
-     "kst": "2026-12-30 18:21",
-     "text": "●국내 ESS 핵심 밸류체인 총정리\n2027년 미국 ESS 시장의 성장과 중국산 배터리 소재의 공급망 대체가 동시에 진행되면서 국내 2차전지 소부장 기업들의 실적 회복 가능성에 주목할 필요가 있습니다.\n특히 LG에너지솔루션과 삼성SDI의 배터리 형태 및 생산전략에 따라 수혜 기업을 구분해서 접근해야 합니다.\n[LG에너지솔루션 밸류체인]\n• 기존 파우치형 LFP 생산 확대\n• 테슬라 Megapack향 각형 LFP 신규 진입\n• 주요 고객사 Tesla, DTE Energy, Terra-Gen, Excelsior\n1. 소재\nLFP 양극재 : 엘앤에프, 포스코퓨처엠\n음극재 : 포스코퓨처엠\n파우치 필름 : 율촌화학\n전해액 : 엔켐*\n동박 : SKC*, 솔루스첨단소재*\n알루미늄박 : 삼아알미늄*\n분리막 : LG화학*, SK아이이테크놀로지*\n2. 부품 및 시스템\n히트싱크·냉각 : 신성에스티\n부스바 : 신성에스티\n배터리 모듈 조립 : 세방전지\n모듈 케이스 : 나라엠앤디*\n화재 방지 : 이닉스*\n인클로저 : 서진시스템*\n3. 장비\n활성화·충방전 : 에이프로\n전극공정 : 피엔티*, 씨아이에스*\n노칭 : 디이엔티*, 디에스케이*\n라미네이션 : 나인테크*\n검사 : 엔시스*, 이노메트리*\n자동화 : 아바코*, 코윈테크*\n☆ 핵심 관심기업\n신성에스티, 율촌화학, 세방전지, 에이프로, 엘앤에프\n[삼성SDI 밸류체인]\n• 기존 각형 배터리 공급망 활용\n• 미국 SPE 공장의 ESS 생산 전환\n• LFP 기반 SBB 2.0 출하 본격화\n• 주요 고객사 Jupiter Power, Alpha Omega Power\n1. 소재\nLFP 양극재 : 포스코퓨처엠, 엘앤에프\nNCA 양극재 : 에코프로비엠*\n음극재 : 포스코퓨처엠\n분리막 : 더블유씨피\n전해액 : 솔브레인홀딩스\n동박 : 롯데에너지머티리얼즈*\n알루미늄박 : 삼아알미늄*\n2. 부품 및 시스템\n수냉식 냉각시스템 : 한중엔시에스\n각형 배터리 캔 : 상신이디피\n캡 어셈블리 : 신흥에스이씨\n인클로저 : 서진시스템\n화재 감지·소화 : 지에프아이\n음극단자 : 에이에프더블류*\n절연·밀봉 : 삼진엘앤디*\n3. 장비\n스태킹 : 필에너지\n각형 패키징 : 엠오티\nX-ray 검사 : 이노메트리\n전해액 주입 : 베스텍*\n전극공정 : 피엔티*, 씨아이에스*\n활성화 : 원익피앤이*\n자동화 : 에스에프에이*\n☆ 핵심 관심기업\n한중엔시에스, 상신이디피, 신흥에스이씨, 더블유씨피, 서진시스템, 필에너지, 엠오티\n*표시는 기존 배터리 공급망 및 기술 보유 기업으로 북미 ESS 개별 공급 여부 추가 확인 필요.\n[2027년 ESS 투자 아이디어]\n1. 중국산 소재의 국산화 - 엘앤에프, 포스코퓨처엠\n2. ESS 고용량화와 열관리 중요성 확대 - 한중엔시에스, 신성에스티\n3. 각형 배터리 시장 확대 - 상신이디피, 신흥에스이씨\n4. EV 생산라인의 ESS 전환 - 에이프로, 필에너지, 엠오티, 이노메트리\n5. 북미 현지 위탁생산 확대 - 서진시스템, 세방전지",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.22K",
-     "url": "https://t.me/triple_stock/17855"
-    },
-    {
-     "id": 17853,
-     "kst": "2026-12-30 18:04",
-     "text": "제프리스의 줄리언 듀물린스미스 애널리스트는 미 에너지부(DOE)가 공개한 대규모 전력망 관련 행정명령 이행을 위한 규칙제정 예고안(NOPR)이 전력장비 및 에너지저장장치 관련 기업들의 규제 리스크를 완화할 것으로 전망했다.\n“해당 규제안에는 규제 불확실성 및 장비 조달 과정에서의 차질을 최소화하기 위한 포괄적인 내용이 담겨 있으며, 강도 높은 규제 시나리오 대부분이 배제된 것으로 판단된다”고 밝혔다.\n이어 “플루언스 에너지(NAS: FLNC)와 넥스트파워(NAS: NXT)의 경우 단기적인 프로젝트 차질 가능성이 낮아졌다”고 분석했다.\n특히 “제네락 홀딩스(NYS: GNRC)의 경우 전력망 규제 관련 불확실성이 해소된 것으로 판단된다. 해당 규제안은 사업장 내 전력 수요 충족이나 전력공급 안정성 확보만을 목적으로 사용되는 비상용 발전기 및 전력망에 연결되지 않은 기타 장비를 규제 대상에서 명확히 제외하고 있다”고 강조했다.",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "5.39K",
-     "url": "https://t.me/triple_stock/17853"
     }
    ]
   },
   "jeilstock": {
    "name": "이지스스트레티지 리서치",
-   "count": 11,
+   "count": 2,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-30 08:55",
    "latest_kst": "2026-12-31 17:53",
@@ -548,7 +237,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "943",
+     "views": "1.12K",
      "url": "https://t.me/jeilstock/47963"
     },
     {
@@ -556,100 +245,10 @@
      "kst": "2026-12-31 08:28",
      "text": "[12.31] 전일 미국증시 시황 정리 & 오늘 한국증시 대응 전략\nhttps://hibulls.com/?p=91504\nhttps://naver.me/xYNJw1eF",
      "preview": "하이불스(Hi,Bulls) | [12.31] 전일 미국증시 시황 정리 & 오늘 한국증시 대응 전략 - 하이불스(Hi,Bulls)",
-     "forwarded_from": "하이불스(Hi,Bulls) #1",
+     "forwarded_from": "",
      "document": "",
-     "views": "1.63K",
+     "views": "1.74K",
      "url": "https://t.me/jeilstock/47962"
-    },
-    {
-     "id": 47961,
-     "kst": "2026-12-30 18:00",
-     "text": "✅\n한국증시 업종/섹터별 52주 신고가 종목 리스트\n(2026년 12월 30일 KRX 정규장 마감가 기준)\nhttps://t.me/jeilstock\n🔐\n정보보안\n지니언스, 엔키화이트햇(신규상장), 한컴위드, 이글루, 파수AI, 휴네시온, 수산아이앤티\n🖥️\n소프트웨어\n인터엑스(신규상장)\n⚡\n전력설비\n데스틴파워(신규상장)\n💻\nAI 인프라/IT서비스\n제논(신규상장), 이씨에스\n🧬\nAI바이오/유전체\n프로티나, 소마젠, 마크로젠, 엠비디(신규상장)\n🤖\n로봇\nKH바텍, 에이엘로봇(신규상장)\n💊\n제약/바이오\n넥스아이(신규상장), 바이오톡스텍\n🖥️\nAI 소프트웨어\n래블업(신규상장)\n🛢️\n정유/화학\n나노신소재\n💳\nAI 에이전트/핀테크\nNHN\n📢\n광고\n매드업, KT나스미디어\n⚙️\n기계\n티앤이코리아(신규상장)\n🏭\n디스플레이/전자장비\n비아트론\n🗳️\n정치 테마\n진양산업, 태양금속\n🚗\n자동차/부품\n네오오토\n📢\nAI 광고\n와이즈버즈\n🏗️\n건설/플랜트\nIPARK현대산업개발\n📌\n기타\n슈프리마, 좋은사람들, MH머트리얼즈, 매커스, 제이브이엠, 신풍, 아이오케이이엔엠, ES큐브",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "2K",
-     "url": "https://t.me/jeilstock/47961"
-    },
-    {
-     "id": 47960,
-     "kst": "2026-12-30 18:00",
-     "text": "✅\n한국증시 업종/섹터별 정배열 종목 리스트\n(2026년 12월 30일 KRX 정규장 마감가 기준)\nhttps://t.me/jeilstock\n🔐\n정보보안\n지니언스, 안랩, 한컴위드, 한국정보인증, 라온시큐어, 이글루, 파수AI, 에스투더블유, 휴네시온, 인스피언, 오픈베이스\n💊\n제약/바이오\n셀트리온, 삼천당제약, 바이넥스, 지아이이노베이션, 바이오톡스텍, 아리바이오랩, 드림씨아이에스, SK디스커버리, 나노엔텍, 씨엔알리서치\n🚗\n자동차/부품\n페스카로, 알멕, 유니켐, 네오오토\n🚀\n우주항공\n미래에셋벤처투자, 스피어, AP위성, 에이치브이엠\n💻\nAI 인프라/IT서비스\nLG씨엔에스, 한국전자인증, 싸이버원, 링네트, DB, 오파스넷\n⚛️\n양자암호\n드림시큐리티, 아톤\n🤖\n로봇\nKH바텍, 삼현, 한국피아이엠, 한라캐스트, 대성하이텍, 하이젠알앤엠, 에스비비테크, 아진엑스텍\n🧬\nAI바이오/유전체\n지씨지놈, 프로티나, 마크로젠, 큐리오시스\n🎬\n엔터/콘텐츠\nJYP Ent., 에스엠, 스튜디오드래곤, 와이지엔터테인먼트\n🔌\n전자부품/장비\n대주전자재료, 롯데에너지머티리얼즈, 슈프리마, 현우산업\n💳\nAI 에이전트/핀테크\nNHN, 카페24, 쿠콘, 웹케시\n🚚\n운송/물류\nHMM\n🛢️\n정유/화학\n나노신소재, 레이크머티리얼즈\n🩺\n의료기기/디지털헬스\n메쥬, GC메디아이\n🖥️\n소프트웨어\n모니터랩\n📡\n통신장비\nRFHIC, LIG아큐버, 오이솔루션\n🏦\n금융/증권\n메리츠금융지주, SV인베스트먼트\n💾\n반도체\n엑시콘, 와이씨\n🏭\n디스플레이/전자장비\n비아트론, 와이제이링크\n📢\n광고\n매드업\n📱\n스마트폰 부품\n디케이티, 제이앤티씨\n🗳️\n정치 테마\n진양산업, 진양화학, 태양금속\n🟩\n반도체 기판\n티엘비\n🪙\n비철금속\n삼아알미늄\n🔋\n2차전지 소재\n이수스페셜티케미컬\n🏢\n지주사\n한미사이언스, 하림지주\n⚙️\n기계\n씨메스로보틱스, 우림피티에스\n✈️\n항공/여행\n제주항공\n📌\n기타\n좋은사람들, 카카오게임즈, MH머트리얼즈, 계룡건설",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.56K",
-     "url": "https://t.me/jeilstock/47960"
-    },
-    {
-     "id": 47959,
-     "kst": "2026-12-30 17:15",
-     "text": "주말의 이슈&테마 스케쥴\n12월 31일 목요일\n1. 국내, 일본, 독일 증시 휴장\n2. 영국, 프랑스, 홍콩 증시 조기폐장\n3. 구글, 외부결제 허용 및 수수료 개편\n4. 한은·예보 등 6개 기관 노조, 지방 이전 반대 공동집회 개최\n5. 12월 및 연간 소비자물가동향\n6. 한국전력, 발전5사 하나로, 석유ㆍ가스공사도 통합…에너지공기업 대수술 보도에 대한 조회공시 답변 관련 재공시 기한\n7. 한국가스공사, 공공기관 109개 줄인다…석유-가스공사 합치고, 발전5사 통폐합 보도에 대한 조회공시 답변 관련 재공시 기한\n8. 美) 주간 신규 실업수당 청구건수(현지시간)\n9. 中) 12월 비제조업 PMI\n10. 中) 12월 제조업 PMI\n01월 01일 금요일\n1. 국내, 미국, 영국, 프랑스, 독일, 중국, 일본, 대만, 홍콩 증시 휴장\n2. 美 대중 칩 수출통제법 발효(현지시간)\n3. 美, 소파·주방수납장 등 가구 관세 인상(현지시간)\n4. 中, '초국경 도박 방지·관리 조례' 시행\n5. 한국거래소, 상장폐지 기준 완화\n01월 02일 토요일\n1. 이재용 삼성전자 회장, 새해 첫 주말 사장단 만찬\n2. 백화점 3사(롯데백화점, 신세계백화점, 현대백화점), 새해 정기 할인 행사",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.38K",
-     "url": "https://t.me/jeilstock/47959"
-    },
-    {
-     "id": 47958,
-     "kst": "2026-12-30 17:14",
-     "text": "코스피/코스닥 지수 차트만 봐도 얼마나 다사다난한 일년이었는지 느껴지는...",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.34K",
-     "url": "https://t.me/jeilstock/47958"
-    },
-    {
-     "id": 47957,
-     "kst": "2026-12-30 17:14",
-     "text": "2026년 코스닥 일봉 차트",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.39K",
-     "url": "https://t.me/jeilstock/47957"
-    },
-    {
-     "id": 47956,
-     "kst": "2026-12-30 17:14",
-     "text": "2026년 코스피 일봉 차트",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.4K",
-     "url": "https://t.me/jeilstock/47956"
-    },
-    {
-     "id": 47955,
-     "kst": "2026-12-30 17:12",
-     "text": "[12.30] 증시 마감시황 및 오늘의 특징주\nhttps://hibulls.com/?p=91491\nhttps://naver.me/G7Npurdv",
-     "preview": "",
-     "forwarded_from": "하이불스(Hi,Bulls) #1",
-     "document": "",
-     "views": "1.34K",
-     "url": "https://t.me/jeilstock/47955"
-    },
-    {
-     "id": 47954,
-     "kst": "2026-12-30 16:11",
-     "text": "2026년 주식시장 배당/폐장일, 2027년 개장일 안내",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.51K",
-     "url": "https://t.me/jeilstock/47954"
-    },
-    {
-     "id": 47953,
-     "kst": "2026-12-30 16:06",
-     "text": "2026년은 정말 역대급으로 많이 웃고 또 울었던 한 해로 기억될 것 같습니다.\nAI가 전방에서 이끄는 전례 없는 반도체 호황 랠리, 단일종목 레버리지 ETF 부작용, 우주·K-특산물·에너지·로봇·정보보안·AI 바이오 랠리 등\n화려했지만, 아주 아름다운 면만 있었던 건 또 아니었던 것 같네요.\n이제 2026년은 뒤로 하고, 2027년에는 새롭게 떠오르는 해처럼 여러분의 계좌도 힘차게 떠오르길 바랍니다.\n2027년에 대해 많은 예측과 전망이 나오고 있지만, 과거를 돌이켜보면 항상 예상하지 못했던 승자와 패자가 나타났던 것이 주식시장이었던 것 같습니다.\n전망과 계획을 하되, 시장 변화에 유연하게 대응하며 새해에도 시장 평균을 웃도는 알파를 가져다드리겠습니다.\n매일 저희 채널을 찾아 주신 구독자 여러분 덕분에 2026년을 든든하게 보냈습니다.\n연말에는 주식창은 잠시 덮어 두시고, 소중한 분들과 따뜻한 시간 보내세요.\n2027년에도 좋은 정보로 찾아뵙겠습니다. 새해 복 많이 받으세요\n🙏",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.7K",
-     "url": "https://t.me/jeilstock/47953"
     }
    ]
   },
@@ -667,7 +266,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.65K",
+     "views": "3.14K",
      "url": "https://t.me/pharmbiohana/12477"
     },
     {
@@ -675,9 +274,9 @@
      "kst": "2026-12-31 14:04",
      "text": "안녕하세요. 지투지바이오입니다.\n올 한 해 지투지바이오에 보내주신 성원에 깊이 감사드립니다.\n2026년은 기술이전 등의 계약과 글로벌 네트워킹을 통해 당사의 경쟁력을 확인하고 파트너십 기반을 넓힌 한 해였습니다.\n■ 2026년 주요 계약 성과\n• 3월 삼성바이오에피스·에피스넥스랩과 기술이전 계약 체결\n• 10월 UBT와 플랫폼 평가 및 물질이전 계약 체결\n• 12월 지엘파마와 도네페질 치료제 유럽 라이선스 계약 체결\n■ 글로벌 파트너십 확대\n• BIO USA, PODD, BIO Europe 등 주요 글로벌 행사 참가\n• 기존 파트너사들과 진전된 논의 및 합의 도출\n• 신규 파트너사 확보 및 시장 확대\n■ 파이프라인 진행 사항\n• GB-5001의 국내 임상1상 완료\n• 단회·다회(반복) 투여 시 항정상태(약물 농도가 일정 수준으로 유지되는 상태) 및 안전성 확인\n다가오는 2027년에도 글로벌 파트너사와 장기지속형 주사제 개발을 위한 협력관계를 한층 더 공고히 하고, 이를 계약으로 이어가겠습니다.\n새해에도 많은 관심과 응원부탁드립니다.",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "G2GBIO IR/PR",
      "document": "",
-     "views": "2.98K",
+     "views": "3.34K",
      "url": "https://t.me/pharmbiohana/12476"
     },
     {
@@ -685,13 +284,15 @@
      "kst": "2026-12-31 10:41",
      "text": "K-바이오 주요 5개사, 매출·신약·공장 가동 등 올해 목표 대부분 달성\nhttps://n.news.naver.com/mnews/article/016/0002743813\n[관련 종목]\n삼성바이오로직스\n(+8.25% · 1,588,000원) |\n셀트리온\n(+3.34% · 232,000원) |\nSK바이오팜\n(+2.58% · 91,500원)",
      "preview": "네이버 뉴스 | 5조원 돌파·신약 확보·공장 가동…K-바이오 5개사, 올해 약속 대부분 지켰다 | 내년 1월 11일 JP모건 헬스케어 콘퍼런스(JPMHC) 개막을 앞두고 삼성바이오로직스·셀트리온·삼성바이오에피스·SK바이오팜·롯데바이오로직스 등 국내 주요 바이오 5개사가 올해 제시한 핵심 목표들의 성적표가 나왔다.",
-     "forwarded_from": "",
+     "forwarded_from": "머니서퍼 🏄🏻‍♂️ 주도테마, 대장주 뉴스(국내, 미국)",
      "document": "",
-     "views": "3.55K",
+     "views": "3.8K",
      "url": "https://t.me/pharmbiohana/12475"
     }
    ]
   }
  },
- "errors": []
+ "errors": [
+  "newszzang: 구간 안 글 없음 또는 읽기 실패"
+ ]
 }
