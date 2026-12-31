@@ -1,5 +1,5 @@
 {
- "generated_at_kst": "2026-12-31 19:35:43",
+ "generated_at_kst": "2026-12-31 19:42:23",
  "window_start_kst": "2026-12-30 15:30",
  "trigger": "workflow_dispatch",
  "nq_futures": {
@@ -11,11 +11,21 @@
  "channels": {
   "FastStockNews": {
    "name": "주식 급등일보",
-   "count": 17,
+   "count": 18,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-30 14:23",
-   "latest_kst": "2026-12-31 12:48",
+   "oldest_seen_kst": "2026-12-30 14:58",
+   "latest_kst": "2026-12-31 19:37",
    "posts": [
+    {
+     "id": 130134,
+     "kst": "2026-12-31 19:37",
+     "text": "골드만삭스는 최근 전 세계 기업들이 인공지능(AI) 구축에 투자하는 금액이 2026년 1조 1천억 달러에서 2028년 1조 8천억 달러로 증가할 것으로 예상한다고 밝혔습니다. 골드만삭스는 이러한 성장세가 초반에 집중되고 2028년에는 둔화되겠지만, 투자 규모는 여전히 증가할 것이라고 분석했습니다.\n\"우리는 최대 규모의 하이퍼스케일러들이 영업 현금 흐름의 약 115%를 자본 지출에 투자할 것으로 추정하며, 이로 인해 잉여 현금 흐름이 마이너스로 전환되고 자금 부족분이 신용 시장으로 옮겨갈 것으로 예상합니다.\"",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "604",
+     "url": "https://t.me/FastStockNews/130134"
+    },
     {
      "id": 130133,
      "kst": "2026-12-31 12:48",
@@ -23,7 +33,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "9.28K",
+     "views": "9.5K",
      "url": "https://t.me/FastStockNews/130133"
     },
     {
@@ -33,7 +43,7 @@
      "preview": "글로벌경제신문 | 뉴욕증시, 연준 추가금리인상 '확실시'ㆍ기술주 약세에 사흘 연속 하락 | 뉴욕증시가 30일(현지시간) 3거래일 연속 내림세를 지속했다.인공지능(AI) 반도체를 중심으로 하는 기술주 약세와 미국의 중앙은행격인 연방준비제도(Fed·연준)",
      "forwarded_from": "",
      "document": "",
-     "views": "9.38K",
+     "views": "9.57K",
      "url": "https://t.me/FastStockNews/130132"
     },
     {
@@ -43,7 +53,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "15.8K",
+     "views": "15.9K",
      "url": "https://t.me/FastStockNews/130131"
     },
     {
@@ -53,7 +63,7 @@
      "preview": "www.mediatoday.co.kr | [속보] 윤석열 정부 YTN 민영화 의결 직권취소 - 미디어오늘 | 유진이엔티에 YTN을 넘긴 민영화 안건 의결이 무효가 됐다. 후속조치가 이뤄지면 유진이엔티의 대주주 자격이 상실될 전망이다. 유진이엔티가 YTN 최대주주가 된 지 2년11개월 만이다.방송미디어통신위원회(방미...",
      "forwarded_from": "",
      "document": "",
-     "views": "16.7K",
+     "views": "16.8K",
      "url": "https://t.me/FastStockNews/130130"
     },
     {
@@ -63,7 +73,7 @@
      "preview": "Daum | 한국경제 | '요즈마 투자' 알파타우, 이스라엘서 '알파다트' 췌장암 치료용 판매 허가 | 요즈마그룹코리아는 자사가 투자한 이스라엘 의료기기 기업 알파타우 메디컬(이하 알파타우)이 이스라엘에서 '알파다트'(Alpha DaRT)의 췌장암 치료용 판매 허가를 받았다고 30일 밝혔다. 알파다트를 췌장암 치료용으로 허가한 국가는 전 세계에서 이스라엘이 처음이다. 알파타우는 28일(현지시간) 이스라엘 보건부 의료기기 담당 부서(AMAR)가 국소 진행성",
      "forwarded_from": "",
      "document": "",
-     "views": "16K",
+     "views": "16.1K",
      "url": "https://t.me/FastStockNews/130129"
     },
     {
@@ -133,7 +143,7 @@
      "preview": "DIGITIMES | Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI | Hyundai Motor Group is accelerating its push into advanced autonomous driving, with plans to consolidate research and development (R&D) resources across Hyundai Motor, Kia, and its automotive software subsidiary 42dot to establish a dedicated Level 4 autonomous…",
      "forwarded_from": "",
      "document": "",
-     "views": "10.8K",
+     "views": "10.9K",
      "url": "https://t.me/FastStockNews/130122"
     },
     {
@@ -153,7 +163,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "9.6K",
+     "views": "9.62K",
      "url": "https://t.me/FastStockNews/130120"
     },
     {
@@ -202,7 +212,7 @@
      "preview": "뉴시스 | 美 AI칩 수출통제법 새해 첫날 법제화…中 희토류 보복 우려 | [서울=뉴시스]박미선 기자 = 중국 등 미국의 경쟁국에 대한 첨단 인공지능(AI) 반도체 수출을 금지하는 법안이 도널드 트럼프 미국 대통령의 서명 없이 내년 1월 2일(현지 시간) 법률로 확정된다. 엔비디아 실적에 미칠 영향은 제한적일 것으로 예상되지만 중국이 희토류 수출규제 강화로 맞대응할 수 있다는 우려가 나온다.30일 CBS뉴스에 따르면 '수출통제 현..",
      "forwarded_from": "",
      "document": "",
-     "views": "1.2K",
+     "views": "1.23K",
      "url": "https://t.me/YeouidoStory2/121897"
     },
     {
@@ -212,7 +222,7 @@
      "preview": "MorningStar | Asia's Tech-Heavy Markets Brace for More Turbulence in 2027 | By Sherry Qin",
      "forwarded_from": "",
      "document": "",
-     "views": "1.1K",
+     "views": "1.13K",
      "url": "https://t.me/YeouidoStory2/121896"
     },
     {
@@ -232,7 +242,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.24K",
+     "views": "3.27K",
      "url": "https://t.me/YeouidoStory2/121894"
     },
     {
@@ -430,7 +440,7 @@
      "preview": "뉴시스 | 방미통위, 尹정부 YTN 민영화 결정 뒤집었다…2년10개월 만(종합) | [과천=뉴시스]윤현성 기자 = 방송미디어통신위원회가 윤석열 정부 당시 이뤄진 YTN 민영화 결정을 2년10개월 만에 뒤집었다. 유진그룹의 YTN 인수를 승인하는 과정에 절차적·실체적 위법성이 있었다고 판단했다. 다만 직권취소에 반대하거나 보류를 요구한 위원 2명이 회의 도중 퇴장하는 등 내부에서도 극심한 갈등이 빚어졌다.방미통위는 30일 정부과천청사에서 제..",
      "forwarded_from": "",
      "document": "",
-     "views": "1.15K",
+     "views": "1.16K",
      "url": "https://t.me/newszzang/38068"
     }
    ]
@@ -479,7 +489,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.11K",
+     "views": "3.12K",
      "url": "https://t.me/triple_stock/17855"
     },
     {
@@ -508,7 +518,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "615",
+     "views": "634",
      "url": "https://t.me/jeilstock/47963"
     },
     {
@@ -518,7 +528,7 @@
      "preview": "하이불스(Hi,Bulls) | [12.31] 전일 미국증시 시황 정리 & 오늘 한국증시 대응 전략 - 하이불스(Hi,Bulls)",
      "forwarded_from": "",
      "document": "",
-     "views": "1.47K",
+     "views": "1.48K",
      "url": "https://t.me/jeilstock/47962"
     },
     {
@@ -627,7 +637,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.26K",
+     "views": "2.28K",
      "url": "https://t.me/pharmbiohana/12477"
     },
     {
@@ -637,7 +647,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.7K",
+     "views": "2.72K",
      "url": "https://t.me/pharmbiohana/12476"
     },
     {
@@ -647,7 +657,7 @@
      "preview": "네이버 뉴스 | 5조원 돌파·신약 확보·공장 가동…K-바이오 5개사, 올해 약속 대부분 지켰다 | 내년 1월 11일 JP모건 헬스케어 콘퍼런스(JPMHC) 개막을 앞두고 삼성바이오로직스·셀트리온·삼성바이오에피스·SK바이오팜·롯데바이오로직스 등 국내 주요 바이오 5개사가 올해 제시한 핵심 목표들의 성적표가 나왔다.",
      "forwarded_from": "",
      "document": "",
-     "views": "3.37K",
+     "views": "3.38K",
      "url": "https://t.me/pharmbiohana/12475"
     }
    ]
