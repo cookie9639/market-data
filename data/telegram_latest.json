@@ -1,6 +1,6 @@
 {
- "generated_at_kst": "2026-12-31 12:38:30",
- "window_start_kst": "2026-12-30 14:38",
+ "generated_at_kst": "2026-12-31 12:44:27",
+ "window_start_kst": "2026-12-30 14:44",
  "trigger": "schedule",
  "nq_futures": {
   "price": 27863.5,
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "12.6K",
+     "views": "12.7K",
      "url": "https://t.me/FastStockNews/130131"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "www.mediatoday.co.kr | [속보] 윤석열 정부 YTN 민영화 의결 직권취소 - 미디어오늘 | 유진이엔티에 YTN을 넘긴 민영화 안건 의결이 무효가 됐다. 후속조치가 이뤄지면 유진이엔티의 대주주 자격이 상실될 전망이다. 유진이엔티가 YTN 최대주주가 된 지 2년11개월 만이다.방송미디어통신위원회(방미...",
      "forwarded_from": "",
      "document": "",
-     "views": "14.6K",
+     "views": "14.7K",
      "url": "https://t.me/FastStockNews/130130"
     },
     {
@@ -53,7 +53,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "12.9K",
+     "views": "13K",
      "url": "https://t.me/FastStockNews/130128"
     },
     {
@@ -93,7 +93,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "11K",
+     "views": "11.1K",
      "url": "https://t.me/FastStockNews/130124"
     },
     {
@@ -192,9 +192,19 @@
    "name": "여의도스토리",
    "count": 14,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-30 13:59",
-   "latest_kst": "2026-12-31 11:12",
+   "oldest_seen_kst": "2026-12-30 14:02",
+   "latest_kst": "2026-12-31 12:44",
    "posts": [
+    {
+     "id": 121894,
+     "kst": "2026-12-31 12:44",
+     "text": "점짐 거이  동북빌딩 여기서 먹는데...\n사장님은 닭을 멸종 시킬 생각 이신듯함..",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "4",
+     "url": "https://t.me/YeouidoStory2/121894"
+    },
     {
      "id": 121893,
      "kst": "2026-12-31 11:12",
@@ -202,7 +212,7 @@
      "preview": "네이버 뉴스 | “병 주고 약 주고”…비트코인 쥐락펴락하는 앤트로픽 | AI발 암호 공포에 급락했던 비트코인 앤트로픽, 이번엔 양자 방어 연구 공개 비트코인 7% 반등…지캐시는 30%↑ 인공지능(AI) 기업 앤트로픽이 디지털자산(코인) 시장을 쥐락펴락하고 있다. 12월 초 AI가 기존",
      "forwarded_from": "",
      "document": "",
-     "views": "1.38K",
+     "views": "1.43K",
      "url": "https://t.me/YeouidoStory2/121893"
     },
     {
@@ -212,7 +222,7 @@
      "preview": "DigitalToday | 구글 자체 AI 칩, 2027년 생산량 엔비디아 근접 전망…메타도 TPU 확보 | [디지털투데이 홍진주 기자] 구글이 2027년 자체 설계한 인공지능(AI) 칩의 위탁생산 물량이 엔비디아와 비슷한 수준에 이를 것으로 예상하는 것으로 알려졌다. 자사 데이터센터 밖의 고객에게도 칩을 보급하기 ...",
      "forwarded_from": "",
      "document": "",
-     "views": "2.45K",
+     "views": "2.48K",
      "url": "https://t.me/YeouidoStory2/121892"
     },
     {
@@ -222,7 +232,7 @@
      "preview": "네이버 뉴스 | 결국 '5만선' 무너진 다우…뉴욕증시 '3대 지수' 사흘째 하락 | 미국 연방준비제도(Fed·연준)의 통화 긴축 기조에 대한 경계감과 인공지능(AI) 투자 지속성에 대한 우려가 맞물리면서 뉴욕증시 3대 지수가 사흘 연속 하락했다. 다우지수는 5만선 아래로 밀려났다. 30일(현지시간)",
      "forwarded_from": "",
      "document": "",
-     "views": "2.56K",
+     "views": "2.58K",
      "url": "https://t.me/YeouidoStory2/121891"
     },
     {
@@ -232,7 +242,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.88K",
+     "views": "3.89K",
      "url": "https://t.me/YeouidoStory2/121890"
     },
     {
@@ -242,7 +252,7 @@
      "preview": "www.journalist.or.kr | [속보] 방미통위, 유진 'YTN 최대주주' 자격 취소 - 한국기자협회 | 유진그룹의 YTN 최다액출자자 자격이 취소됐다. 방송미디어통신위원회가 전신인 방송통신위원회 시절 의결했던 최다액출자자 변경승인 처분을 직권취소한 결과다. 30일 방미통위는 전체회의를 열어 비공개로 사업자 의견청취를 진행한 뒤 위원 과반수 의견으로 유진이..",
      "forwarded_from": "",
      "document": "",
-     "views": "4.45K",
+     "views": "4.46K",
      "url": "https://t.me/YeouidoStory2/121889"
     },
     {
@@ -252,7 +262,7 @@
      "preview": "헤럴드경제 | 정부, 10조원 들여 ‘프론티어AI’ 개발…“내년 7월 기업 출범 목표” | 정부가 민간과 함께 2030년까지 약 10조원을 투자해 글로벌 최상위 수준의 인공지능(AI) 모델 개발에 나서며 내년 7월 프론티어AI 기업 출범을 목표로 민간 컨소시엄 선정",
      "forwarded_from": "",
      "document": "",
-     "views": "4.57K",
+     "views": "4.58K",
      "url": "https://t.me/YeouidoStory2/121888"
     },
     {
@@ -302,7 +312,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "20261230코스피거래량급증종목.pdf",
-     "views": "2.67K",
+     "views": "2.68K",
      "url": "https://t.me/YeouidoStory2/121881"
     },
     {
@@ -312,7 +322,7 @@
      "preview": "AI타임스 | 엔비디아, 여러 로봇이 '두뇌' 공유...협업 성공률 37.7%→86.8% | 여러 로봇이 하나의 AI 두뇌를 공유하면서도 각자 독립적으로 움직이는 협업 기술이 개발됐다. 로봇들이 공동으로 작업의 미래 상황을 예측하는 방식으로, 시뮬레이션에",
      "forwarded_from": "",
      "document": "",
-     "views": "3.3K",
+     "views": "3.31K",
      "url": "https://t.me/YeouidoStory2/121880"
     },
     {
@@ -322,18 +332,8 @@
      "preview": "The Guru | 美테크크런치 \"소형모듈원전, 경제성 확보 위해 점차 대형화 추세\" | [더구루=홍성환 기자] 주요 소형모듈원전(SMR) 개발사들이 경제성을 확보하기 위해 원자로 대형화에 나서고 있다. 원전은 규모가 클수록 건설비와 운영비를 줄일 수 있다는 특성 때문에 SMR 기업들이 전략을 수정한 것으로 풀이된다. 미국 IT 전문매체 테크크런치는 30일 \"개별 SMR은 운영 측면에서 경제성이 떨어지기 때문에 발전 용량을 확대하거나",
      "forwarded_from": "",
      "document": "",
-     "views": "3.25K",
+     "views": "3.26K",
      "url": "https://t.me/YeouidoStory2/121879"
-    },
-    {
-     "id": 121878,
-     "kst": "2026-12-30 14:43",
-     "text": "https://www.theguru.co.kr/news/article.html?no=111703",
-     "preview": "The Guru | EU, 양자컴퓨팅 판 키운다…공급망·상용화 총망라 '양자법' 승부수 | [더구루=홍성일 기자] 유럽연합(EU)이 양자컴퓨팅을 비롯한 양자기술 산업 경쟁력 확보를 위해 법적 기반 마련에 나섰다. 연구개발(R&D) 지원부터 산업 인프라 구축, 상용화, 공급망 안보까지 아우르는 법안을 추진해 미국과 중국이 주도하는 글로벌 양자기술 분야에서 경쟁력을 강화한다는 구상이다. 30일 EU에 따르면 집행위원회는 최근 '양자법(Quan",
-     "forwarded_from": "",
-     "document": "",
-     "views": "3.11K",
-     "url": "https://t.me/YeouidoStory2/121878"
     }
    ]
   },
@@ -351,7 +351,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "842",
+     "views": "845",
      "url": "https://t.me/davidstocknew/55164"
     },
     {
@@ -361,7 +361,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "945",
+     "views": "947",
      "url": "https://t.me/davidstocknew/55163"
     },
     {
@@ -371,7 +371,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "988",
+     "views": "990",
      "url": "https://t.me/davidstocknew/55162"
     },
     {
@@ -391,7 +391,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.29K",
+     "views": "1.3K",
      "url": "https://t.me/davidstocknew/55160"
     },
     {
@@ -408,7 +408,7 @@
   },
   "newszzang": {
    "name": "세모뉴",
-   "count": 2,
+   "count": 1,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-28 13:03",
    "latest_kst": "2026-12-30 18:23",
@@ -422,16 +422,6 @@
      "document": "",
      "views": "1.03K",
      "url": "https://t.me/newszzang/38068"
-    },
-    {
-     "id": 38067,
-     "kst": "2026-12-30 14:43",
-     "text": "https://www.mt.co.kr/society/2026/12/29/2026122909430792773",
-     "preview": "머니투데이 | '베스트셀러' 저자의 두얼굴…주가조작 94억 챙긴 주식강사 기소 - 머니투데이 | 29일 법조계에 따르면 서울남부지방공소청 중대범죄기소제2부(부장검사 김민구)는 자본시장법 위반(시세조종) 혐의로 유명 주식투자강사인 40대 A씨 등 일당 3명을 전날 불구속 기소했다.",
-     "forwarded_from": "",
-     "document": "",
-     "views": "1.37K",
-     "url": "https://t.me/newszzang/38067"
     }
    ]
   },
@@ -449,7 +439,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "819",
+     "views": "823",
      "url": "https://t.me/triple_stock/17858"
     },
     {
@@ -459,7 +449,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "8.61K",
+     "views": "8.68K",
      "url": "https://t.me/triple_stock/17857"
     },
     {
@@ -469,7 +459,7 @@
      "preview": "Nytimes | How Elon Musk Copied Anthropic’s A.I. and Got Caught | Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.09K",
+     "views": "1.1K",
      "url": "https://t.me/triple_stock/17856"
     },
     {
@@ -489,7 +479,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "4.78K",
+     "views": "4.79K",
      "url": "https://t.me/triple_stock/17853"
     }
    ]
@@ -508,7 +498,7 @@
      "preview": "하이불스(Hi,Bulls) | [12.31] 전일 미국증시 시황 정리 & 오늘 한국증시 대응 전략 - 하이불스(Hi,Bulls)",
      "forwarded_from": "",
      "document": "",
-     "views": "899",
+     "views": "904",
      "url": "https://t.me/jeilstock/47962"
     },
     {
@@ -617,7 +607,7 @@
      "preview": "네이버 뉴스 | 5조원 돌파·신약 확보·공장 가동…K-바이오 5개사, 올해 약속 대부분 지켰다 | 내년 1월 11일 JP모건 헬스케어 콘퍼런스(JPMHC) 개막을 앞두고 삼성바이오로직스·셀트리온·삼성바이오에피스·SK바이오팜·롯데바이오로직스 등 국내 주요 바이오 5개사가 올해 제시한 핵심 목표들의 성적표가 나왔다.",
      "forwarded_from": "",
      "document": "",
-     "views": "1.69K",
+     "views": "1.73K",
      "url": "https://t.me/pharmbiohana/12475"
     }
    ]
