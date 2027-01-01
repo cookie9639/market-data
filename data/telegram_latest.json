@@ -1,6 +1,6 @@
 {
- "generated_at_kst": "2027-01-01 11:35:22",
- "window_start_kst": "2026-12-31 13:35",
+ "generated_at_kst": "2027-01-01 11:42:18",
+ "window_start_kst": "2026-12-31 13:42",
  "trigger": "workflow_dispatch",
  "nq_futures": {
   "price": 27471.0,
@@ -23,7 +23,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "2.53K",
+     "views": "2.73K",
      "url": "https://t.me/FastStockNews/130136"
     },
     {
@@ -33,7 +33,7 @@
      "preview": "네이버 뉴스 | 뉴욕 증시, 산타 없이 마감…나흘 연속 ‘하락’ | 올해 마지막 거래일인 현지 시각 지난달 31일 미국 뉴욕증시 주요 지수가 4거래일 연속 하락 마감했습니다. 이란에 대한 미국의 추가 공격 검토 보도에 따른 국제유가 급등, 미국의 신규 구리 관세 우려, 미 국채 금리",
      "forwarded_from": "",
      "document": "",
-     "views": "2.62K",
+     "views": "2.82K",
      "url": "https://t.me/FastStockNews/130135"
     },
     {
@@ -43,7 +43,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "9.11K",
+     "views": "9.15K",
      "url": "https://t.me/FastStockNews/130134"
     }
    ]
@@ -62,7 +62,7 @@
      "preview": "DIGITIMES | Samsung, SK Hynix could gain an edge in the 3D DRAM race | Samsung Electronics and SK Hynix are ahead in developing oxide transistors that could underpin a new generation of memory chips, with the first 3D DRAM featuring vertically stacked memory cells expected to emerge around 2029, according to Counterpoint Research.",
      "forwarded_from": "",
      "document": "",
-     "views": "312",
+     "views": "402",
      "url": "https://t.me/YeouidoStory2/121903"
     },
     {
@@ -72,7 +72,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "389",
+     "views": "479",
      "url": "https://t.me/YeouidoStory2/121902"
     },
     {
@@ -82,7 +82,7 @@
      "preview": "TechNews 科技新報 | 馬斯克喊 SST 是未來，台達電、光寶科搶攻 AI 電力商機 | 特斯拉執行長馬斯克 30 日於社群平台 X 表示，「固態變壓器是未來」。目前包括伊頓、GEV、台灣的台達電、光寶科，以及中國陽光電源等業者，均積極布局固態變壓器（SST）技術，搶攻新一代電力基礎設施市場。 Solid state transformers are the future — Elon ...",
      "forwarded_from": "",
      "document": "",
-     "views": "409",
+     "views": "469",
      "url": "https://t.me/YeouidoStory2/121901"
     },
     {
@@ -92,7 +92,7 @@
      "preview": "央广网 | CES 2027前瞻：主旨演讲换了主角，芯片巨头押注物理AI | 从2025年的英伟达CEO黄仁勋、2026年的AMD董事长兼CEO苏姿丰，到2027年的自动驾驶公司Waymo联合CEO特克德拉·马瓦卡纳，全球消费电子展（CES）连续三年的展前主旨演讲舞台上，主角从AI算力供应商转向了AI应用企业。",
      "forwarded_from": "",
      "document": "",
-     "views": "458",
+     "views": "518",
      "url": "https://t.me/YeouidoStory2/121900"
     },
     {
@@ -102,7 +102,7 @@
      "preview": "GeekWire | FCC authorizes Starcloud to send 88,000 data center satellites into orbit | First launch for Seattle-area startup's AI data-processing constellation could come as early as 2028.",
      "forwarded_from": "",
      "document": "",
-     "views": "468",
+     "views": "528",
      "url": "https://t.me/YeouidoStory2/121899"
     },
     {
@@ -112,7 +112,7 @@
      "preview": "日本経済新聞 | ステランティス、米電池工場の株式をサムスンに売却　コスト削減急ぐ | 【ニューヨーク=川上梓】欧州ステランティスは30日、米中西部インディアナ州の電池工場の株式の49%を合弁相手の韓国の電池大手サムスンSDIに売却することで合意したと発表した。電気自動車（EV）需要の伸び悩みを受け、資金負担の軽減を急ぐ。株式を売却するのはサムスンSDIと共同出資する電池生産会社「スタープラス・エナジー」。サムスンSDIの発表によるとステランティスが保有する49%の株式を約8億1",
      "forwarded_from": "",
      "document": "",
-     "views": "2.93K",
+     "views": "2.96K",
      "url": "https://t.me/YeouidoStory2/121898"
     },
     {
@@ -149,11 +149,21 @@
   },
   "davidstocknew": {
    "name": "주식소리통 NEO",
-   "count": 3,
+   "count": 4,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-29 08:32",
-   "latest_kst": "2027-01-01 06:14",
+   "oldest_seen_kst": "2026-12-29 09:10",
+   "latest_kst": "2027-01-01 11:42",
    "posts": [
+    {
+     "id": 55168,
+     "kst": "2027-01-01 11:42",
+     "text": "https://naver.me/xbKVi2o9",
+     "preview": "네이버 뉴스 | 韓 수출 1조1931억달러 새 역사…세계 4대 수출강국 눈앞 | 지난해 우리나라 수출이 반도체 초호황에 힘입어 사상 처음 1조달러를 돌파한 데 이어 정부 전망치마저 뛰어넘으며 1조 2000억달러에 육박했다. 세계 수출 순위에서도 네덜란드를 제치고 중국·미국·독일에 이어 처음으로",
+     "forwarded_from": "",
+     "document": "",
+     "views": "3",
+     "url": "https://t.me/davidstocknew/55168"
+    },
     {
      "id": 55167,
      "kst": "2027-01-01 06:14",
@@ -161,7 +171,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "583",
+     "views": "592",
      "url": "https://t.me/davidstocknew/55167"
     },
     {
@@ -171,7 +181,7 @@
      "preview": "YouTube | 남 흉을 보기 전 반드시 해야 할 질문   #쇼펜하우어 #니체 #석가모니 #맹자 #명언 #인생조언 #철학 #좋은글 #좋은말 #좋은글귀 | 삶의 모든 해답이 담겨있는 『쇼펜하우어 인생수업』을 소개합니다. 매일 1분 지혜로운 이야기를 전달드립니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "594",
+     "views": "602",
      "url": "https://t.me/davidstocknew/55166"
     },
     {
@@ -181,7 +191,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "880",
+     "views": "885",
      "url": "https://t.me/davidstocknew/55165"
     }
    ]
@@ -208,7 +218,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.17K",
+     "views": "1.18K",
      "url": "https://t.me/triple_stock/17861"
     },
     {
@@ -218,7 +228,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.24K",
+     "views": "1.25K",
      "url": "https://t.me/triple_stock/17860"
     },
     {
@@ -226,9 +236,9 @@
      "kst": "2026-12-31 21:15",
      "text": "1월 vs 3월 vs 4월",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "요약하는 고잉",
      "document": "",
-     "views": "651",
+     "views": "652",
      "url": "https://t.me/triple_stock/17859"
     }
    ]
@@ -247,7 +257,7 @@
      "preview": "네이버 뉴스 | 구글 이어 앤트로픽도 해킹 표적…AI 기술 탈취 위협 확산 | 구글의 인공지능(AI) 모델 소스코드가 해킹으로 유출된 데 이어 앤트로픽도 유사한 사이버 공격을 받은 것으로 확인됐다. 글로벌 AI 기업을 겨냥한 기술 탈취 시도가 잇따르면서 업계의 보안 우려가 커지고 있다. 앤트로",
      "forwarded_from": "",
      "document": "",
-     "views": "670",
+     "views": "685",
      "url": "https://t.me/jeilstock/47969"
     },
     {
@@ -257,7 +267,7 @@
      "preview": "네이버 뉴스 | 글로벌 IT 모니터링 기업 '데이터독' 해킹…협력사 정보 노출 | 글로벌 클라우드 모니터링·보안 기업 '데이터독'이 외부 해킹 공격으로 일부 협력사의 정보가 노출되는 사고를 겪었다. 31일(현지시간) 로이터통신과 디인포메이션에 따르면 외부 공격자가 최근 데이터독 내부 시스템에 무단",
      "forwarded_from": "",
      "document": "",
-     "views": "666",
+     "views": "681",
      "url": "https://t.me/jeilstock/47968"
     },
     {
@@ -267,7 +277,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "556",
+     "views": "565",
      "url": "https://t.me/jeilstock/47967"
     },
     {
@@ -277,7 +287,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "588",
+     "views": "599",
      "url": "https://t.me/jeilstock/47966"
     },
     {
@@ -287,7 +297,7 @@
      "preview": "하이불스(Hi,Bulls) | [01.04] 전일 미국증시 시황 정리 & 오늘 한국증시 대응 전략 - 하이불스(Hi,Bulls)",
      "forwarded_from": "",
      "document": "",
-     "views": "631",
+     "views": "643",
      "url": "https://t.me/jeilstock/47964"
     },
     {
@@ -316,7 +326,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.49K",
+     "views": "3.5K",
      "url": "https://t.me/pharmbiohana/12477"
     },
     {
@@ -326,7 +336,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.61K",
+     "views": "3.62K",
      "url": "https://t.me/pharmbiohana/12476"
     }
    ]
