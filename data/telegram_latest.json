@@ -1,6 +1,6 @@
 {
- "generated_at_kst": "2027-01-01 08:42:19",
- "window_start_kst": "2026-12-31 10:42",
+ "generated_at_kst": "2027-01-01 11:05:43",
+ "window_start_kst": "2026-12-31 13:05",
  "trigger": "workflow_dispatch",
  "nq_futures": {
   "price": 27471.0,
@@ -13,9 +13,29 @@
    "name": "주식 급등일보",
    "count": 3,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-30 14:58",
-   "latest_kst": "2026-12-31 19:37",
+   "oldest_seen_kst": "2026-12-30 15:55",
+   "latest_kst": "2027-01-01 10:49",
    "posts": [
+    {
+     "id": 130136,
+     "kst": "2027-01-01 10:49",
+     "text": "✅\n뉴욕 증시, 산타 없이 마감…나흘 연속 ‘하락’  https://n.news.naver.com/article/056/0012324259?sid=104",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "1.39K",
+     "url": "https://t.me/FastStockNews/130136"
+    },
+    {
+     "id": 130135,
+     "kst": "2027-01-01 10:48",
+     "text": "✅\n뉴욕 증시, 산타 없이 마감…나흘 연속 ‘하락’\nhttps://n.news.naver.com/article/056/0012324259?sid=104",
+     "preview": "네이버 뉴스 | 뉴욕 증시, 산타 없이 마감…나흘 연속 ‘하락’ | 올해 마지막 거래일인 현지 시각 지난달 31일 미국 뉴욕증시 주요 지수가 4거래일 연속 하락 마감했습니다. 이란에 대한 미국의 추가 공격 검토 보도에 따른 국제유가 급등, 미국의 신규 구리 관세 우려, 미 국채 금리",
+     "forwarded_from": "",
+     "document": "",
+     "views": "1.48K",
+     "url": "https://t.me/FastStockNews/130135"
+    },
     {
      "id": 130134,
      "kst": "2026-12-31 19:37",
@@ -23,34 +43,14 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "7.54K",
+     "views": "8.78K",
      "url": "https://t.me/FastStockNews/130134"
-    },
-    {
-     "id": 130133,
-     "kst": "2026-12-31 12:48",
-     "text": "✅\n뉴욕증시, 연준 추가금리인상 ’확실시‘ㆍ기술주 약세에 사흘 연속 하락  https://www.getnews.co.kr/news/articleView.html?idxno=892553",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "13K",
-     "url": "https://t.me/FastStockNews/130133"
-    },
-    {
-     "id": 130132,
-     "kst": "2026-12-31 12:47",
-     "text": "✅\n뉴욕증시, 연준 추가금리인상 ’확실시‘ㆍ기술주 약세에 사흘 연속 하락\nhttps://www.getnews.co.kr/news/articleView.html?idxno=892553",
-     "preview": "글로벌경제신문 | 뉴욕증시, 연준 추가금리인상 '확실시'ㆍ기술주 약세에 사흘 연속 하락 | 뉴욕증시가 30일(현지시간) 3거래일 연속 내림세를 지속했다.인공지능(AI) 반도체를 중심으로 하는 기술주 약세와 미국의 중앙은행격인 연방준비제도(Fed·연준)",
-     "forwarded_from": "",
-     "document": "",
-     "views": "12.8K",
-     "url": "https://t.me/FastStockNews/130132"
     }
    ]
   },
   "YeouidoStory2": {
    "name": "여의도스토리",
-   "count": 6,
+   "count": 4,
    "pages_read": 1,
    "oldest_seen_kst": "2026-12-30 14:43",
    "latest_kst": "2027-01-01 00:31",
@@ -62,7 +62,7 @@
      "preview": "日本経済新聞 | ステランティス、米電池工場の株式をサムスンに売却　コスト削減急ぐ | 【ニューヨーク=川上梓】欧州ステランティスは30日、米中西部インディアナ州の電池工場の株式の49%を合弁相手の韓国の電池大手サムスンSDIに売却することで合意したと発表した。電気自動車（EV）需要の伸び悩みを受け、資金負担の軽減を急ぐ。株式を売却するのはサムスンSDIと共同出資する電池生産会社「スタープラス・エナジー」。サムスンSDIの発表によるとステランティスが保有する49%の株式を約8億1",
      "forwarded_from": "",
      "document": "",
-     "views": "1.82K",
+     "views": "2.68K",
      "url": "https://t.me/YeouidoStory2/121898"
     },
     {
@@ -72,7 +72,7 @@
      "preview": "뉴시스 | 美 AI칩 수출통제법 새해 첫날 법제화…中 희토류 보복 우려 | [서울=뉴시스]박미선 기자 = 중국 등 미국의 경쟁국에 대한 첨단 인공지능(AI) 반도체 수출을 금지하는 법안이 도널드 트럼프 미국 대통령의 서명 없이 내년 1월 2일(현지 시간) 법률로 확정된다. 엔비디아 실적에 미칠 영향은 제한적일 것으로 예상되지만 중국이 희토류 수출규제 강화로 맞대응할 수 있다는 우려가 나온다.30일 CBS뉴스에 따르면 '수출통제 현..",
      "forwarded_from": "",
      "document": "",
-     "views": "3.15K",
+     "views": "3.46K",
      "url": "https://t.me/YeouidoStory2/121897"
     },
     {
@@ -82,7 +82,7 @@
      "preview": "MorningStar | Asia's Tech-Heavy Markets Brace for More Turbulence in 2027 | By Sherry Qin",
      "forwarded_from": "",
      "document": "",
-     "views": "2.82K",
+     "views": "3.08K",
      "url": "https://t.me/YeouidoStory2/121896"
     },
     {
@@ -92,28 +92,8 @@
      "preview": "네이버 뉴스 | SK하이닉스, 9.3조 규모 DUV 노광 장비 도입 | 내후년 말까지 DUV 순차 도입 2029년까지 D램·HBM 사실상 완판 “내년 투자 규모 올해보다 커질 것” SK하이닉스가 네덜란드 ASML로부터 9조원어치 노광 장비를 도입하기로 했다. 지난 3월 12조원 규모 극",
      "forwarded_from": "",
      "document": "",
-     "views": "3.24K",
+     "views": "3.43K",
      "url": "https://t.me/YeouidoStory2/121895"
-    },
-    {
-     "id": 121894,
-     "kst": "2026-12-31 12:44",
-     "text": "점심 거이  동북빌딩 여기서 먹는데...\n사장님은 닭을 멸종 시킬 생각 이신듯함..",
-     "preview": "",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4K",
-     "url": "https://t.me/YeouidoStory2/121894"
-    },
-    {
-     "id": 121893,
-     "kst": "2026-12-31 11:12",
-     "text": "https://n.news.naver.com/article/024/0000110613?sid=101",
-     "preview": "네이버 뉴스 | “병 주고 약 주고”…비트코인 쥐락펴락하는 앤트로픽 | AI발 암호 공포에 급락했던 비트코인 앤트로픽, 이번엔 양자 방어 연구 공개 비트코인 7% 반등…지캐시는 30%↑ 인공지능(AI) 기업 앤트로픽이 디지털자산(코인) 시장을 쥐락펴락하고 있다. 12월 초 AI가 기존",
-     "forwarded_from": "",
-     "document": "",
-     "views": "4.17K",
-     "url": "https://t.me/YeouidoStory2/121893"
     }
    ]
   },
@@ -131,7 +111,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "288",
+     "views": "549",
      "url": "https://t.me/davidstocknew/55167"
     },
     {
@@ -141,7 +121,7 @@
      "preview": "YouTube | 남 흉을 보기 전 반드시 해야 할 질문   #쇼펜하우어 #니체 #석가모니 #맹자 #명언 #인생조언 #철학 #좋은글 #좋은말 #좋은글귀 | 삶의 모든 해답이 담겨있는 『쇼펜하우어 인생수업』을 소개합니다. 매일 1분 지혜로운 이야기를 전달드립니다.",
      "forwarded_from": "",
      "document": "",
-     "views": "296",
+     "views": "560",
      "url": "https://t.me/davidstocknew/55166"
     },
     {
@@ -151,7 +131,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "685",
+     "views": "858",
      "url": "https://t.me/davidstocknew/55165"
     }
    ]
@@ -178,7 +158,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.04K",
+     "views": "1.15K",
      "url": "https://t.me/triple_stock/17861"
     },
     {
@@ -188,7 +168,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.12K",
+     "views": "1.22K",
      "url": "https://t.me/triple_stock/17860"
     },
     {
@@ -196,20 +176,70 @@
      "kst": "2026-12-31 21:15",
      "text": "1월 vs 3월 vs 4월",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "요약하는 고잉",
      "document": "",
-     "views": "581",
+     "views": "636",
      "url": "https://t.me/triple_stock/17859"
     }
    ]
   },
   "jeilstock": {
    "name": "이지스스트레티지 리서치",
-   "count": 1,
+   "count": 6,
    "pages_read": 1,
-   "oldest_seen_kst": "2026-12-30 08:55",
-   "latest_kst": "2026-12-31 17:53",
+   "oldest_seen_kst": "2026-12-30 11:13",
+   "latest_kst": "2027-01-01 09:11",
    "posts": [
+    {
+     "id": 47969,
+     "kst": "2027-01-01 09:11",
+     "text": "📰\n구글 이어 앤트로픽도 해킹 표적…AI 기술 탈취 위협 확산\n이데일리 · 07:48\nhttps://n.news.naver.com/mnews/article/018/0006433110",
+     "preview": "네이버 뉴스 | 구글 이어 앤트로픽도 해킹 표적…AI 기술 탈취 위협 확산 | 구글의 인공지능(AI) 모델 소스코드가 해킹으로 유출된 데 이어 앤트로픽도 유사한 사이버 공격을 받은 것으로 확인됐다. 글로벌 AI 기업을 겨냥한 기술 탈취 시도가 잇따르면서 업계의 보안 우려가 커지고 있다. 앤트로",
+     "forwarded_from": "",
+     "document": "",
+     "views": "595",
+     "url": "https://t.me/jeilstock/47969"
+    },
+    {
+     "id": 47968,
+     "kst": "2027-01-01 09:10",
+     "text": "📰\n글로벌 IT 모니터링 기업 '데이터독' 해킹…협력사 정보 노출\n지디넷코리아 · 08:49\nhttps://n.news.naver.com/mnews/article/092/0002451562",
+     "preview": "네이버 뉴스 | 글로벌 IT 모니터링 기업 '데이터독' 해킹…협력사 정보 노출 | 글로벌 클라우드 모니터링·보안 기업 '데이터독'이 외부 해킹 공격으로 일부 협력사의 정보가 노출되는 사고를 겪었다. 31일(현지시간) 로이터통신과 디인포메이션에 따르면 외부 공격자가 최근 데이터독 내부 시스템에 무단",
+     "forwarded_from": "",
+     "document": "",
+     "views": "593",
+     "url": "https://t.me/jeilstock/47968"
+    },
+    {
+     "id": 47967,
+     "kst": "2027-01-01 09:05",
+     "text": "[테슬라, Optimus Gen 3 공개]\n안녕하세요, 한투증권 최건입니다.\n테슬라가 2027년 새해를 맞아 3세대 휴머노이드 로봇 Optimus Gen 3 영상을 공개했습니다.\n이번 영상에서는 한층 자연스러워진 전신 움직임과 로봇 핸드를 활용한 물체 조작 능력, 그리고 Optimus Academy 내부의 훈련 환경 등을 확인할 수 있었습니다.\n관련해서 주요 내용 및 시사점 정리드립니다!\n============================\n■ 전신 제어 능력(Locomotion)\n: 테슬라 팔로알토 엔지니어링 본사에서 Optimus 2대가 야외 축구장에서 1대1 축구를 진행하는 모습 공개\n: 상대 로봇과 공의 움직임에 따라 실시간으로 방향 및 속도를 변경하며 드리블, 수비, 슈팅 등 수행\n: 기존 평탄하고 통제된 실내 공장 환경에서 경사, 요철, 진흙 등 변수가 존재하는 야외 환경으로 훈련 범위 확대\n: 실시간 시각정보를 행동 계획 및 제어에 반영(Vision-in-the-loop)해 빠르고 역동적인 움직임 구현\n: 원격조작(Teleoperation) 없이 완전 자율적으로 수행. 외부 카메라 및 센서 없이 자체 탑재된 센서(주로 Vision)만 활용\n■ 로봇 핸드(Robot Hand)\n: 인간과 유사한 5지형 로봇 핸드 적용. 손가락을 활용해 다양한 형태의 물체를 파지하는 모습 공개\n: 구형 물체부터 원통형 용기, 직육면체 형태의 물체 등 다양한 형상의 물체를 대상으로 피킹 작업 진행\n: 바닥에 위치한 작은 물체를 집기 위해 손목의 방향과 손의 위치를 조정하는 모습 확인\n: 다만 이번 영상에서 핸드의 자유도(DoF), 액추에이터 개수, 촉각센서 사양 및 구동 방식 등 구체적인 하드웨어 스펙은 미공개\n■ 물체 조작 능력(Manipulation)\n: Optimus Academy 내부에서 다수의 Optimus가 각각의 작업 공간에서 훈련하는 모습 공개\n: 바닥에 떨어진 물체를 집기 위해 상체를 숙이고 무릎을 굽히는 등 전신을 활용한 물체 조작 수행\n: 최초 파지 실패 이후 스스로 자세를 재조정해 물체를 다시 집는 모습 시연(Failure Recovery)\n: 다단 선반에 놓인 높이와 형태가 서로 다른 물체를 집어 트레이로 옮기는 물류 피킹 작업(Pick & Place) 수행\n: 현재 개별 물체 조작 정책(Local Manipulation Policy)을 개발 중이며, Optimus Academy에서 반복적인 시행착오를 통해 성능 개선\n■ 로봇 AI 개발 방향성\n: 축구 프로젝트는 로봇의 신체적 수행 능력 한계를 높이는 것이 목적\n: 정밀한 동작 제어(Fine-grained Control) 및 의사결정(Decision-making) 능력은 별도의 프로젝트를 통해 개발 중\n: 향후 개별적으로 개발한 역량을 점진적으로 통합해 범용 로봇 구현 추진\n: 컴퓨팅 인프라, 하드웨어, 공장 및 제조 역량을 모두 보유하고 있다는 점을 테슬라의 강점으로 강조\n============================\n■ 시사점\n① 비정형 환경 대응 능력 고도화\n: 축구는 상대방과 공의 움직임을 실시간으로 인식하고 다음 행동을 결정해야 하는 과제. 동적인 환경에서의 인지·판단·제어 능력 고도화를 위한 테스트로 판단\n② 로봇 핸드와 전신 제어의 연계성 부각\n: 바닥에 떨어진 물체를 집는 과정에서 손가락, 손목, 팔뿐만 아니라 허리와 하체까지 동시에 활용. 정밀한 물체 조작을 위해 전신 제어(Whole-body Control) 능력 확보가 중요\n: 다만 손 안에서 물체를 회전시키는 In-hand Manipulation 및 정밀 조립 작업 등 고난도 조작 능력은 추가적인 확인 필요\n③ 작업 실패 복구 능력의 중요성\n: 실제 산업현장에서 휴머노이드의 경제성은 작업 성공률과 함께 사람의 개입 빈도에 의해 결정. 자율적인 실패 복구 능력 확보는 무인 가동시간 확대 및 운영비용 절감에 기여할 전망\n④ 여전히 중요한 물리데이터\n: 최근 인간 행동 영상 및 LLM의 로봇 제어 활용도가 높아지는 가운데, 실제 로봇의 시행착오를 통한 학습은 지속 중\n: 특히 물체와의 접촉, 파지 실패 및 복구 과정에서 확보되는 물리데이터의 중요성 재확인. Optimus Academy와 같은 데이터 팩토리의 역할은 지속될 전망\n⑤ 개별 행동 정책의 통합이 다음 과제\n: 테슬라는 신체적 움직임, 정밀 조작, 의사결정 능력을 각각의 프로젝트를 통해 개발 중이라고 언급\n: 향후 개별적으로 확보한 행동 정책(Policy)을 통합하고, 다양한 환경 및 작업에 대한 일반화(Generalization) 능력을 확보하는 과정에 주목할 필요\n============================\nhttps://youtu.be/QdqXwaX1sqg?si=5rjxdfzxj-GN-km7",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "503",
+     "url": "https://t.me/jeilstock/47967"
+    },
+    {
+     "id": 47966,
+     "kst": "2027-01-01 09:00",
+     "text": "버지니아 주지사, 사이버 공격 이후 비상사태 선포\n-스팬버거 주지사가 주정부 기관을 노린 잇단 해킹에 비상사태를 선포함. 즉시 발효되며 45일간 유지됨\n-주 비상자금 최대 1,200만 달러 사용을 승인하고 주방위군을 동원함\n-12월 24~25일 사회복지부의 여러 시스템이 공격받음. 야생동물자원부는 웹사이트를 운영하는 외부 업체가 피해를 입음\n-공격 배후, 자금 탈취 여부, 개인정보 피해 규모는 아직 확인되지 않음. 복구 일정도 미정\n-메릴랜드, 미주리, 캔자스, 와이오밍에 이어 12월에만 다섯 번째로 비상사태를 선포한 주가 됨\nhttps://www.upi.com/Top_News/US/2026/12/31/virginia-cyber-security-state-of-emergency/6691798743637",
+     "preview": "",
+     "forwarded_from": "",
+     "document": "",
+     "views": "535",
+     "url": "https://t.me/jeilstock/47966"
+    },
+    {
+     "id": 47964,
+     "kst": "2027-01-01 08:59",
+     "text": "[01.04] 전일 미국증시 시황 정리 & 한국증시 대응 전략\nhttps://hibulls.com/?p=91522\nhttps://naver.me/5RAbHlJS",
+     "preview": "하이불스(Hi,Bulls) | [01.04] 전일 미국증시 시황 정리 & 오늘 한국증시 대응 전략 - 하이불스(Hi,Bulls)",
+     "forwarded_from": "",
+     "document": "",
+     "views": "572",
+     "url": "https://t.me/jeilstock/47964"
+    },
     {
      "id": 47963,
      "kst": "2026-12-31 17:53",
@@ -217,7 +247,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "1.21K",
+     "views": "1.42K",
      "url": "https://t.me/jeilstock/47963"
     }
    ]
@@ -236,7 +266,7 @@
      "preview": "",
      "forwarded_from": "",
      "document": "",
-     "views": "3.31K",
+     "views": "3.47K",
      "url": "https://t.me/pharmbiohana/12477"
     },
     {
@@ -244,9 +274,9 @@
      "kst": "2026-12-31 14:04",
      "text": "안녕하세요. 지투지바이오입니다.\n올 한 해 지투지바이오에 보내주신 성원에 깊이 감사드립니다.\n2026년은 기술이전 등의 계약과 글로벌 네트워킹을 통해 당사의 경쟁력을 확인하고 파트너십 기반을 넓힌 한 해였습니다.\n■ 2026년 주요 계약 성과\n• 3월 삼성바이오에피스·에피스넥스랩과 기술이전 계약 체결\n• 10월 UBT와 플랫폼 평가 및 물질이전 계약 체결\n• 12월 지엘파마와 도네페질 치료제 유럽 라이선스 계약 체결\n■ 글로벌 파트너십 확대\n• BIO USA, PODD, BIO Europe 등 주요 글로벌 행사 참가\n• 기존 파트너사들과 진전된 논의 및 합의 도출\n• 신규 파트너사 확보 및 시장 확대\n■ 파이프라인 진행 사항\n• GB-5001의 국내 임상1상 완료\n• 단회·다회(반복) 투여 시 항정상태(약물 농도가 일정 수준으로 유지되는 상태) 및 안전성 확인\n다가오는 2027년에도 글로벌 파트너사와 장기지속형 주사제 개발을 위한 협력관계를 한층 더 공고히 하고, 이를 계약으로 이어가겠습니다.\n새해에도 많은 관심과 응원부탁드립니다.",
      "preview": "",
-     "forwarded_from": "",
+     "forwarded_from": "G2GBIO IR/PR",
      "document": "",
-     "views": "3.48K",
+     "views": "3.59K",
      "url": "https://t.me/pharmbiohana/12476"
     }
    ]
